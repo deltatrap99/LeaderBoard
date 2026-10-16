@@ -176,15 +176,29 @@ export function LeaderboardCard({ data, index, theme = 'blue', lastUpdated }: { 
       )}
 
       {/* Table */}
-      {data.isUpdating ? (
+      {data.isUpdating || (data.topRankers.length === 0 && tableRankers.length === 0) ? (
         <div className="px-6 py-12 text-center">
-          <div className={`inline-flex items-center justify-center p-3 rounded-full mb-3 ${isBlue ? 'bg-blue-50 text-blue-400' : 'bg-blue-900/30 text-blue-400'}`}>
+          <div className={`inline-flex items-center justify-center p-3.5 rounded-full mb-3 shadow-inner ${isBlue ? 'bg-amber-100/70 text-amber-600' : 'bg-amber-500/20 text-amber-300'}`}>
             <Clock className="w-6 h-6 animate-pulse" />
           </div>
-          <p className={`font-medium ${isBlue ? 'text-slate-500' : 'text-white/50'}`}>Hạng mục giải thưởng đang được cập nhật...</p>
+          <p className={`font-bold text-sm sm:text-base ${isBlue ? 'text-amber-800' : 'text-amber-300'}`}>
+            BXH vẫn đang chờ các Đại sứ ghi danh, hãy cố lên nhé!
+          </p>
         </div>
       ) : tableRankers.length > 0 && (
         <div className="px-2 sm:px-6 pb-4 pt-4">
+          {!hasPodium && !tableRankers.some(r => r.highlight) && (
+            <div className={`mb-4 p-3.5 sm:p-4 rounded-2xl flex items-center justify-center gap-2.5 sm:gap-3 border shadow-sm ${
+              isBlue
+                ? 'bg-gradient-to-r from-amber-50 via-yellow-50/70 to-amber-50 border-amber-200 text-amber-900'
+                : 'bg-gradient-to-r from-amber-500/15 via-amber-400/10 to-transparent border-amber-500/25 text-amber-200'
+            }`}>
+              <span className="text-base sm:text-lg">✨</span>
+              <span className="font-bold text-xs sm:text-sm md:text-base tracking-tight">
+                BXH vẫn đang chờ các Đại sứ ghi danh, hãy cố lên nhé!
+              </span>
+            </div>
+          )}
           <div className={`rounded-2xl overflow-x-auto ${
             isBlue 
               ? 'border border-slate-200 bg-slate-50/50' 

@@ -24,18 +24,18 @@ export interface Award {
   order?: number;         // Thứ tự hiển thị
 }
 
-// Default awards data from "Diễn giải Tháng 5" sheet
+// Default awards data from Google Sheets "Diễn giải Tháng 10, Quý IV, Kỳ II"
 const DEFAULT_AWARDS: Award[] = [
   // ============================================================
-  // I. Chương trình Thưởng Tháng 09 Năm 2026
+  // I. Chương trình Thưởng Tháng 10 Năm 2026
   // ============================================================
   {
-    id: 'dai-su-moi-t09',
+    id: 'dai-su-moi-t10',
     title: 'Thưởng Đại sứ mới',
-    period: 'Tháng 09 Năm 2026',
+    period: 'Tháng 10 Năm 2026',
     category: 'month',
     mechanism: 'Thưởng Đại sứ mới lần đầu phát sinh doanh số, ghi nhận nỗ lực triển khai bán hàng trong giai đoạn đầu tham gia cộng đồng và đạt khởi đầu tích cực với doanh số tổng tháng từ 3 triệu trở lên.',
-    columns: ['Tháng đầu tiên phát sinh doanh số >=', 'Giá trị giải thưởng', 'Số lượng giải Tháng 9'],
+    columns: ['Tháng đầu tiên phát sinh doanh số >=', 'Giá trị giải thưởng', 'Số lượng giải Tháng 10'],
     tiers: [
       { label: '>= 10,000,000', condition: '>= 10,000,000', quantity: '30', prizeValue: '99,000', cellValues: ['10.000.000 ₫', '99.000 ₫', '30'] },
       { label: '>= 30,000,000', condition: '>= 30,000,000', quantity: '20', prizeValue: '199,000', cellValues: ['30.000.000 ₫', '199.000 ₫', '20'] },
@@ -44,9 +44,9 @@ const DEFAULT_AWARDS: Award[] = [
     order: 1,
   },
   {
-    id: 'ds-gd-xuat-sac-t09',
+    id: 'ds-gd-xuat-sac-t10',
     title: 'Đại sứ Giáo dục xuất sắc',
-    period: 'Tháng 09 Năm 2026',
+    period: 'Tháng 10 Năm 2026',
     category: 'month',
     mechanism: 'Thưởng Đại sứ đạt Top doanh số cá nhân, nhằm tôn vinh thành tích nổi bật và đóng góp tích cực trong hoạt động triển khai bán hàng.',
     columns: ['Giải', 'Doanh số >=', 'Số lượng giải', 'Giá trị giải thưởng'],
@@ -58,9 +58,9 @@ const DEFAULT_AWARDS: Award[] = [
     order: 2,
   },
   {
-    id: 'ql-tuyen-dung-t09',
+    id: 'ql-tuyen-dung-t10',
     title: 'Quản lý tuyển dụng xuất sắc',
-    period: 'Tháng 09 Năm 2026',
+    period: 'Tháng 10 Năm 2026',
     category: 'month',
     mechanism: '- Thưởng ghi nhận Đại sứ tuyển dụng hiệu quả, đóng góp vào tăng trưởng đội ngũ\n- Đại sứ active có học viên đăng kí ít nhất 1 khóa học chính',
     columns: ['Giải', 'Số lượng Đại sứ mới active', 'Tổng doanh số Đại sứ mới active', 'Số lượng giải', 'Giá trị giải thưởng'],
@@ -70,9 +70,9 @@ const DEFAULT_AWARDS: Award[] = [
     order: 3,
   },
   {
-    id: 'ql-tieu-bieu-t09',
+    id: 'ql-tieu-bieu-t10',
     title: 'Quản lý tiêu biểu',
-    period: 'Tháng 09 Năm 2026',
+    period: 'Tháng 10 Năm 2026',
     category: 'month',
     mechanism: 'Điều kiện đề cử & xét giải:\n- Hoàn thành từ 100% mục tiêu cam kết theo cấp bậc\n- Thể hiện dấu ấn và ảnh hưởng tích cực trong đội ngũ và trong hệ thống Đại sứ Giáo dục Galaxy Education\n- Là tấm gương tiêu biểu của tinh thần sáng tạo, đột phá, tích cực và lan tỏa giá trị giáo dục\n- Đại sứ active có học viên đăng kí ít nhất 1 khóa học chính',
     columns: ['Quản lý', 'Thực đạt mục tiêu cam kết', 'Đại sứ mới active trong đội ngũ', 'Số lượng giải', 'Giá trị giải thưởng', 'Điều kiện đủ'],
@@ -85,12 +85,12 @@ const DEFAULT_AWARDS: Award[] = [
   },
 
   // ============================================================
-  // II. Thưởng Quý III Năm 2026
+  // II. Chương trình Thưởng Quý IV Năm 2026
   // ============================================================
   {
-    id: 'ds-gd-xuat-sac-q3',
+    id: 'ds-gd-xuat-sac-q4',
     title: 'Đại sứ Giáo dục xuất sắc',
-    period: 'Quý III Năm 2026',
+    period: 'Quý IV Năm 2026',
     category: 'quarter',
     mechanism: 'Thưởng ghi nhận nỗ lực tuyển sinh của Đại sứ, dựa trên số lượng học sinh tuyển sinh mới;\nHọc sinh mới: học sinh đăng ký các khóa học theo hình thức đăng kí khoá học chính;\nCác giải thưởng Top 1 - Top 2 - Top 3: Xét trao thưởng cho cá nhân đạt điều kiện chính cao nhất và thoả mãn mọi điều kiện khác;',
     columns: ['Giải', 'Chỉ tiêu số lượng học sinh mới', 'Số lượng giải', 'Giá trị giải thưởng', '', 'Điều kiện ràng buộc doanh số'],
@@ -103,9 +103,9 @@ const DEFAULT_AWARDS: Award[] = [
     order: 5,
   },
   {
-    id: 'ql-moi-thang-cap-q3',
+    id: 'ql-moi-thang-cap-q4',
     title: 'Quản lý mới thăng cấp',
-    period: 'Quý III Năm 2026',
+    period: 'Quý IV Năm 2026',
     category: 'quarter',
     mechanism: 'Thưởng ghi nhận nỗ lực vượt mục tiêu cấp bậc, xuất sắc Thăng cấp lên các cấp bậc tiếp theo của Đại sứ',
     columns: ['Đại sứ thăng cấp', 'Phần thưởng thăng cấp', '', ''],
@@ -118,24 +118,24 @@ const DEFAULT_AWARDS: Award[] = [
       { label: 'Giám đốc khu vực cấp cao', condition: 'Chứng nhận', quantity: '', prizeValue: '1,000,000', cellValues: ['Giám đốc khu vực cấp cao', 'Chứng nhận', 'Suất tham dự GEA', '1.000.000 ₫'] },
       { label: 'Giám đốc Vùng', condition: 'Chứng nhận', quantity: '', prizeValue: '1,000,000', cellValues: ['Giám đốc Vùng', 'Chứng nhận', 'Suất tham dự GEA', '1.000.000 ₫'] },
     ],
-    order: 7,
+    order: 6,
   },
   {
-    id: 'ql-tuyen-dung-q3',
+    id: 'ql-tuyen-dung-q4',
     title: 'Quản lý tuyển dụng xuất sắc',
-    period: 'Quý III Năm 2026',
+    period: 'Quý IV Năm 2026',
     category: 'quarter',
     mechanism: '- Thưởng ghi nhận Đại sứ tuyển dụng hiệu quả, đóng góp vào tăng trưởng đội ngũ\n- Đại sứ active có học viên đăng kí ít nhất 1 khóa học chính',
     columns: ['Giải', 'Số lượng Đại sứ mới active', 'Tổng doanh số Đại sứ mới active', 'Số lượng giải', 'Giá trị giải thưởng'],
     tiers: [
       { label: 'Top 1', condition: '>= 15', condition2: '>= 100,000,000đ', quantity: '1', prizeValue: '1,000,000', cellValues: ['Top 1', '>= 15', '>= 100.000.000đ', '1', '1.000.000 ₫'] },
     ],
-    order: 8,
+    order: 7,
   },
   {
-    id: 'ql-tieu-bieu-q3',
+    id: 'ql-tieu-bieu-q4',
     title: 'Quản lý tiêu biểu',
-    period: 'Quý III Năm 2026',
+    period: 'Quý IV Năm 2026',
     category: 'quarter',
     mechanism: '- Hoàn thành từ 100% mục tiêu cam kết theo cấp bậc\n- Thể hiện dấu ấn và ảnh hưởng tích cực trong đội ngũ và trong hệ thống Đại sứ Giáo dục Galaxy Education\n- Là tấm gương tiêu biểu của tinh thần sáng tạo, đột phá, tích cực và lan tỏa giá trị giáo dục\n- Đại sứ active có học viên đăng kí ít nhất 1 khóa học chính',
     columns: ['Quản lý', 'Thực đạt mục tiêu cam kết', 'Đại sứ mới active trong đội ngũ', 'Giá trị giải thưởng', 'Điều kiện đủ'],
@@ -144,7 +144,7 @@ const DEFAULT_AWARDS: Award[] = [
       { label: 'Cấp Phòng', condition: '>= 100%', condition2: '>= 20', quantity: '1', prizeValue: '1,000,000', cellValues: [`Cấp Phòng`, '>= 100%', '>= 20', '1.000.000 ₫', 'Thông qua đề xuất/ bình chọn/ xét duyệt dựa trên các yếu tố biểu dương khác'] },
       { label: 'Cấp Khu vực', condition: '>= 100%', condition2: '>= 30', quantity: '1', prizeValue: '2,000,000', cellValues: [`Cấp Khu vực`, '>= 100%', '>= 30', '2.000.000 ₫', 'Thông qua đề xuất/ bình chọn/ xét duyệt dựa trên các yếu tố biểu dương khác'] },
     ],
-    order: 9,
+    order: 8,
   },
 
   // ============================================================
@@ -161,7 +161,7 @@ const DEFAULT_AWARDS: Award[] = [
       { label: 'Top 1 - Top 3', condition: '3', condition2: '>= 800,000,000', quantity: '3', prizeValue: '100% chuyến du lịch quốc tế', cellValues: ['Top 1 - Top 3', '3', '800.000.000 ₫', '100% chuyến du lịch quốc tế'] },
       { label: 'Top 4 - Top 8', condition: '5', condition2: '>= 500,000,000', quantity: '5', prizeValue: '50% chuyến du lịch quốc tế', cellValues: ['Top 4 - Top 8', '5', '500.000.000 ₫', '50% chuyến du lịch quốc tế'] },
     ],
-    order: 10,
+    order: 9,
   },
   {
     id: 'ql-xuat-sac-k2',
@@ -174,7 +174,7 @@ const DEFAULT_AWARDS: Award[] = [
       { label: '20 tỷ', condition: '3', condition2: '>= 80', quantity: '3', prizeValue: '100% chuyến du lịch quốc tế', cellValues: ['20 tỷ', '3', '>= 80', '100% chuyến du lịch quốc tế', 'Chấp nhận và xuất sắc vượt qua thử thách'] },
       { label: '10 tỷ', condition: '5', condition2: '>= 40', quantity: '5', prizeValue: '50% chuyến du lịch quốc tế', cellValues: ['10 tỷ', '5', '>= 40', '50% chuyến du lịch quốc tế', 'Chấp nhận và xuất sắc vượt qua thử thách'] },
     ],
-    order: 11,
+    order: 10,
   },
 ];
 

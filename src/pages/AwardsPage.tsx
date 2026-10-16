@@ -158,7 +158,7 @@ function AwardCard({ award, index, theme }: { award: Award; index: number; theme
 
                           return cells.map((val, ci) => {
                             const valStr = String(val);
-                            const isMoney = valStr.includes(' đ');
+                            const isMoney = valStr.includes(' ₫') || valStr.includes(' đ') || /\d+[.,\d]*\s*[₫đ]/.test(valStr);
                             const isGEA = valStr.includes('GEA');
                             const isTravel = valStr.toLowerCase().includes('du lịch');
                             const isLabel = ci === 0 && colCount > 3;

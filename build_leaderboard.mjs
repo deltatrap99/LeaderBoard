@@ -28,9 +28,11 @@ function parseFile(filename, categoryType) {
       }
       // Remove embedded descriptions after the main title
       // e.g. "1. TOP 3 ĐẠI SỨ GIÁO DỤC XUẤT SẮC Số lượng học sinh..."
-      const titleMatch = firstCell.match(/^([1-4]\..+?(?:THÁNG \d+|QUÝ [IVX]+|KỲ [IVX]+))\s/i);
+      const titleMatch = firstCell.match(/^([1-5]\..+?(?:THÁNG \d+|QUÝ [IVX]+|KỲ [IVX]+|GEA))\s/i);
       if (titleMatch) {
         firstCell = titleMatch[1].trim();
+      } else if (firstCell.toLowerCase().includes('challenge') || firstCell.toLowerCase().includes('gea')) {
+        firstCell = '5. CHALLENGE ĐẠT VÉ GEA';
       } else {
         // Try to cut at known boundary words
         const cutPoints = ['Số lượng', 'Cơ chế', 'Doanh số xét', 'CÁC ĐẠI SỨ', 'Mã Đại sứ', 'DANH SÁCH'];
@@ -74,7 +76,7 @@ function parseFile(filename, categoryType) {
       let foundName = false;
       for (let c = 0; c < scanRow.length; c++) {
         const h = String(scanRow[c]).toLowerCase().trim();
-        if (h.includes('tên đại sứ') || h === 'tên') {
+        if (h.includes('tên đại sứ') || h === 'tên' || h.includes('họ và tên')) {
           foundName = true;
           break;
         }
@@ -90,7 +92,7 @@ function parseFile(filename, categoryType) {
         const h = String(scanRow[c]).toLowerCase().trim();
         if (!h) continue;
         if (h.includes('mã đại sứ') || h === 'mã' || h.includes('mã đs')) idCol = c;
-        else if (h.includes('tên đại sứ') || h === 'tên' || h.includes('tên đs')) nameCol = c;
+        else if (h.includes('tên đại sứ') || h === 'tên' || h.includes('tên đs') || h.includes('họ và tên')) nameCol = c;
         else if (h.includes('đạt/cận đạt') || h.includes('đạt/chưa đạt')) statusCol = c;
         else if (h === 'top') dataCols.push({ colIndex: c, label: String(scanRow[c]).trim() });
         else if (h.includes('thưởng') && !h.includes('doanh')) { /* skip reward column */ }
@@ -295,6 +297,8 @@ function parseFile(filename, categoryType) {
       }
     });
 
+    finalTopRankers.forEach((a, i) => { if (!a.rank) a.rank = i + 1; });
+
     // For quarter Top 3, pick first entries as top rankers
     if (isQuarterTop3 && finalTopRankers.length === 0) {
       const topCount = Math.min(3, ambassadors.length);
@@ -315,7 +319,11 @@ function parseFile(filename, categoryType) {
     // Normalize quarter category names
     if (categoryType === 'quarter') {
       if (finalTitle.toLowerCase().includes('top 3') && finalTitle.toLowerCase().includes('xuất sắc')) {
-        finalTitle = '1. TOP 3 ĐẠI SỨ GIÁO DỤC XUẤT SẮC QUÝ III';
+        finalTitle = '1. TOP 3 ĐẠI SỨ GIÁO DỤC XUẤT SẮC QUÝ IV';
+      } else if (finalTitle.toLowerCase().includes('đại sứ vàng')) {
+        finalTitle = '2. ĐẠI SỨ VÀNG QUÝ IV';
+      } else if (finalTitle.toLowerCase().includes('tuyển dụng')) {
+        finalTitle = '3. QUẢN LÝ TUYỂN DỤNG XUẤT SẮC QUÝ IV';
       }
     }
 
@@ -343,6 +351,7 @@ function parseFile(filename, categoryType) {
     else if (finalTitle.includes('TOP 3')) catId += 'top3';
     else if (finalTitle.includes('VÀNG')) catId += 'vang';
     else if (finalTitle.includes('QUẢN LÝ XUẤT SẮC')) catId += 'qlxs';
+    else if (finalTitle.toUpperCase().includes('CHALLENGE') || finalTitle.toUpperCase().includes('GEA')) catId += 'gea';
     else catId += Math.random().toString(36).substring(7);
 
     results.push({
@@ -554,7 +563,7 @@ function parseQuarterQLTieuBieu(rows) {
     if (!ambassadors.length) continue;
     
     const levelName = level || 'Khác';
-    const catTitle = `4.${subIdx}. QUẢN LÝ TIÊU BIỂU QUÝ III - ${levelName}`;
+    const catTitle = `4.${subIdx}. QUẢN LÝ TIÊU BIỂU QUÝ IV - ${levelName}`;
     
     results.push({
       categoryId: `cat_quarter_qltb_${subIdx}`,
@@ -710,10 +719,18 @@ function parseSemesterFile(rows, categoryType) {
 }
 
 // Build the leaderboard data
-const quarterResults = parseFile('q3.csv', 'quarter');
+const monthResults = parseFile('t7.csv', 'month');
+const quarterResults = parseFile(fs.existsSync('q4.csv') ? 'q4.csv' : 'q3.csv', 'quarter');
 // Move "Đại sứ bứt tốc" from quarter to challenge
 const buttocIdx = quarterResults.findIndex(c => c.categoryId === 'cat_quarter_buttoc');
 let challengeData = [];
+
+// Also add Month Challenge (Challenge đạt vé GEA) to challengeData
+const monthChallenge = monthResults.find(c => c.categoryId.includes('gea') || c.categoryName.toLowerCase().includes('gea'));
+if (monthChallenge) {
+  challengeData.push(monthChallenge);
+}
+
 if (buttocIdx >= 0) {
   const buttoc = quarterResults.splice(buttocIdx, 1)[0];
   // No podium for bứt tốc, only table
@@ -723,17 +740,17 @@ if (buttocIdx >= 0) {
   challengeData.push(buttoc);
 }
 const data = {
-  month: parseFile('t7.csv', 'month'),
+  month: monthResults,
   quarter: quarterResults,
   semester: parseFile('k2.csv', 'semester'),
   challenge: challengeData
 };
 
-// Ensure "4. QUẢN LÝ TIÊU BIỂU QUÝ III" is present in quarter results
+// Ensure "4. QUẢN LÝ TIÊU BIỂU QUÝ IV" is present in quarter results
 if (!data.quarter.some(c => c.categoryName.includes('QUẢN LÝ TIÊU BIỂU'))) {
   data.quarter.push({
     categoryId: 'cat_quarter_qltb',
-    categoryName: '4. QUẢN LÝ TIÊU BIỂU QUÝ III',
+    categoryName: '4. QUẢN LÝ TIÊU BIỂU QUÝ IV',
     topRankers: [],
     otherRankers: [],
     hasMultipleScores: false,
