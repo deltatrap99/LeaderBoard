@@ -91,6 +91,13 @@
           "highlight": true
         },
         {
+          "id": "16691",
+          "name": "Đỗ Thành Long",
+          "score": 18350000,
+          "score2": 0,
+          "highlight": true
+        },
+        {
           "id": "16038",
           "name": "Nguyễn Hà",
           "score": 17360000,
@@ -346,16 +353,16 @@
           "highlight": true
         },
         {
-          "id": "2784",
-          "name": "Phạm Thị Thu Thủy",
-          "score": 142240480,
+          "id": "15471",
+          "name": "Trần Trung Thu",
+          "score": 162081480,
           "score2": 0,
           "highlight": true
         },
         {
-          "id": "15471",
-          "name": "Trần Trung Thu",
-          "score": 140481480,
+          "id": "2784",
+          "name": "Phạm Thị Thu Thủy",
+          "score": 142240480,
           "score2": 0,
           "highlight": true
         },
@@ -367,16 +374,16 @@
           "highlight": true
         },
         {
-          "id": "15996",
-          "name": "Nguyễn Thuỷ",
-          "score": 118803400,
+          "id": "4777",
+          "name": "Nguyễn Thị Hương",
+          "score": 122345000,
           "score2": 0,
           "highlight": true
         },
         {
-          "id": "4777",
-          "name": "Nguyễn Thị Hương",
-          "score": 118445000,
+          "id": "15996",
+          "name": "Nguyễn Thuỷ",
+          "score": 118803400,
           "score2": 0,
           "highlight": true
         },
@@ -514,6 +521,13 @@
           "highlight": true
         },
         {
+          "id": "16117",
+          "name": "Lê Tâm",
+          "score": 63588800,
+          "score2": 0,
+          "highlight": true
+        },
+        {
           "id": "2905",
           "name": "Lê Thị Thanh Yên",
           "score": 61700700,
@@ -535,9 +549,9 @@
           "highlight": true
         },
         {
-          "id": "16117",
-          "name": "Lê Tâm",
-          "score": 56388800,
+          "id": "11734",
+          "name": "Đặng Thị Chín",
+          "score": 56991800,
           "score2": 0,
           "highlight": true
         },
@@ -591,6 +605,13 @@
           "highlight": true
         },
         {
+          "id": "14645",
+          "name": "Lý Minh",
+          "score": 49366000,
+          "score2": 0,
+          "highlight": true
+        },
+        {
           "id": "9412",
           "name": "Nguyễn Thị Ngọc",
           "score": 48890600,
@@ -605,9 +626,9 @@
           "highlight": true
         },
         {
-          "id": "14645",
-          "name": "Lý Minh",
-          "score": 48026000,
+          "id": "14435",
+          "name": "Phạm Hải Yến",
+          "score": 46308000,
           "score2": 0,
           "highlight": true
         },
@@ -629,13 +650,6 @@
           "id": "10701",
           "name": "Hồ Thị Nhật Phương",
           "score": 45110000,
-          "score2": 0,
-          "highlight": true
-        },
-        {
-          "id": "11734",
-          "name": "Đặng Thị Chín",
-          "score": 44991800,
           "score2": 0,
           "highlight": true
         },
@@ -717,6 +731,13 @@
           "highlight": true
         },
         {
+          "id": "3276",
+          "name": "Nguyễn Thanh Hương",
+          "score": 41090000,
+          "score2": 0,
+          "highlight": true
+        },
+        {
           "id": "12008",
           "name": "Thạch Thị Đào Liên",
           "score": 40657000,
@@ -727,20 +748,6 @@
           "id": "4295",
           "name": "Tạ Hương",
           "score": 40600000,
-          "score2": 0,
-          "highlight": true
-        },
-        {
-          "id": "14435",
-          "name": "Phạm Hải Yến",
-          "score": 39708000,
-          "score2": 0,
-          "highlight": true
-        },
-        {
-          "id": "3276",
-          "name": "Nguyễn Thanh Hương",
-          "score": 38410000,
           "score2": 0,
           "highlight": true
         },
@@ -897,6 +904,16 @@
           "region": "Trưởng nhóm"
         },
         {
+          "id": "15471",
+          "name": "Trần Trung Thu",
+          "score": 1.48135128,
+          "score2": 0,
+          "scoreLabel": "Thực đạt mục tiêu cam kết",
+          "score2Label": "Số đại sứ mới active trong đội ngũ",
+          "highlight": false,
+          "region": "Trưởng nhóm"
+        },
+        {
           "id": "11163",
           "name": "Nguyễn Nhài",
           "score": 1.43836625,
@@ -917,19 +934,9 @@
           "region": "Trưởng nhóm"
         },
         {
-          "id": "15471",
-          "name": "Trần Trung Thu",
-          "score": 1.34311128,
-          "score2": 0,
-          "scoreLabel": "Thực đạt mục tiêu cam kết",
-          "score2Label": "Số đại sứ mới active trong đội ngũ",
-          "highlight": false,
-          "region": "Trưởng nhóm"
-        },
-        {
           "id": "12229",
           "name": "Trần Thị Xuân",
-          "score": 1.185309,
+          "score": 1.187453,
           "score2": 2,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2Label": "Số đại sứ mới active trong đội ngũ",
@@ -960,7 +967,7 @@
           "id": "15421",
           "name": "Chu Thi Ngoan",
           "score": 1.0651806,
-          "score2": 0,
+          "score2": 1,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2Label": "Số đại sứ mới active trong đội ngũ",
           "highlight": false,
@@ -969,7 +976,7 @@
         {
           "id": "4777",
           "name": "Nguyễn Thị Hương",
-          "score": 1.019654,
+          "score": 1.044614,
           "score2": 0,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2Label": "Số đại sứ mới active trong đội ngũ",
@@ -1021,7 +1028,7 @@
         {
           "id": "9960",
           "name": "Đường Thị Thương",
-          "score": 0.9485947185,
+          "score": 0.9730171185,
           "score2": 5,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2Label": "Số đại sứ mới active trong đội ngũ",
@@ -1051,7 +1058,7 @@
         {
           "id": "11126",
           "name": "Thái Vui",
-          "score": 0.466590136,
+          "score": 0.466804536,
           "score2": 6,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2Label": "Số đại sứ mới active trong đội ngũ",
@@ -1091,7 +1098,7 @@
         {
           "id": "2112",
           "name": "Nguyễn Thị Ngoan",
-          "score": 0.33478505384615387,
+          "score": 0.33973274615384613,
           "score2": 0,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2Label": "Số đại sứ mới active trong đội ngũ",
@@ -1113,8 +1120,8 @@
         {
           "id": "2121",
           "name": "Mai Thị Tố Nga",
-          "score": 0.7682141408163266,
-          "score2": 5,
+          "score": 0.7690892428571429,
+          "score2": 6,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2Label": "Số đại sứ mới active trong đội ngũ",
           "highlight": false,
@@ -1123,8 +1130,8 @@
         {
           "id": "2086",
           "name": "Lê Thanh Thúy",
-          "score": 0.6938281918367347,
-          "score2": 19,
+          "score": 0.6940469673469388,
+          "score2": 20,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2Label": "Số đại sứ mới active trong đội ngũ",
           "highlight": false,
@@ -1133,7 +1140,7 @@
         {
           "id": "2772",
           "name": "Nguyễn Thị Hảo",
-          "score": 0.6007215739795918,
+          "score": 0.6030725943877551,
           "score2": 3,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2Label": "Số đại sứ mới active trong đội ngũ",
@@ -1143,7 +1150,7 @@
         {
           "id": "10899",
           "name": "Nguyễn Thị Hường",
-          "score": 0.3234792298469388,
+          "score": 0.3298935155612245,
           "score2": 11,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2Label": "Số đại sứ mới active trong đội ngũ",
@@ -1153,7 +1160,7 @@
         {
           "id": "10911",
           "name": "Phạm Thị Huệ",
-          "score": 0.2774941862244898,
+          "score": 0.2775488801020408,
           "score2": 7,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2Label": "Số đại sứ mới active trong đội ngũ",
@@ -1163,7 +1170,7 @@
         {
           "id": "9769",
           "name": "Trần Thị Ngọc Dung",
-          "score": 0.22108936326530612,
+          "score": 0.22318568979591838,
           "score2": 2,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2Label": "Số đại sứ mới active trong đội ngũ",
@@ -1296,7 +1303,7 @@
           "id": "15471",
           "name": "Trần Trung Thu",
           "score": 28,
-          "score2": 766797480,
+          "score2": 788397480,
           "highlight": true
         },
         {
@@ -1330,56 +1337,56 @@
         {
           "id": "2086",
           "name": "Lê Thanh Thúy",
-          "score": 27599171666,
+          "score": 27630081666,
           "score2": 0,
           "highlight": false
         },
         {
           "id": "10899",
           "name": "Nguyễn Thị Hường",
-          "score": 23685945460,
+          "score": 23721565460,
           "score2": 0,
           "highlight": false
         },
         {
           "id": "2121",
           "name": "Mai Thị Tố Nga",
-          "score": 14547688760,
+          "score": 14571398760,
           "score2": 0,
           "highlight": false
         },
         {
           "id": "2772",
           "name": "Nguyễn Thị Hảo",
-          "score": 13727564810,
+          "score": 13734764810,
           "score2": 0,
           "highlight": false
         },
         {
           "id": "10911",
           "name": "Phạm Thị Huệ",
-          "score": 13302472480,
+          "score": 13303812480,
           "score2": 0,
           "highlight": false
         },
         {
           "id": "9769",
           "name": "Trần Thị Ngọc Dung",
-          "score": 8616120240,
+          "score": 8628960240,
           "score2": 0,
           "highlight": false
         },
         {
           "id": "9960",
           "name": "Đường Thị Thương",
-          "score": 8355331740,
+          "score": 8402211740,
           "score2": 0,
           "highlight": false
         },
         {
           "id": "11126",
           "name": "Thái Vui",
-          "score": 7546757120,
+          "score": 7548097120,
           "score2": 0,
           "highlight": false
         },
@@ -1393,14 +1400,14 @@
         {
           "id": "5792",
           "name": "Bùi Thị Hằng",
-          "score": 5288790030,
+          "score": 5291470030,
           "score2": 0,
           "highlight": false
         },
         {
           "id": "2059",
           "name": "Nguyễn Văn Hưng",
-          "score": 5248901760,
+          "score": 5261741760,
           "score2": 0,
           "highlight": false
         }
