@@ -2457,45 +2457,20 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "163,99%"
+              "value": "131,38%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "6"
             }
           ],
-          "score": 163.99,
+          "score": 131.38,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 6,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
         }
       ],
       "otherRankers": [
-        {
-          "id": "15471",
-          "name": "Trần Trung Thu",
-          "region": "Cấp Nhóm",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Cấp bậc",
-              "value": "Trưởng nhóm"
-            },
-            {
-              "label": "Thực đạt mục tiêu cam kết",
-              "value": "148,14%"
-            },
-            {
-              "label": "Số đại sứ mới active trong đội ngũ",
-              "value": "0"
-            }
-          ],
-          "score": 148.14,
-          "scoreLabel": "Thực đạt mục tiêu cam kết",
-          "score2": 0,
-          "score2Label": "Số đại sứ mới active trong đội ngũ"
-        },
         {
           "id": "11163",
           "name": "Nguyễn Nhài",
@@ -2509,14 +2484,14 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "143,84%"
+              "value": "137,44%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "0"
             }
           ],
-          "score": 143.84,
+          "score": 137.44,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 0,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -2547,6 +2522,31 @@
           "score2Label": "Số đại sứ mới active trong đội ngũ"
         },
         {
+          "id": "15471",
+          "name": "Trần Trung Thu",
+          "region": "Cấp Nhóm",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Cấp bậc",
+              "value": "Trưởng nhóm"
+            },
+            {
+              "label": "Thực đạt mục tiêu cam kết",
+              "value": "126,25%"
+            },
+            {
+              "label": "Số đại sứ mới active trong đội ngũ",
+              "value": "0"
+            }
+          ],
+          "score": 126.25,
+          "scoreLabel": "Thực đạt mục tiêu cam kết",
+          "score2": 0,
+          "score2Label": "Số đại sứ mới active trong đội ngũ"
+        },
+        {
           "id": "12229",
           "name": "Trần Thị Xuân",
           "region": "Cấp Nhóm",
@@ -2559,14 +2559,14 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "118,75%"
+              "value": "111,71%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "2"
             }
           ],
-          "score": 118.75,
+          "score": 111.71,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 2,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -2584,14 +2584,14 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "117,61%"
+              "value": "111,43%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "0"
             }
           ],
-          "score": 117.61,
+          "score": 111.43,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 0,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -2647,31 +2647,6 @@
           "score2Label": "Số đại sứ mới active trong đội ngũ"
         },
         {
-          "id": "4777",
-          "name": "Nguyễn Thị Hương",
-          "region": "Cấp Nhóm",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Cấp bậc",
-              "value": "Trưởng nhóm"
-            },
-            {
-              "label": "Thực đạt mục tiêu cam kết",
-              "value": "104,46%"
-            },
-            {
-              "label": "Số đại sứ mới active trong đội ngũ",
-              "value": "0"
-            }
-          ],
-          "score": 104.46,
-          "scoreLabel": "Thực đạt mục tiêu cam kết",
-          "score2": 0,
-          "score2Label": "Số đại sứ mới active trong đội ngũ"
-        },
-        {
           "id": "10449",
           "name": "Nguyen Thi Hong",
           "region": "Cấp Nhóm",
@@ -2697,6 +2672,31 @@
           "score2Label": "Số đại sứ mới active trong đội ngũ"
         },
         {
+          "id": "11412",
+          "name": "Tống Tuyến",
+          "region": "Cấp Nhóm",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Cấp bậc",
+              "value": "Trưởng nhóm"
+            },
+            {
+              "label": "Thực đạt mục tiêu cam kết",
+              "value": "82,83%"
+            },
+            {
+              "label": "Số đại sứ mới active trong đội ngũ",
+              "value": "0"
+            }
+          ],
+          "score": 82.83,
+          "scoreLabel": "Thực đạt mục tiêu cam kết",
+          "score2": 0,
+          "score2Label": "Số đại sứ mới active trong đội ngũ"
+        },
+        {
           "id": "5792",
           "name": "Bùi Thị Hằng",
           "region": "Cấp Phòng",
@@ -2709,14 +2709,14 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "129,27%"
+              "value": "121,40%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "4"
             }
           ],
-          "score": 129.27,
+          "score": 121.4,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 4,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -2734,14 +2734,14 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "121,06%"
+              "value": "119,58%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "3"
             }
           ],
-          "score": 121.06,
+          "score": 119.58,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 3,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -2759,14 +2759,14 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "97,30%"
+              "value": "92,59%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "5"
             }
           ],
-          "score": 97.3,
+          "score": 92.59,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 5,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -2784,41 +2784,16 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "82,72%"
+              "value": "69,43%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "3"
             }
           ],
-          "score": 82.72,
+          "score": 69.43,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 3,
-          "score2Label": "Số đại sứ mới active trong đội ngũ"
-        },
-        {
-          "id": "2784",
-          "name": "Phạm Thị Thu Thủy",
-          "region": "Cấp Phòng",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Cấp bậc",
-              "value": "Trưởng phòng cấp cao"
-            },
-            {
-              "label": "Thực đạt mục tiêu cam kết",
-              "value": "48,40%"
-            },
-            {
-              "label": "Số đại sứ mới active trong đội ngũ",
-              "value": "1"
-            }
-          ],
-          "score": 48.4,
-          "scoreLabel": "Thực đạt mục tiêu cam kết",
-          "score2": 1,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
         },
         {
@@ -2834,14 +2809,14 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "46,94%"
+              "value": "44,12%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "6"
             }
           ],
-          "score": 46.94,
+          "score": 44.12,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 6,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -2884,16 +2859,41 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "42,76%"
+              "value": "42,51%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "0"
             }
           ],
-          "score": 42.76,
+          "score": 42.51,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 0,
+          "score2Label": "Số đại sứ mới active trong đội ngũ"
+        },
+        {
+          "id": "2784",
+          "name": "Phạm Thị Thu Thủy",
+          "region": "Cấp Phòng",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Cấp bậc",
+              "value": "Trưởng phòng cấp cao"
+            },
+            {
+              "label": "Thực đạt mục tiêu cam kết",
+              "value": "41,23%"
+            },
+            {
+              "label": "Số đại sứ mới active trong đội ngũ",
+              "value": "1"
+            }
+          ],
+          "score": 41.23,
+          "scoreLabel": "Thực đạt mục tiêu cam kết",
+          "score2": 1,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
         },
         {
@@ -2909,14 +2909,14 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "39,80%"
+              "value": "36,95%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "2"
             }
           ],
-          "score": 39.8,
+          "score": 36.95,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 2,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -2934,14 +2934,14 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "33,97%"
+              "value": "30,97%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "0"
             }
           ],
-          "score": 33.97,
+          "score": 30.97,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 0,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -2959,14 +2959,14 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "76,91%"
+              "value": "69,94%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "6"
             }
           ],
-          "score": 76.91,
+          "score": 69.94,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 6,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -2984,14 +2984,14 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "69,40%"
+              "value": "61,24%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "20"
             }
           ],
-          "score": 69.4,
+          "score": 61.24,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 20,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -3009,14 +3009,14 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "60,31%"
+              "value": "59,19%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "3"
             }
           ],
-          "score": 60.31,
+          "score": 59.19,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 3,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -3034,14 +3034,14 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "33,02%"
+              "value": "30,47%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "11"
             }
           ],
-          "score": 33.02,
+          "score": 30.47,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 11,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -3059,14 +3059,14 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "27,82%"
+              "value": "26,15%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "7"
             }
           ],
-          "score": 27.82,
+          "score": 26.15,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 7,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -3084,14 +3084,14 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "22,32%"
+              "value": "20,30%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "2"
             }
           ],
-          "score": 22.32,
+          "score": 20.3,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 2,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
