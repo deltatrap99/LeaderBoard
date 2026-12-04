@@ -2,8 +2,11 @@ import type { CategoryResult } from '../data/liveData';
 import { Podium } from './Podium';
 import { Trophy, Clock } from 'lucide-react';
 import { motion } from 'framer-motion';
+import { useFestive } from '../hooks/useFestive';
+import { SnowCap } from './SnowCap';
 
 export function LeaderboardCard({ data, index, theme = 'blue', lastUpdated }: { data: CategoryResult, index: number, theme?: string, lastUpdated?: Date | null }) {
+  const [festive] = useFestive();
   const getInitials = (name: string) => name.split(' ').map(n => n[0]).join('').substring(0, 2).toUpperCase();
   const isBlue = theme === 'blue';
 
@@ -127,12 +130,15 @@ export function LeaderboardCard({ data, index, theme = 'blue', lastUpdated }: { 
       }`}
     >
       {/* Card Header — Galaxy Blue gradient */}
-      <div className="relative px-4 sm:px-6 py-4 sm:py-5 flex items-start justify-between overflow-hidden bg-gradient-to-r from-[#1B3A7A] via-[#1a4fa0] to-[#2563eb]">
-        <div className="flex-1 min-w-0 relative z-10 w-full flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+      <div className={`relative px-4 sm:px-6 py-4 sm:py-5 flex items-start justify-between overflow-hidden bg-gradient-to-r ${
+        festive ? 'from-[#7f1d1d] via-[#b91c1c] to-[#166534]' : 'from-[#1B3A7A] via-[#1a4fa0] to-[#2563eb]'
+      }`}>
+        {festive && <SnowCap />}
+        <div className={`flex-1 min-w-0 relative z-10 w-full flex flex-col sm:flex-row sm:items-center justify-between gap-4 ${festive ? 'pt-2' : ''}`}>
           <div className="flex-1">
             <h2 className="text-base sm:text-xl font-heading font-extrabold text-white flex items-center gap-2 sm:gap-3 select-none">
               <div className="p-2 bg-white/15 rounded-xl backdrop-blur-sm shrink-0">
-                <Trophy className="w-5 h-5 text-amber-400" />
+                {festive ? <span className="text-lg leading-none" aria-hidden="true">🎄</span> : <Trophy className="w-5 h-5 text-amber-400" />}
               </div>
               <span className="truncate">{data.categoryName.toLowerCase().includes('kỳ') ? data.categoryName.replace(/\s*-\s*Cấp\s+(Nhóm|Phòng|Khu\s*vực)/i, '') : data.categoryName}</span>
             </h2>

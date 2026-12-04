@@ -1,7 +1,11 @@
 import React from 'react';
 import { useLocation } from 'react-router-dom';
 import logo from '../assets/ge-logo.png';
-import { Moon, Sun, Sparkles, Award, BarChart3, Gift, FileText, Medal , Flame} from 'lucide-react';
+import { Moon, Sun, Sparkles, Award, BarChart3, Gift, FileText, Medal , Flame, TreePine} from 'lucide-react';
+import { useFestive } from '../hooks/useFestive';
+import { Snowfall } from './Snowfall';
+import { FestiveGarland } from './FestiveGarland';
+import { SnowDrift } from './SnowCap';
 
 interface LayoutProps {
   heroContent: React.ReactNode;
@@ -17,6 +21,7 @@ interface LayoutProps {
 
 export function Layout({ heroContent, bodyContent, theme = 'blue', onToggleTheme, footerText, footerLinks, headerTagline }: LayoutProps) {
   const isBlue = theme === 'blue';
+  const [festive, setFestive] = useFestive();
   const location = useLocation();
   const currentPath = location.pathname;
 
@@ -31,8 +36,17 @@ export function Layout({ heroContent, bodyContent, theme = 'blue', onToggleTheme
     <div className={`min-h-screen font-body selection:bg-yellow-500/30 transition-all duration-700 overflow-x-hidden`}
       style={{ background: isBlue ? '#f0f4f8' : '#0a0f1e', color: isBlue ? '#1e293b' : '#dbe1ff' }}
     >
-      {/* Header — Galaxy Blue luôn */}
-      <header className="sticky top-0 z-50 bg-gradient-to-r from-[#1B3A7A] via-[#1a4fa0] to-[#1B3A7A] shadow-[0_4px_20px_rgba(27,58,122,0.3)]">
+      {festive && <Snowfall />}
+
+      {/* Header — Galaxy Blue luôn (đỏ Giáng sinh khi bật giao diện lễ hội) */}
+      <header
+        className={`sticky top-0 z-50 bg-gradient-to-r ${
+          festive
+            ? 'from-[#7f1d1d] via-[#b91c1c] to-[#7f1d1d] shadow-[0_4px_20px_rgba(127,29,29,0.4)]'
+            : 'from-[#1B3A7A] via-[#1a4fa0] to-[#1B3A7A] shadow-[0_4px_20px_rgba(27,58,122,0.3)]'
+        }`}
+      >
+        {festive && <FestiveGarland />}
         <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-2.5 sm:py-3 flex items-center justify-between gap-2">
           <div className="flex items-center gap-3">
             <a href="/" className="flex items-center gap-3">
@@ -47,6 +61,19 @@ export function Layout({ heroContent, bodyContent, theme = 'blue', onToggleTheme
             </div>
           </div>
           <div className="flex items-center gap-2 sm:gap-3">
+            <button
+              onClick={() => setFestive(!festive)}
+              aria-pressed={festive}
+              title="Giao diện Giáng sinh + Năm mới"
+              className={`group flex items-center gap-1.5 sm:gap-2 px-2.5 sm:px-4 py-1.5 sm:py-2 rounded-full border transition-all duration-300 text-xs font-medium shrink-0 ${
+                festive
+                  ? 'border-emerald-300/60 bg-emerald-600/40 hover:bg-emerald-600/60 text-white'
+                  : 'border-white/25 bg-white/10 hover:bg-white/20 text-white'
+              }`}
+            >
+              <TreePine size={14} className={festive ? 'text-emerald-200' : 'text-emerald-300 group-hover:text-white transition-colors'} />
+              <span className="hidden sm:inline">{festive ? 'Tắt Giáng sinh' : 'Giáng sinh'}</span>
+            </button>
             {onToggleTheme && (
               <button
                 onClick={onToggleTheme}
@@ -79,7 +106,7 @@ export function Layout({ heroContent, bodyContent, theme = 'blue', onToggleTheme
         </div>
 
         {/* Page Navigation */}
-        <div className="bg-[#132e63]/80 border-t border-white/[0.08]">
+        <div className={`border-t border-white/[0.08] ${festive ? 'bg-[#14532d]/90' : 'bg-[#132e63]/80'}`}>
           <div className="max-w-7xl mx-auto px-2 sm:px-6 lg:px-8 flex gap-0.5 sm:gap-1 overflow-x-auto no-scrollbar">
             {pageNav.map(nav => {
               const isActive = currentPath === nav.path;
@@ -117,7 +144,11 @@ export function Layout({ heroContent, bodyContent, theme = 'blue', onToggleTheme
       {/* Hero Banner — Gradient xanh sống động */}
       <div className="relative overflow-hidden"
         style={{
-          background: isBlue
+          background: festive
+            ? (isBlue
+              ? 'linear-gradient(135deg, #7f1d1d 0%, #b91c1c 35%, #15803d 75%, #166534 100%)'
+              : 'linear-gradient(135deg, #1c0a0a 0%, #4a0f0f 40%, #0f2f1c 100%)')
+            : isBlue
             ? 'linear-gradient(135deg, #1B3A7A 0%, #1a4fa0 30%, #2563eb 60%, #3b82f6 100%)'
             : 'linear-gradient(135deg, #0f172a 0%, #1e1b4b 40%, #312e81 100%)',
         }}
@@ -129,6 +160,15 @@ export function Layout({ heroContent, bodyContent, theme = 'blue', onToggleTheme
 
         {/* Hero content */}
         <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 sm:pt-14 pb-28 sm:pb-36">
+          {festive && (
+            <div className="flex justify-center mb-4 sm:mb-6">
+              <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/15 border border-amber-300/50 text-amber-200 text-[11px] sm:text-sm font-bold tracking-wide backdrop-blur-sm">
+                <span aria-hidden="true">🎄</span>
+                Merry Christmas &amp; Happy New Year 2027
+                <span aria-hidden="true">🎆</span>
+              </span>
+            </div>
+          )}
           {heroContent}
         </div>
 
@@ -148,9 +188,19 @@ export function Layout({ heroContent, bodyContent, theme = 'blue', onToggleTheme
       </div>
 
       {/* Footer */}
+      {festive && (
+        <div style={{ background: isBlue ? '#f0f4f8' : '#0a0f1e' }}>
+          <SnowDrift dark={!isBlue} />
+        </div>
+      )}
       <footer className={`py-8 text-center text-xs ${
-        isBlue ? 'text-slate-400 bg-[#f0f4f8]' : 'text-gray-500 bg-[#0a0f1e]'
+        festive ? (isBlue ? 'text-slate-500 bg-white' : 'text-slate-300 bg-[#cbd5e1]/10') : (isBlue ? 'text-slate-400 bg-[#f0f4f8]' : 'text-gray-500 bg-[#0a0f1e]')
       }`}>
+        {festive && (
+          <p className="mb-3 text-sm sm:text-base font-bold text-red-600">
+            <span aria-hidden="true">🎄</span> Giáng sinh an lành · Chúc mừng năm mới 2027 <span aria-hidden="true">🎆</span>
+          </p>
+        )}
         {footerLinks && footerLinks.length > 0 && (
           <div className="flex justify-center gap-6 mb-3">
             {footerLinks.map((link, i) => (
