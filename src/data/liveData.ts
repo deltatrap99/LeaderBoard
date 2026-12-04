@@ -25,6 +25,7 @@ export interface CategoryResult {
   hasMultipleScores?: boolean;
   scoreLabels?: string[];
   isUpdating?: boolean;   // Đánh dấu hạng mục đang cập nhật giải
+  totalRankers?: number;  // Tổng số người trong hạng mục trước khi giới hạn hiển thị
 }
 
 export interface LeaderboardData {
@@ -38,12 +39,34 @@ export interface LeaderboardData {
  * Fetch leaderboard data from Vercel API (cached, pre-parsed JSON).
  * Fallback: fetch directly from Apps Script URL.
  */
+/** Mỗi hạng mục chỉ hiển thị tối đa số người này (bục vinh danh + bảng gộp lại). */
+export const MAX_RANKERS_PER_CATEGORY = 30;
+
+/**
+ * Giới hạn số người mỗi hạng mục. Giữ nguyên thứ tự: bục vinh danh trước,
+ * rồi đến bảng (người đủ điều kiện đã được xếp trước người chưa đủ).
+ */
+export function capCategories(data: LeaderboardData, max = MAX_RANKERS_PER_CATEGORY): LeaderboardData {
+  const cap = (c: CategoryResult): CategoryResult => {
+    const total = (c.topRankers || []).length + (c.otherRankers || []).length;
+    const top = (c.topRankers || []).slice(0, max);
+    const others = (c.otherRankers || []).slice(0, Math.max(0, max - top.length));
+    return { ...c, topRankers: top, otherRankers: others, totalRankers: total };
+  };
+  return {
+    month: (data.month || []).map(cap),
+    quarter: (data.quarter || []).map(cap),
+    challenge: (data.challenge || []).map(cap),
+    semester: (data.semester || []).map(cap),
+  };
+}
+
 export async function fetchLeaderboardData(_sheetUrl?: string): Promise<LeaderboardData> {
   // Try Vercel API first (has CDN cache)
   try {
     const res = await fetch('/api/leaderboard');
     if (res.ok) {
-      return await res.json();
+      return capCategories(await res.json());
     }
   } catch {
     // Fallback below
@@ -55,7 +78,7 @@ export async function fetchLeaderboardData(_sheetUrl?: string): Promise<Leaderbo
     try {
       const res = await fetch(`${appsScriptUrl}?action=leaderboard`);
       if (res.ok) {
-        return await res.json();
+        return capCategories(await res.json());
       }
     } catch {
       // Fallback below

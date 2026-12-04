@@ -54,7 +54,7 @@ export function LeaderboardPage() {
 
   const currentData = data ? data[activeTab] : [];
   const isBlue = theme === 'blue';
-  const totalAmbassadors = currentData.reduce((acc, cat) => acc + cat.topRankers.length + cat.otherRankers.length, 0);
+  const totalAmbassadors = currentData.reduce((acc, cat) => acc + (cat.totalRankers ?? cat.topRankers.length + cat.otherRankers.length), 0);
 
   // Announcement bar icon
   const announcementIcons = {

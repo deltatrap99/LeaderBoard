@@ -87,10 +87,10 @@
           "columns": [
             {
               "label": "Doanh số cá nhân",
-              "value": "30.102.000"
+              "value": "36.438.000"
             }
           ],
-          "score": 30102000,
+          "score": 36438000,
           "scoreLabel": "Doanh số cá nhân"
         },
         {
@@ -864,6 +864,20 @@
           "scoreLabel": "Doanh số cá nhân"
         },
         {
+          "id": "16150",
+          "name": "Nguyễn Thị Việt Hà",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "4.900.000"
+            }
+          ],
+          "score": 4900000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
           "id": "16565",
           "name": "Đinh Thị Huyền Nga",
           "highlight": false,
@@ -903,6 +917,20 @@
             }
           ],
           "score": 4160000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "14180",
+          "name": "Hoàng Oanh",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "4.125.000"
+            }
+          ],
+          "score": 4125000,
           "scoreLabel": "Doanh số cá nhân"
         },
         {
@@ -1127,34 +1155,6 @@
             }
           ],
           "score": 1400000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "11531",
-          "name": "Nhữ Thị Thu Hằng",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "804.000"
-            }
-          ],
-          "score": 804000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "4313",
-          "name": "Đoàn Thị Hoài Thương",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "199.000"
-            }
-          ],
-          "score": 199000,
           "scoreLabel": "Doanh số cá nhân"
         }
       ],
