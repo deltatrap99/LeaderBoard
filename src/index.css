@@ -54,6 +54,16 @@
   100% { background-position: 0% 50%; }
 }
 
+/* Giao diện Giáng sinh + Năm mới: bóng đèn nhấp nháy */
+@keyframes bulbTwinkle {
+  0%, 100% { opacity: 1; box-shadow: 0 0 8px 2px currentColor; }
+  50% { opacity: 0.45; box-shadow: 0 0 2px 0 currentColor; }
+}
+.festive-bulb { animation: bulbTwinkle 1.8s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .festive-bulb { animation: none; box-shadow: 0 0 6px 1px currentColor; }
+}
+
 /* No scrollbar utility */
 .no-scrollbar::-webkit-scrollbar { display: none; }
 .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
