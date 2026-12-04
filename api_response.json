@@ -2,175 +2,14 @@
   "month": [
     {
       "categoryId": "cat_month_dsm",
-      "categoryName": "1. THƯỞNG ĐẠI SỨ MỚI THÁNG 11",
-      "topRankers": [
-        {
-          "id": "16571",
-          "name": "Nguyễn Uyên",
-          "highlight": true,
-          "status": "đủ điều kiện xét giải",
-          "columns": [
-            {
-              "label": "Ngày tham gia",
-              "value": "23/10/2026"
-            },
-            {
-              "label": "Doanh số cá nhân",
-              "value": "42.180.000"
-            }
-          ],
-          "score2": "23/10/2026",
-          "score2Label": "Ngày tham gia",
-          "score": 42180000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "16050",
-          "name": "Phạm Vang",
-          "highlight": true,
-          "status": "đủ điều kiện xét giải",
-          "columns": [
-            {
-              "label": "Ngày tham gia",
-              "value": "03/09/2026"
-            },
-            {
-              "label": "Doanh số cá nhân",
-              "value": "33.015.000"
-            }
-          ],
-          "score2": "03/09/2026",
-          "score2Label": "Ngày tham gia",
-          "score": 33015000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "16385",
-          "name": "Tạ Lan",
-          "highlight": true,
-          "status": "đủ điều kiện xét giải",
-          "columns": [
-            {
-              "label": "Ngày tham gia",
-              "value": "06/10/2026"
-            },
-            {
-              "label": "Doanh số cá nhân",
-              "value": "32.115.200"
-            }
-          ],
-          "score2": "06/10/2026",
-          "score2Label": "Ngày tham gia",
-          "score": 32115200,
-          "scoreLabel": "Doanh số cá nhân"
-        }
-      ],
+      "categoryName": "1. THƯỞNG ĐẠI SỨ MỚI THÁNG 12",
+      "topRankers": [],
       "otherRankers": [
         {
-          "id": "16687",
-          "name": "Nguyễn Thị Xuyến",
-          "highlight": true,
-          "status": "đủ điều kiện xét giải",
-          "columns": [
-            {
-              "label": "Ngày tham gia",
-              "value": "02/11/2026"
-            },
-            {
-              "label": "Doanh số cá nhân",
-              "value": "29.700.000"
-            }
-          ],
-          "score2": "02/11/2026",
-          "score2Label": "Ngày tham gia",
-          "score": 29700000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "16113",
-          "name": "Nguyễn Thị Thanh Hoà",
-          "highlight": true,
-          "status": "đủ điều kiện xét giải",
-          "columns": [
-            {
-              "label": "Ngày tham gia",
-              "value": "09/09/2026"
-            },
-            {
-              "label": "Doanh số cá nhân",
-              "value": "26.007.000"
-            }
-          ],
-          "score2": "09/09/2026",
-          "score2Label": "Ngày tham gia",
-          "score": 26007000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "16756",
-          "name": "Phạm Thị Hương",
-          "highlight": true,
-          "status": "đủ điều kiện xét giải",
-          "columns": [
-            {
-              "label": "Ngày tham gia",
-              "value": "17/11/2026"
-            },
-            {
-              "label": "Doanh số cá nhân",
-              "value": "25.887.000"
-            }
-          ],
-          "score2": "17/11/2026",
-          "score2Label": "Ngày tham gia",
-          "score": 25887000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "16707",
-          "name": "Tạ Quyên",
-          "highlight": true,
-          "status": "đủ điều kiện xét giải",
-          "columns": [
-            {
-              "label": "Ngày tham gia",
-              "value": "05/11/2026"
-            },
-            {
-              "label": "Doanh số cá nhân",
-              "value": "24.595.200"
-            }
-          ],
-          "score2": "05/11/2026",
-          "score2Label": "Ngày tham gia",
-          "score": 24595200,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "16733",
-          "name": "Phùng Thị Thành",
-          "highlight": true,
-          "status": "đủ điều kiện xét giải",
-          "columns": [
-            {
-              "label": "Ngày tham gia",
-              "value": "10/11/2026"
-            },
-            {
-              "label": "Doanh số cá nhân",
-              "value": "21.546.000"
-            }
-          ],
-          "score2": "10/11/2026",
-          "score2Label": "Ngày tham gia",
-          "score": 21546000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "16747",
-          "name": "Phan Thị Phượng",
-          "highlight": true,
-          "status": "đủ điều kiện xét giải",
+          "id": "16744",
+          "name": "Nguyễn Thảo",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
           "columns": [
             {
               "label": "Ngày tham gia",
@@ -178,712 +17,12 @@
             },
             {
               "label": "Doanh số cá nhân",
-              "value": "20.350.000"
+              "value": "4.200.000"
             }
           ],
           "score2": "12/11/2026",
           "score2Label": "Ngày tham gia",
-          "score": 20350000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "16619",
-          "name": "Nguyễn Thị Sương",
-          "highlight": true,
-          "status": "đủ điều kiện xét giải",
-          "columns": [
-            {
-              "label": "Ngày tham gia",
-              "value": "28/10/2026"
-            },
-            {
-              "label": "Doanh số cá nhân",
-              "value": "20.062.960"
-            }
-          ],
-          "score2": "28/10/2026",
-          "score2Label": "Ngày tham gia",
-          "score": 20062960,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "16054",
-          "name": "Bùi Thị Thúy Hằng",
-          "highlight": true,
-          "status": "đủ điều kiện xét giải",
-          "columns": [
-            {
-              "label": "Ngày tham gia",
-              "value": "03/09/2026"
-            },
-            {
-              "label": "Doanh số cá nhân",
-              "value": "18.900.000"
-            }
-          ],
-          "score2": "03/09/2026",
-          "score2Label": "Ngày tham gia",
-          "score": 18900000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "16766",
-          "name": "Nguyễn Thanh Mai",
-          "highlight": true,
-          "status": "đủ điều kiện xét giải",
-          "columns": [
-            {
-              "label": "Ngày tham gia",
-              "value": "23/11/2026"
-            },
-            {
-              "label": "Doanh số cá nhân",
-              "value": "18.900.000"
-            }
-          ],
-          "score2": "23/11/2026",
-          "score2Label": "Ngày tham gia",
-          "score": 18900000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "16691",
-          "name": "Đỗ Thành Long",
-          "highlight": true,
-          "status": "đủ điều kiện xét giải",
-          "columns": [
-            {
-              "label": "Ngày tham gia",
-              "value": "03/11/2026"
-            },
-            {
-              "label": "Doanh số cá nhân",
-              "value": "18.350.000"
-            }
-          ],
-          "score2": "03/11/2026",
-          "score2Label": "Ngày tham gia",
-          "score": 18350000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "16038",
-          "name": "Nguyễn Hà",
-          "highlight": true,
-          "status": "đủ điều kiện xét giải",
-          "columns": [
-            {
-              "label": "Ngày tham gia",
-              "value": "31/08/2026"
-            },
-            {
-              "label": "Doanh số cá nhân",
-              "value": "17.360.000"
-            }
-          ],
-          "score2": "31/08/2026",
-          "score2Label": "Ngày tham gia",
-          "score": 17360000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "16558",
-          "name": "Bùi Thị Hiền",
-          "highlight": true,
-          "status": "đủ điều kiện xét giải",
-          "columns": [
-            {
-              "label": "Ngày tham gia",
-              "value": "22/10/2026"
-            },
-            {
-              "label": "Doanh số cá nhân",
-              "value": "17.123.000"
-            }
-          ],
-          "score2": "22/10/2026",
-          "score2Label": "Ngày tham gia",
-          "score": 17123000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "16105",
-          "name": "Lê Thị Ngát",
-          "highlight": true,
-          "status": "đủ điều kiện xét giải",
-          "columns": [
-            {
-              "label": "Ngày tham gia",
-              "value": "09/09/2026"
-            },
-            {
-              "label": "Doanh số cá nhân",
-              "value": "14.504.840"
-            }
-          ],
-          "score2": "09/09/2026",
-          "score2Label": "Ngày tham gia",
-          "score": 14504840,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "8172",
-          "name": "Nguyen Thi Bich Hien",
-          "highlight": true,
-          "status": "đủ điều kiện xét giải",
-          "columns": [
-            {
-              "label": "Ngày tham gia",
-              "value": "19/10/2023"
-            },
-            {
-              "label": "Doanh số cá nhân",
-              "value": "13.977.600"
-            }
-          ],
-          "score2": "19/10/2023",
-          "score2Label": "Ngày tham gia",
-          "score": 13977600,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "13400",
-          "name": "Phạm Thị Anh Thư",
-          "highlight": true,
-          "status": "đủ điều kiện xét giải",
-          "columns": [
-            {
-              "label": "Ngày tham gia",
-              "value": "05/09/2025"
-            },
-            {
-              "label": "Doanh số cá nhân",
-              "value": "13.466.600"
-            }
-          ],
-          "score2": "05/09/2025",
-          "score2Label": "Ngày tham gia",
-          "score": 13466600,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "16343",
-          "name": "Nguyễn Thị Hà",
-          "highlight": true,
-          "status": "đủ điều kiện xét giải",
-          "columns": [
-            {
-              "label": "Ngày tham gia",
-              "value": "02/10/2026"
-            },
-            {
-              "label": "Doanh số cá nhân",
-              "value": "13.090.000"
-            }
-          ],
-          "score2": "02/10/2026",
-          "score2Label": "Ngày tham gia",
-          "score": 13090000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "16524",
-          "name": "LÊ THỊ THANH THỦY",
-          "highlight": true,
-          "status": "đủ điều kiện xét giải",
-          "columns": [
-            {
-              "label": "Ngày tham gia",
-              "value": "18/10/2026"
-            },
-            {
-              "label": "Doanh số cá nhân",
-              "value": "12.960.000"
-            }
-          ],
-          "score2": "18/10/2026",
-          "score2Label": "Ngày tham gia",
-          "score": 12960000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "15210",
-          "name": "Trần Thuỷ",
-          "highlight": true,
-          "status": "đủ điều kiện xét giải",
-          "columns": [
-            {
-              "label": "Ngày tham gia",
-              "value": "01/06/2026"
-            },
-            {
-              "label": "Doanh số cá nhân",
-              "value": "12.600.000"
-            }
-          ],
-          "score2": "01/06/2026",
-          "score2Label": "Ngày tham gia",
-          "score": 12600000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "16213",
-          "name": "Trịnh Thương",
-          "highlight": true,
-          "status": "đủ điều kiện xét giải",
-          "columns": [
-            {
-              "label": "Ngày tham gia",
-              "value": "25/09/2026"
-            },
-            {
-              "label": "Doanh số cá nhân",
-              "value": "12.480.000"
-            }
-          ],
-          "score2": "25/09/2026",
-          "score2Label": "Ngày tham gia",
-          "score": 12480000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "16774",
-          "name": "Nguyen Linh",
-          "highlight": true,
-          "status": "đủ điều kiện xét giải",
-          "columns": [
-            {
-              "label": "Ngày tham gia",
-              "value": "27/11/2026"
-            },
-            {
-              "label": "Doanh số cá nhân",
-              "value": "12.480.000"
-            }
-          ],
-          "score2": "27/11/2026",
-          "score2Label": "Ngày tham gia",
-          "score": 12480000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "15477",
-          "name": "Nguyễn Huyền",
-          "highlight": true,
-          "status": "đủ điều kiện xét giải",
-          "columns": [
-            {
-              "label": "Ngày tham gia",
-              "value": "01/07/2026"
-            },
-            {
-              "label": "Doanh số cá nhân",
-              "value": "11.208.680"
-            }
-          ],
-          "score2": "01/07/2026",
-          "score2Label": "Ngày tham gia",
-          "score": 11208680,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "15354",
-          "name": "Mai Uyên",
-          "highlight": true,
-          "status": "đủ điều kiện xét giải",
-          "columns": [
-            {
-              "label": "Ngày tham gia",
-              "value": "21/06/2026"
-            },
-            {
-              "label": "Doanh số cá nhân",
-              "value": "10.710.000"
-            }
-          ],
-          "score2": "21/06/2026",
-          "score2Label": "Ngày tham gia",
-          "score": 10710000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "16677",
-          "name": "Nguyễn Hằng",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Ngày tham gia",
-              "value": "01/11/2026"
-            },
-            {
-              "label": "Doanh số cá nhân",
-              "value": "9.912.000"
-            }
-          ],
-          "score2": "01/11/2026",
-          "score2Label": "Ngày tham gia",
-          "score": 9912000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "16543",
-          "name": "Huỳnh Thị Thùy Dương",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Ngày tham gia",
-              "value": "20/10/2026"
-            },
-            {
-              "label": "Doanh số cá nhân",
-              "value": "8.940.000"
-            }
-          ],
-          "score2": "20/10/2026",
-          "score2Label": "Ngày tham gia",
-          "score": 8940000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "15502",
-          "name": "Pham Yến",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Ngày tham gia",
-              "value": "03/07/2026"
-            },
-            {
-              "label": "Doanh số cá nhân",
-              "value": "8.760.000"
-            }
-          ],
-          "score2": "03/07/2026",
-          "score2Label": "Ngày tham gia",
-          "score": 8760000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "16212",
-          "name": "Vũ Hương",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Ngày tham gia",
-              "value": "24/09/2026"
-            },
-            {
-              "label": "Doanh số cá nhân",
-              "value": "5.600.000"
-            }
-          ],
-          "score2": "24/09/2026",
-          "score2Label": "Ngày tham gia",
-          "score": 5600000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "16773",
-          "name": "Phạm Lan Anh",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Ngày tham gia",
-              "value": "27/11/2026"
-            },
-            {
-              "label": "Doanh số cá nhân",
-              "value": "5.540.000"
-            }
-          ],
-          "score2": "27/11/2026",
-          "score2Label": "Ngày tham gia",
-          "score": 5540000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "16693",
-          "name": "Ngô Thị Quý",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Ngày tham gia",
-              "value": "03/11/2026"
-            },
-            {
-              "label": "Doanh số cá nhân",
-              "value": "5.480.000"
-            }
-          ],
-          "score2": "03/11/2026",
-          "score2Label": "Ngày tham gia",
-          "score": 5480000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "13189",
-          "name": "Lê Thị Huyền",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Ngày tham gia",
-              "value": "19/08/2025"
-            },
-            {
-              "label": "Doanh số cá nhân",
-              "value": "5.250.000"
-            }
-          ],
-          "score2": "19/08/2025",
-          "score2Label": "Ngày tham gia",
-          "score": 5250000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "15894",
-          "name": "Hoàng Thị Ngọc Hà",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Ngày tham gia",
-              "value": "12/08/2026"
-            },
-            {
-              "label": "Doanh số cá nhân",
-              "value": "5.232.000"
-            }
-          ],
-          "score2": "12/08/2026",
-          "score2Label": "Ngày tham gia",
-          "score": 5232000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "16736",
-          "name": "Nguyễn Dương",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Ngày tham gia",
-              "value": "11/11/2026"
-            },
-            {
-              "label": "Doanh số cá nhân",
-              "value": "5.200.000"
-            }
-          ],
-          "score2": "11/11/2026",
-          "score2Label": "Ngày tham gia",
-          "score": 5200000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "16404",
-          "name": "Phạm Liên",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Ngày tham gia",
-              "value": "07/10/2026"
-            },
-            {
-              "label": "Doanh số cá nhân",
-              "value": "4.960.000"
-            }
-          ],
-          "score2": "07/10/2026",
-          "score2Label": "Ngày tham gia",
-          "score": 4960000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "16699",
-          "name": "Đinh Thị Hồng Nhung",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Ngày tham gia",
-              "value": "04/11/2026"
-            },
-            {
-              "label": "Doanh số cá nhân",
-              "value": "4.960.000"
-            }
-          ],
-          "score2": "04/11/2026",
-          "score2Label": "Ngày tham gia",
-          "score": 4960000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "16356",
-          "name": "Ngô Lan Anh",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Ngày tham gia",
-              "value": "03/10/2026"
-            },
-            {
-              "label": "Doanh số cá nhân",
-              "value": "4.760.000"
-            }
-          ],
-          "score2": "03/10/2026",
-          "score2Label": "Ngày tham gia",
-          "score": 4760000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "15065",
-          "name": "Trịnh Huyền",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Ngày tham gia",
-              "value": "03/05/2026"
-            },
-            {
-              "label": "Doanh số cá nhân",
-              "value": "4.640.000"
-            }
-          ],
-          "score2": "03/05/2026",
-          "score2Label": "Ngày tham gia",
-          "score": 4640000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "16549",
-          "name": "Phạm Thị Lựu",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Ngày tham gia",
-              "value": "21/10/2026"
-            },
-            {
-              "label": "Doanh số cá nhân",
-              "value": "4.360.000"
-            }
-          ],
-          "score2": "21/10/2026",
-          "score2Label": "Ngày tham gia",
-          "score": 4360000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "15145",
-          "name": "Nguyễn Thu Thuỷ",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Ngày tham gia",
-              "value": "19/05/2026"
-            },
-            {
-              "label": "Doanh số cá nhân",
-              "value": "3.900.000"
-            }
-          ],
-          "score2": "19/05/2026",
-          "score2Label": "Ngày tham gia",
-          "score": 3900000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "16753",
-          "name": "Vũ Thị Hằng",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Ngày tham gia",
-              "value": "14/11/2026"
-            },
-            {
-              "label": "Doanh số cá nhân",
-              "value": "3.224.000"
-            }
-          ],
-          "score2": "14/11/2026",
-          "score2Label": "Ngày tham gia",
-          "score": 3224000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "14758",
-          "name": "NGUYỄN PHƯƠNG",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Ngày tham gia",
-              "value": "18/03/2026"
-            },
-            {
-              "label": "Doanh số cá nhân",
-              "value": "1.876.000"
-            }
-          ],
-          "score2": "18/03/2026",
-          "score2Label": "Ngày tham gia",
-          "score": 1876000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "16577",
-          "name": "Lê Thị Ngà",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Ngày tham gia",
-              "value": "24/10/2026"
-            },
-            {
-              "label": "Doanh số cá nhân",
-              "value": "1.560.000"
-            }
-          ],
-          "score2": "24/10/2026",
-          "score2Label": "Ngày tham gia",
-          "score": 1560000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "15520",
-          "name": "Hoàng Thảo",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Ngày tham gia",
-              "value": "05/07/2026"
-            },
-            {
-              "label": "Doanh số cá nhân",
-              "value": "1.340.000"
-            }
-          ],
-          "score2": "05/07/2026",
-          "score2Label": "Ngày tham gia",
-          "score": 1340000,
+          "score": 4200000,
           "scoreLabel": "Doanh số cá nhân"
         }
       ],
@@ -895,459 +34,21 @@
     },
     {
       "categoryId": "cat_month_dsgd",
-      "categoryName": "2. ĐẠI SỨ GIÁO DỤC XUẤT SẮC THÁNG 11",
-      "topRankers": [
+      "categoryName": "2. ĐẠI SỨ GIÁO DỤC XUẤT SẮC THÁNG 12",
+      "topRankers": [],
+      "otherRankers": [
         {
           "id": "11163",
           "name": "Nguyễn Nhài",
-          "highlight": true,
-          "status": "đủ điều kiện xét giải",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "357.894.700"
-            }
-          ],
-          "score": 357894700,
-          "scoreLabel": "Doanh số cá nhân",
-          "rank": 1
-        },
-        {
-          "id": "2086",
-          "name": "Lê Thanh Thúy",
-          "highlight": true,
-          "status": "đủ điều kiện xét giải",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "306.281.800"
-            }
-          ],
-          "score": 306281800,
-          "scoreLabel": "Doanh số cá nhân",
-          "rank": 2
-        },
-        {
-          "id": "10449",
-          "name": "Nguyen Thi Hong",
-          "highlight": true,
-          "status": "đủ điều kiện xét giải",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "194.048.000"
-            }
-          ],
-          "score": 194048000,
-          "scoreLabel": "Doanh số cá nhân",
-          "rank": 3
-        }
-      ],
-      "otherRankers": [
-        {
-          "id": "5792",
-          "name": "Bùi Thị Hằng",
-          "highlight": true,
-          "status": "đủ điều kiện xét giải",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "167.194.880"
-            }
-          ],
-          "score": 167194880,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "15471",
-          "name": "Trần Trung Thu",
-          "highlight": true,
-          "status": "đủ điều kiện xét giải",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "162.081.480"
-            }
-          ],
-          "score": 162081480,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "2784",
-          "name": "Phạm Thị Thu Thủy",
-          "highlight": true,
-          "status": "đủ điều kiện xét giải",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "142.240.480"
-            }
-          ],
-          "score": 142240480,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "2772",
-          "name": "Nguyễn Thị Hảo",
-          "highlight": true,
-          "status": "đủ điều kiện xét giải",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "126.671.000"
-            }
-          ],
-          "score": 126671000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "4777",
-          "name": "Nguyễn Thị Hương",
-          "highlight": true,
-          "status": "đủ điều kiện xét giải",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "122.345.000"
-            }
-          ],
-          "score": 122345000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "15996",
-          "name": "Nguyễn Thuỷ",
-          "highlight": true,
-          "status": "đủ điều kiện xét giải",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "118.803.400"
-            }
-          ],
-          "score": 118803400,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "10899",
-          "name": "Nguyễn Thị Hường",
-          "highlight": true,
-          "status": "đủ điều kiện xét giải",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "117.332.000"
-            }
-          ],
-          "score": 117332000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "12773",
-          "name": "Vũ Hoàng Hà",
-          "highlight": true,
-          "status": "đủ điều kiện xét giải",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "108.517.000"
-            }
-          ],
-          "score": 108517000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "6285",
-          "name": "Nguyễn Thị Thanh",
-          "highlight": true,
-          "status": "đủ điều kiện xét giải",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "105.758.000"
-            }
-          ],
-          "score": 105758000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "12984",
-          "name": "Nguyễn Thị Bích Cẩm",
-          "highlight": true,
-          "status": "đủ điều kiện xét giải",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "104.117.000"
-            }
-          ],
-          "score": 104117000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "10425",
-          "name": "Trịnh Lan Phương",
           "highlight": false,
           "status": "chưa đủ điều kiện",
           "columns": [
             {
               "label": "Doanh số cá nhân",
-              "value": "95.222.000"
+              "value": "90.590.000"
             }
           ],
-          "score": 95222000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "11306",
-          "name": "Ngô Hương Thảo",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "92.952.480"
-            }
-          ],
-          "score": 92952480,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "16336",
-          "name": "Đỗ Thị Thanh Tâm",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "91.416.600"
-            }
-          ],
-          "score": 91416600,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "10386",
-          "name": "Le Vinh",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "87.490.000"
-            }
-          ],
-          "score": 87490000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "8005",
-          "name": "Vũ Thị Thuỷ",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "85.186.300"
-            }
-          ],
-          "score": 85186300,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "13144",
-          "name": "Đỗ Thị Hoà",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "80.499.000"
-            }
-          ],
-          "score": 80499000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "11990",
-          "name": "Phạm Thị Huệ",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "78.076.000"
-            }
-          ],
-          "score": 78076000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "14709",
-          "name": "Ha Nai Ly",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "77.209.160"
-            }
-          ],
-          "score": 77209160,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "11412",
-          "name": "Tống Tuyến",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "75.150.000"
-            }
-          ],
-          "score": 75150000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "2401",
-          "name": "Nguyễn Thị Nhàn",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "69.678.000"
-            }
-          ],
-          "score": 69678000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "11684",
-          "name": "Bùi Thị Thanh",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "67.687.600"
-            }
-          ],
-          "score": 67687600,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "12814",
-          "name": "Phan Hiên",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "67.031.200"
-            }
-          ],
-          "score": 67031200,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "15563",
-          "name": "Nguyễn Hoàn",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "66.183.600"
-            }
-          ],
-          "score": 66183600,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "14659",
-          "name": "Nguyễn Phước Cẩm Chi",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "65.945.000"
-            }
-          ],
-          "score": 65945000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "14183",
-          "name": "Nguyễn Minh",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "65.281.000"
-            }
-          ],
-          "score": 65281000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "16117",
-          "name": "Lê Tâm",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "63.588.800"
-            }
-          ],
-          "score": 63588800,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "2905",
-          "name": "Lê Thị Thanh Yên",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "61.700.700"
-            }
-          ],
-          "score": 61700700,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "4588",
-          "name": "Vũ Thị Luyến",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "60.097.880"
-            }
-          ],
-          "score": 60097880,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "11734",
-          "name": "Đặng Thị Chín",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "56.991.800"
-            }
-          ],
-          "score": 56991800,
+          "score": 90590000,
           "scoreLabel": "Doanh số cá nhân"
         },
         {
@@ -1358,612 +59,24 @@
           "columns": [
             {
               "label": "Doanh số cá nhân",
-              "value": "55.920.300"
+              "value": "52.101.000"
             }
           ],
-          "score": 55920300,
+          "score": 52101000,
           "scoreLabel": "Doanh số cá nhân"
         },
         {
-          "id": "12723",
-          "name": "Giang Hồng Diệp",
+          "id": "12219",
+          "name": "Trương Thị Diệu Thuý",
           "highlight": false,
           "status": "chưa đủ điều kiện",
           "columns": [
             {
               "label": "Doanh số cá nhân",
-              "value": "55.827.000"
+              "value": "45.360.000"
             }
           ],
-          "score": 55827000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "10464",
-          "name": "Lê Thủy",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "55.404.000"
-            }
-          ],
-          "score": 55404000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "11745",
-          "name": "Vu Que",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "54.490.000"
-            }
-          ],
-          "score": 54490000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "11858",
-          "name": "Cao Thu Hà",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "50.904.000"
-            }
-          ],
-          "score": 50904000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "13638",
-          "name": "Đoàn Thị Luật",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "50.816.000"
-            }
-          ],
-          "score": 50816000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "4124",
-          "name": "Vũ Thị Thanh Nhàn",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "50.400.000"
-            }
-          ],
-          "score": 50400000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "14645",
-          "name": "Lý Minh",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "49.366.000"
-            }
-          ],
-          "score": 49366000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "9412",
-          "name": "Nguyễn Thị Ngọc",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "48.890.600"
-            }
-          ],
-          "score": 48890600,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "9362",
-          "name": "Nguyễn Thị Kim Phương",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "48.335.000"
-            }
-          ],
-          "score": 48335000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "14435",
-          "name": "Phạm Hải Yến",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "46.308.000"
-            }
-          ],
-          "score": 46308000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "12479",
-          "name": "Nguyễn Thị Thu Hằng",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "45.894.000"
-            }
-          ],
-          "score": 45894000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "13368",
-          "name": "Nguyễn Thị Bích Thảo",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "45.375.200"
-            }
-          ],
-          "score": 45375200,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "10701",
-          "name": "Hồ Thị Nhật Phương",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "45.110.000"
-            }
-          ],
-          "score": 45110000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "4353",
-          "name": "Lê Thị Thanh Lương",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "44.695.000"
-            }
-          ],
-          "score": 44695000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "11626",
-          "name": "Nguyen Triu",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "44.648.400"
-            }
-          ],
-          "score": 44648400,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "12767",
-          "name": "Vũ Thị Thanh Tâm",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "44.012.000"
-            }
-          ],
-          "score": 44012000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "10740",
-          "name": "Hoàng Thanh Xuân",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "43.875.000"
-            }
-          ],
-          "score": 43875000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "2121",
-          "name": "Mai Thị Tố Nga",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "43.858.400"
-            }
-          ],
-          "score": 43858400,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "14734",
-          "name": "Phạm Ngà",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "43.430.400"
-            }
-          ],
-          "score": 43430400,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "15526",
-          "name": "Bùi Quân",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "43.200.000"
-            }
-          ],
-          "score": 43200000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "7826",
-          "name": "Phạm Thị Vân",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "43.030.000"
-            }
-          ],
-          "score": 43030000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "15239",
-          "name": "Nguyễn Bích",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "42.280.000"
-            }
-          ],
-          "score": 42280000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "16571",
-          "name": "Nguyễn Uyên",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "42.180.000"
-            }
-          ],
-          "score": 42180000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "1699",
-          "name": "Hoàng Thị Tuyết Mai",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "41.920.000"
-            }
-          ],
-          "score": 41920000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "14342",
-          "name": "Nguyễn Thị Mỹ Hạnh",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "41.595.000"
-            }
-          ],
-          "score": 41595000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "3276",
-          "name": "Nguyễn Thanh Hương",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "41.090.000"
-            }
-          ],
-          "score": 41090000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "12008",
-          "name": "Thạch Thị Đào Liên",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "40.657.000"
-            }
-          ],
-          "score": 40657000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "4295",
-          "name": "Tạ Hương",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "40.600.000"
-            }
-          ],
-          "score": 40600000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "10963",
-          "name": "Nguyễn Thị Thanh Hải",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "37.800.000"
-            }
-          ],
-          "score": 37800000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "7896",
-          "name": "Trần Thị Minh Nguyệt",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "37.500.000"
-            }
-          ],
-          "score": 37500000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "14613",
-          "name": "Nguyễn Hồng",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "37.255.800"
-            }
-          ],
-          "score": 37255800,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "5826",
-          "name": "Nguyễn Thị Vân",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "37.110.000"
-            }
-          ],
-          "score": 37110000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "11663",
-          "name": "Hoang Van Anh",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "36.580.000"
-            }
-          ],
-          "score": 36580000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "11126",
-          "name": "Thái Vui",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "36.568.000"
-            }
-          ],
-          "score": 36568000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "9146",
-          "name": "Nguyễn Thị Thuận",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "36.499.000"
-            }
-          ],
-          "score": 36499000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "9960",
-          "name": "Đường Thị Thương",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "36.290.000"
-            }
-          ],
-          "score": 36290000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "11278",
-          "name": "Nguyễn Thị Kim Oanh",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "35.450.000"
-            }
-          ],
-          "score": 35450000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "5996",
-          "name": "Nguyễn Thị Quế",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "35.326.200"
-            }
-          ],
-          "score": 35326200,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "15923",
-          "name": "Nguyễn Thị Thanh Thuỷ",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "35.014.000"
-            }
-          ],
-          "score": 35014000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "4698",
-          "name": "Nguyễn Thị Huệ",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "34.414.000"
-            }
-          ],
-          "score": 34414000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "5790",
-          "name": "Kiều Kim Anh",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "34.380.000"
-            }
-          ],
-          "score": 34380000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "6050",
-          "name": "Nguyễn Thị Thu Phương",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "34.048.000"
-            }
-          ],
-          "score": 34048000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "2112",
-          "name": "Nguyễn Thị Ngoan",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "33.635.000"
-            }
-          ],
-          "score": 33635000,
+          "score": 45360000,
           "scoreLabel": "Doanh số cá nhân"
         },
         {
@@ -1974,10 +87,346 @@
           "columns": [
             {
               "label": "Doanh số cá nhân",
-              "value": "33.186.000"
+              "value": "30.102.000"
             }
           ],
-          "score": 33186000,
+          "score": 30102000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "2772",
+          "name": "Nguyễn Thị Hảo",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "28.470.000"
+            }
+          ],
+          "score": 28470000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "15471",
+          "name": "Trần Trung Thu",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "26.660.000"
+            }
+          ],
+          "score": 26660000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "10227",
+          "name": "Phạm Thị Thu Hương",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "23.065.000"
+            }
+          ],
+          "score": 23065000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "9412",
+          "name": "Nguyễn Thị Ngọc",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "22.230.000"
+            }
+          ],
+          "score": 22230000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "10386",
+          "name": "Le Vinh",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "20.040.000"
+            }
+          ],
+          "score": 20040000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "4936",
+          "name": "Đào Minh Việt",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "19.404.000"
+            }
+          ],
+          "score": 19404000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "12586",
+          "name": "Trần Thị Thu Thanh",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "18.900.000"
+            }
+          ],
+          "score": 18900000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "14659",
+          "name": "Nguyễn Phước Cẩm Chi",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "17.272.000"
+            }
+          ],
+          "score": 17272000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "4517",
+          "name": "Nguyễn Thị Hà",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "16.614.000"
+            }
+          ],
+          "score": 16614000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "8950",
+          "name": "Phan Thi Lan Anh",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "16.368.000"
+            }
+          ],
+          "score": 16368000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "11990",
+          "name": "Phạm Thị Huệ",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "16.240.000"
+            }
+          ],
+          "score": 16240000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "16336",
+          "name": "Đỗ Thị Thanh Tâm",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "15.990.000"
+            }
+          ],
+          "score": 15990000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "15725",
+          "name": "Trịnh Thị Hiệp",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "15.949.000"
+            }
+          ],
+          "score": 15949000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "16113",
+          "name": "Nguyễn Thị Thanh Hoà",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "14.479.560"
+            }
+          ],
+          "score": 14479560,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "16707",
+          "name": "Tạ Quyên",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "13.750.000"
+            }
+          ],
+          "score": 13750000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "4777",
+          "name": "Nguyễn Thị Hương",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "12.900.000"
+            }
+          ],
+          "score": 12900000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "15167",
+          "name": "Phạm Mai Phương",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "12.535.000"
+            }
+          ],
+          "score": 12535000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "15563",
+          "name": "Nguyễn Hoàn",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "12.480.000"
+            }
+          ],
+          "score": 12480000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "9960",
+          "name": "Đường Thị Thương",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "12.400.000"
+            }
+          ],
+          "score": 12400000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "2905",
+          "name": "Lê Thị Thanh Yên",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "12.150.000"
+            }
+          ],
+          "score": 12150000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "9440",
+          "name": "Truong Thi Kim",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "11.566.800"
+            }
+          ],
+          "score": 11566800,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "14553",
+          "name": "Tạ Xuân Trang",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "11.440.000"
+            }
+          ],
+          "score": 11440000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "14875",
+          "name": "Nguyễn Giang",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "11.440.000"
+            }
+          ],
+          "score": 11440000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "13404",
+          "name": "Lê Mai",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "10.400.000"
+            }
+          ],
+          "score": 10400000,
           "scoreLabel": "Doanh số cá nhân"
         },
         {
@@ -1988,38 +437,724 @@
           "columns": [
             {
               "label": "Doanh số cá nhân",
-              "value": "33.015.000"
+              "value": "9.975.000"
             }
           ],
-          "score": 33015000,
+          "score": 9975000,
           "scoreLabel": "Doanh số cá nhân"
         },
         {
-          "id": "11614",
-          "name": "Đinh Thị Hoa Sen",
+          "id": "12087",
+          "name": "Đào Thị Thúy",
           "highlight": false,
           "status": "chưa đủ điều kiện",
           "columns": [
             {
               "label": "Doanh số cá nhân",
-              "value": "32.381.400"
+              "value": "9.900.000"
             }
           ],
-          "score": 32381400,
+          "score": 9900000,
           "scoreLabel": "Doanh số cá nhân"
         },
         {
-          "id": "4118",
-          "name": "Nguyễn Thị Trang",
+          "id": "16384",
+          "name": "Giản Tiến",
           "highlight": false,
           "status": "chưa đủ điều kiện",
           "columns": [
             {
               "label": "Doanh số cá nhân",
-              "value": "32.135.500"
+              "value": "9.750.000"
             }
           ],
-          "score": 32135500,
+          "score": 9750000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "14003",
+          "name": "Trần Thơ",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "8.880.000"
+            }
+          ],
+          "score": 8880000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "11126",
+          "name": "Thái Vui",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "8.800.000"
+            }
+          ],
+          "score": 8800000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "12920",
+          "name": "Vũ Yến",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "8.635.000"
+            }
+          ],
+          "score": 8635000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "10740",
+          "name": "Hoàng Thanh Xuân",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "8.150.000"
+            }
+          ],
+          "score": 8150000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "11836",
+          "name": "Nguyễn Minh Hiền",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "7.440.000"
+            }
+          ],
+          "score": 7440000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "15936",
+          "name": "Hoàng Thị Oanh",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "7.308.000"
+            }
+          ],
+          "score": 7308000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "12984",
+          "name": "Nguyễn Thị Bích Cẩm",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "7.200.000"
+            }
+          ],
+          "score": 7200000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "10425",
+          "name": "Trịnh Lan Phương",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "6.660.000"
+            }
+          ],
+          "score": 6660000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "11412",
+          "name": "Tống Tuyến",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "6.560.000"
+            }
+          ],
+          "score": 6560000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "2784",
+          "name": "Phạm Thị Thu Thủy",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "6.336.000"
+            }
+          ],
+          "score": 6336000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "3850",
+          "name": "Nguyễn Thị Hoa Thắm",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "6.336.000"
+            }
+          ],
+          "score": 6336000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "2269",
+          "name": "Nguyễn Thị Thuận",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "6.300.000"
+            }
+          ],
+          "score": 6300000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "13144",
+          "name": "Đỗ Thị Hoà",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "6.300.000"
+            }
+          ],
+          "score": 6300000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "14044",
+          "name": "Trần Đều",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "6.300.000"
+            }
+          ],
+          "score": 6300000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "15541",
+          "name": "Nguyễn Thị Hương",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "5.859.840"
+            }
+          ],
+          "score": 5859840,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "2306",
+          "name": "Bùi Thị Thanh Huyền",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "5.200.000"
+            }
+          ],
+          "score": 5200000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "14734",
+          "name": "Phạm Ngà",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "5.200.000"
+            }
+          ],
+          "score": 5200000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "7441",
+          "name": "Trần Thị Mai Huê",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "5.040.000"
+            }
+          ],
+          "score": 5040000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "9738",
+          "name": "Nguyễn Hằng",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "5.040.000"
+            }
+          ],
+          "score": 5040000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "16530",
+          "name": "Nguyễn Thị Bình Phương",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "5.040.000"
+            }
+          ],
+          "score": 5040000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "1586",
+          "name": "Nguyễn Thị Hồng Hạnh",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "4.960.000"
+            }
+          ],
+          "score": 4960000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "4249",
+          "name": "Vũ Thị Mận",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "4.950.000"
+            }
+          ],
+          "score": 4950000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "1788",
+          "name": "Nguyễn Thị Thuỳ",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "4.900.000"
+            }
+          ],
+          "score": 4900000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "5608",
+          "name": "Hà Thị Hoài Thu",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "4.900.000"
+            }
+          ],
+          "score": 4900000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "11797",
+          "name": "Lê Thị Hồng Hạnh",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "4.900.000"
+            }
+          ],
+          "score": 4900000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "11939",
+          "name": "Nguyen Hoang Lan",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "4.900.000"
+            }
+          ],
+          "score": 4900000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "12767",
+          "name": "Vũ Thị Thanh Tâm",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "4.900.000"
+            }
+          ],
+          "score": 4900000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "16028",
+          "name": "Hà Thị Anh Thư",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "4.900.000"
+            }
+          ],
+          "score": 4900000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "16565",
+          "name": "Đinh Thị Huyền Nga",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "4.560.000"
+            }
+          ],
+          "score": 4560000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "16744",
+          "name": "Nguyễn Thảo",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "4.200.000"
+            }
+          ],
+          "score": 4200000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "4060",
+          "name": "Trần Duyên Trân",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "4.160.000"
+            }
+          ],
+          "score": 4160000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "15099",
+          "name": "Lương Thùy Linh",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "4.125.000"
+            }
+          ],
+          "score": 4125000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "11303",
+          "name": "Ngô Thị Thủy",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "4.020.000"
+            }
+          ],
+          "score": 4020000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "15239",
+          "name": "Nguyễn Bích",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "3.900.000"
+            }
+          ],
+          "score": 3900000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "10615",
+          "name": "THEU MAI",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "3.750.000"
+            }
+          ],
+          "score": 3750000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "11320",
+          "name": "Phạm Thị Thuỷ",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "3.750.000"
+            }
+          ],
+          "score": 3750000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "1699",
+          "name": "Hoàng Thị Tuyết Mai",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "3.200.000"
+            }
+          ],
+          "score": 3200000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "4593",
+          "name": "Phạm Thị Thu Hiền",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "3.200.000"
+            }
+          ],
+          "score": 3200000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "12723",
+          "name": "Giang Hồng Diệp",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "3.200.000"
+            }
+          ],
+          "score": 3200000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "3276",
+          "name": "Nguyễn Thanh Hương",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "2.975.000"
+            }
+          ],
+          "score": 2975000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "15029",
+          "name": "Đức Sinh",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "2.800.000"
+            }
+          ],
+          "score": 2800000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "14758",
+          "name": "NGUYỄN PHƯƠNG",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "1.876.000"
+            }
+          ],
+          "score": 1876000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "11278",
+          "name": "Nguyễn Thị Kim Oanh",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "1.640.000"
+            }
+          ],
+          "score": 1640000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "7475",
+          "name": "Lê Kim Oanh",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "1.400.000"
+            }
+          ],
+          "score": 1400000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "11587",
+          "name": "Đặng Thị Hà An",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "1.400.000"
+            }
+          ],
+          "score": 1400000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "11663",
+          "name": "Hoang Van Anh",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "1.400.000"
+            }
+          ],
+          "score": 1400000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "15065",
+          "name": "Trịnh Huyền",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "1.400.000"
+            }
+          ],
+          "score": 1400000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "11531",
+          "name": "Nhữ Thị Thu Hằng",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "804.000"
+            }
+          ],
+          "score": 804000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "4313",
+          "name": "Đoàn Thị Hoài Thương",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "199.000"
+            }
+          ],
+          "score": 199000,
           "scoreLabel": "Doanh số cá nhân"
         }
       ],
@@ -2030,209 +1165,9 @@
     },
     {
       "categoryId": "cat_month_qltd",
-      "categoryName": "3. QUẢN LÝ TUYỂN DỤNG XUẤT SẮC THÁNG 11",
+      "categoryName": "3. QUẢN LÝ TUYỂN DỤNG XUẤT SẮC THÁNG 12",
       "topRankers": [],
       "otherRankers": [
-        {
-          "id": "15025",
-          "name": "Ngô Kim Anh",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "SL Đại sứ mới PSDT",
-              "value": "3"
-            },
-            {
-              "label": "Doanh thu ĐS mới",
-              "value": "38.170.000"
-            }
-          ],
-          "score": 3,
-          "scoreLabel": "SL Đại sứ mới PSDT",
-          "score2": 38170000,
-          "score2Label": "Doanh thu ĐS mới"
-        },
-        {
-          "id": "14553",
-          "name": "Tạ Xuân Trang",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "SL Đại sứ mới PSDT",
-              "value": "2"
-            },
-            {
-              "label": "Doanh thu ĐS mới",
-              "value": "14.172.000"
-            }
-          ],
-          "score": 2,
-          "scoreLabel": "SL Đại sứ mới PSDT",
-          "score2": 14172000,
-          "score2Label": "Doanh thu ĐS mới"
-        },
-        {
-          "id": "8005",
-          "name": "Vũ Thị Thuỷ",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "SL Đại sứ mới PSDT",
-              "value": "1"
-            },
-            {
-              "label": "Doanh thu ĐS mới",
-              "value": "42.180.000"
-            }
-          ],
-          "score": 1,
-          "scoreLabel": "SL Đại sứ mới PSDT",
-          "score2": 42180000,
-          "score2Label": "Doanh thu ĐS mới"
-        },
-        {
-          "id": "11126",
-          "name": "Thái Vui",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "SL Đại sứ mới PSDT",
-              "value": "1"
-            },
-            {
-              "label": "Doanh thu ĐS mới",
-              "value": "33.015.000"
-            }
-          ],
-          "score": 1,
-          "scoreLabel": "SL Đại sứ mới PSDT",
-          "score2": 33015000,
-          "score2Label": "Doanh thu ĐS mới"
-        },
-        {
-          "id": "15622",
-          "name": "Nguyễn Thị Trà",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "SL Đại sứ mới PSDT",
-              "value": "1"
-            },
-            {
-              "label": "Doanh thu ĐS mới",
-              "value": "32.115.200"
-            }
-          ],
-          "score": 1,
-          "scoreLabel": "SL Đại sứ mới PSDT",
-          "score2": 32115200,
-          "score2Label": "Doanh thu ĐS mới"
-        },
-        {
-          "id": "13517",
-          "name": "Nguyễn Thị Thu Hà",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "SL Đại sứ mới PSDT",
-              "value": "1"
-            },
-            {
-              "label": "Doanh thu ĐS mới",
-              "value": "29.700.000"
-            }
-          ],
-          "score": 1,
-          "scoreLabel": "SL Đại sứ mới PSDT",
-          "score2": 29700000,
-          "score2Label": "Doanh thu ĐS mới"
-        },
-        {
-          "id": "4588",
-          "name": "Vũ Thị Luyến",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "SL Đại sứ mới PSDT",
-              "value": "1"
-            },
-            {
-              "label": "Doanh thu ĐS mới",
-              "value": "26.007.000"
-            }
-          ],
-          "score": 1,
-          "scoreLabel": "SL Đại sứ mới PSDT",
-          "score2": 26007000,
-          "score2Label": "Doanh thu ĐS mới"
-        },
-        {
-          "id": "16754",
-          "name": "Nguyễn Thị Thư",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "SL Đại sứ mới PSDT",
-              "value": "1"
-            },
-            {
-              "label": "Doanh thu ĐS mới",
-              "value": "25.887.000"
-            }
-          ],
-          "score": 1,
-          "scoreLabel": "SL Đại sứ mới PSDT",
-          "score2": 25887000,
-          "score2Label": "Doanh thu ĐS mới"
-        },
-        {
-          "id": "10899",
-          "name": "Nguyễn Thị Hường",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "SL Đại sứ mới PSDT",
-              "value": "1"
-            },
-            {
-              "label": "Doanh thu ĐS mới",
-              "value": "24.595.200"
-            }
-          ],
-          "score": 1,
-          "scoreLabel": "SL Đại sứ mới PSDT",
-          "score2": 24595200,
-          "score2Label": "Doanh thu ĐS mới"
-        },
-        {
-          "id": "10976",
-          "name": "Ngô Thùy",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "SL Đại sứ mới PSDT",
-              "value": "1"
-            },
-            {
-              "label": "Doanh thu ĐS mới",
-              "value": "21.546.000"
-            }
-          ],
-          "score": 1,
-          "scoreLabel": "SL Đại sứ mới PSDT",
-          "score2": 21546000,
-          "score2Label": "Doanh thu ĐS mới"
-        },
         {
           "id": "14183",
           "name": "Nguyễn Minh",
@@ -2245,192 +1180,12 @@
             },
             {
               "label": "Doanh thu ĐS mới",
-              "value": "20.350.000"
+              "value": "4.200.000"
             }
           ],
           "score": 1,
           "scoreLabel": "SL Đại sứ mới PSDT",
-          "score2": 20350000,
-          "score2Label": "Doanh thu ĐS mới"
-        },
-        {
-          "id": "14563",
-          "name": "Lê Hoài",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "SL Đại sứ mới PSDT",
-              "value": "1"
-            },
-            {
-              "label": "Doanh thu ĐS mới",
-              "value": "20.062.960"
-            }
-          ],
-          "score": 1,
-          "scoreLabel": "SL Đại sứ mới PSDT",
-          "score2": 20062960,
-          "score2Label": "Doanh thu ĐS mới"
-        },
-        {
-          "id": "10650",
-          "name": "Trịnh Thị Thu Hà",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "SL Đại sứ mới PSDT",
-              "value": "1"
-            },
-            {
-              "label": "Doanh thu ĐS mới",
-              "value": "18.900.000"
-            }
-          ],
-          "score": 1,
-          "scoreLabel": "SL Đại sứ mới PSDT",
-          "score2": 18900000,
-          "score2Label": "Doanh thu ĐS mới"
-        },
-        {
-          "id": "15923",
-          "name": "Nguyễn Thị Thanh Thuỷ",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "SL Đại sứ mới PSDT",
-              "value": "1"
-            },
-            {
-              "label": "Doanh thu ĐS mới",
-              "value": "18.900.000"
-            }
-          ],
-          "score": 1,
-          "scoreLabel": "SL Đại sứ mới PSDT",
-          "score2": 18900000,
-          "score2Label": "Doanh thu ĐS mới"
-        },
-        {
-          "id": "16402",
-          "name": "Nguyễn Vũ Thuỳ Trang",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "SL Đại sứ mới PSDT",
-              "value": "1"
-            },
-            {
-              "label": "Doanh thu ĐS mới",
-              "value": "18.350.000"
-            }
-          ],
-          "score": 1,
-          "scoreLabel": "SL Đại sứ mới PSDT",
-          "score2": 18350000,
-          "score2Label": "Doanh thu ĐS mới"
-        },
-        {
-          "id": "12229",
-          "name": "Trần Thị Xuân",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "SL Đại sứ mới PSDT",
-              "value": "1"
-            },
-            {
-              "label": "Doanh thu ĐS mới",
-              "value": "17.360.000"
-            }
-          ],
-          "score": 1,
-          "scoreLabel": "SL Đại sứ mới PSDT",
-          "score2": 17360000,
-          "score2Label": "Doanh thu ĐS mới"
-        },
-        {
-          "id": "16343",
-          "name": "Nguyễn Thị Hà",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "SL Đại sứ mới PSDT",
-              "value": "1"
-            },
-            {
-              "label": "Doanh thu ĐS mới",
-              "value": "17.123.000"
-            }
-          ],
-          "score": 1,
-          "scoreLabel": "SL Đại sứ mới PSDT",
-          "score2": 17123000,
-          "score2Label": "Doanh thu ĐS mới"
-        },
-        {
-          "id": "15313",
-          "name": "Huỳnh Thị Diễm Lộc",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "SL Đại sứ mới PSDT",
-              "value": "1"
-            },
-            {
-              "label": "Doanh thu ĐS mới",
-              "value": "14.504.840"
-            }
-          ],
-          "score": 1,
-          "scoreLabel": "SL Đại sứ mới PSDT",
-          "score2": 14504840,
-          "score2Label": "Doanh thu ĐS mới"
-        },
-        {
-          "id": "2086",
-          "name": "Lê Thanh Thúy",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "SL Đại sứ mới PSDT",
-              "value": "1"
-            },
-            {
-              "label": "Doanh thu ĐS mới",
-              "value": "13.977.600"
-            }
-          ],
-          "score": 1,
-          "scoreLabel": "SL Đại sứ mới PSDT",
-          "score2": 13977600,
-          "score2Label": "Doanh thu ĐS mới"
-        },
-        {
-          "id": "2905",
-          "name": "Lê Thị Thanh Yên",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "SL Đại sứ mới PSDT",
-              "value": "1"
-            },
-            {
-              "label": "Doanh thu ĐS mới",
-              "value": "13.466.600"
-            }
-          ],
-          "score": 1,
-          "scoreLabel": "SL Đại sứ mới PSDT",
-          "score2": 13466600,
+          "score2": 4200000,
           "score2Label": "Doanh thu ĐS mới"
         }
       ],
@@ -2442,661 +1197,9 @@
     },
     {
       "categoryId": "cat_month_qltb",
-      "categoryName": "4. QUẢN LÝ TIÊU BIỂU THÁNG 11",
-      "topRankers": [
-        {
-          "id": "14659",
-          "name": "Nguyễn Phước Cẩm Chi",
-          "region": "Cấp Nhóm",
-          "highlight": true,
-          "status": "đủ điều kiện xét giải",
-          "columns": [
-            {
-              "label": "Cấp bậc",
-              "value": "Trưởng nhóm"
-            },
-            {
-              "label": "Thực đạt mục tiêu cam kết",
-              "value": "163,99%"
-            },
-            {
-              "label": "Số đại sứ mới active trong đội ngũ",
-              "value": "6"
-            }
-          ],
-          "score": 163.99,
-          "scoreLabel": "Thực đạt mục tiêu cam kết",
-          "score2": 6,
-          "score2Label": "Số đại sứ mới active trong đội ngũ"
-        }
-      ],
-      "otherRankers": [
-        {
-          "id": "15471",
-          "name": "Trần Trung Thu",
-          "region": "Cấp Nhóm",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Cấp bậc",
-              "value": "Trưởng nhóm"
-            },
-            {
-              "label": "Thực đạt mục tiêu cam kết",
-              "value": "148,14%"
-            },
-            {
-              "label": "Số đại sứ mới active trong đội ngũ",
-              "value": "0"
-            }
-          ],
-          "score": 148.14,
-          "scoreLabel": "Thực đạt mục tiêu cam kết",
-          "score2": 0,
-          "score2Label": "Số đại sứ mới active trong đội ngũ"
-        },
-        {
-          "id": "11163",
-          "name": "Nguyễn Nhài",
-          "region": "Cấp Nhóm",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Cấp bậc",
-              "value": "Trưởng nhóm cấp cao"
-            },
-            {
-              "label": "Thực đạt mục tiêu cam kết",
-              "value": "143,84%"
-            },
-            {
-              "label": "Số đại sứ mới active trong đội ngũ",
-              "value": "0"
-            }
-          ],
-          "score": 143.84,
-          "scoreLabel": "Thực đạt mục tiêu cam kết",
-          "score2": 0,
-          "score2Label": "Số đại sứ mới active trong đội ngũ"
-        },
-        {
-          "id": "12773",
-          "name": "Vũ Hoàng Hà",
-          "region": "Cấp Nhóm",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Cấp bậc",
-              "value": "Trưởng nhóm"
-            },
-            {
-              "label": "Thực đạt mục tiêu cam kết",
-              "value": "135,79%"
-            },
-            {
-              "label": "Số đại sứ mới active trong đội ngũ",
-              "value": "1"
-            }
-          ],
-          "score": 135.79,
-          "scoreLabel": "Thực đạt mục tiêu cam kết",
-          "score2": 1,
-          "score2Label": "Số đại sứ mới active trong đội ngũ"
-        },
-        {
-          "id": "12229",
-          "name": "Trần Thị Xuân",
-          "region": "Cấp Nhóm",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Cấp bậc",
-              "value": "Trưởng nhóm"
-            },
-            {
-              "label": "Thực đạt mục tiêu cam kết",
-              "value": "118,75%"
-            },
-            {
-              "label": "Số đại sứ mới active trong đội ngũ",
-              "value": "2"
-            }
-          ],
-          "score": 118.75,
-          "scoreLabel": "Thực đạt mục tiêu cam kết",
-          "score2": 2,
-          "score2Label": "Số đại sứ mới active trong đội ngũ"
-        },
-        {
-          "id": "7659",
-          "name": "Vũ Thị Thu Thủy",
-          "region": "Cấp Nhóm",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Cấp bậc",
-              "value": "Trưởng nhóm"
-            },
-            {
-              "label": "Thực đạt mục tiêu cam kết",
-              "value": "117,61%"
-            },
-            {
-              "label": "Số đại sứ mới active trong đội ngũ",
-              "value": "0"
-            }
-          ],
-          "score": 117.61,
-          "scoreLabel": "Thực đạt mục tiêu cam kết",
-          "score2": 0,
-          "score2Label": "Số đại sứ mới active trong đội ngũ"
-        },
-        {
-          "id": "10263",
-          "name": "Thiều Hương",
-          "region": "Cấp Nhóm",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Cấp bậc",
-              "value": "Trưởng nhóm"
-            },
-            {
-              "label": "Thực đạt mục tiêu cam kết",
-              "value": "108,47%"
-            },
-            {
-              "label": "Số đại sứ mới active trong đội ngũ",
-              "value": "0"
-            }
-          ],
-          "score": 108.47,
-          "scoreLabel": "Thực đạt mục tiêu cam kết",
-          "score2": 0,
-          "score2Label": "Số đại sứ mới active trong đội ngũ"
-        },
-        {
-          "id": "15421",
-          "name": "Chu Thi Ngoan",
-          "region": "Cấp Nhóm",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Cấp bậc",
-              "value": "Trưởng nhóm"
-            },
-            {
-              "label": "Thực đạt mục tiêu cam kết",
-              "value": "106,52%"
-            },
-            {
-              "label": "Số đại sứ mới active trong đội ngũ",
-              "value": "1"
-            }
-          ],
-          "score": 106.52,
-          "scoreLabel": "Thực đạt mục tiêu cam kết",
-          "score2": 1,
-          "score2Label": "Số đại sứ mới active trong đội ngũ"
-        },
-        {
-          "id": "4777",
-          "name": "Nguyễn Thị Hương",
-          "region": "Cấp Nhóm",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Cấp bậc",
-              "value": "Trưởng nhóm"
-            },
-            {
-              "label": "Thực đạt mục tiêu cam kết",
-              "value": "104,46%"
-            },
-            {
-              "label": "Số đại sứ mới active trong đội ngũ",
-              "value": "0"
-            }
-          ],
-          "score": 104.46,
-          "scoreLabel": "Thực đạt mục tiêu cam kết",
-          "score2": 0,
-          "score2Label": "Số đại sứ mới active trong đội ngũ"
-        },
-        {
-          "id": "10449",
-          "name": "Nguyen Thi Hong",
-          "region": "Cấp Nhóm",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Cấp bậc",
-              "value": "Trưởng nhóm cấp cao"
-            },
-            {
-              "label": "Thực đạt mục tiêu cam kết",
-              "value": "99,89%"
-            },
-            {
-              "label": "Số đại sứ mới active trong đội ngũ",
-              "value": "1"
-            }
-          ],
-          "score": 99.89,
-          "scoreLabel": "Thực đạt mục tiêu cam kết",
-          "score2": 1,
-          "score2Label": "Số đại sứ mới active trong đội ngũ"
-        },
-        {
-          "id": "5792",
-          "name": "Bùi Thị Hằng",
-          "region": "Cấp Phòng",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Cấp bậc",
-              "value": "Trưởng phòng"
-            },
-            {
-              "label": "Thực đạt mục tiêu cam kết",
-              "value": "129,27%"
-            },
-            {
-              "label": "Số đại sứ mới active trong đội ngũ",
-              "value": "4"
-            }
-          ],
-          "score": 129.27,
-          "scoreLabel": "Thực đạt mục tiêu cam kết",
-          "score2": 4,
-          "score2Label": "Số đại sứ mới active trong đội ngũ"
-        },
-        {
-          "id": "4588",
-          "name": "Vũ Thị Luyến",
-          "region": "Cấp Phòng",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Cấp bậc",
-              "value": "Trưởng phòng"
-            },
-            {
-              "label": "Thực đạt mục tiêu cam kết",
-              "value": "121,06%"
-            },
-            {
-              "label": "Số đại sứ mới active trong đội ngũ",
-              "value": "3"
-            }
-          ],
-          "score": 121.06,
-          "scoreLabel": "Thực đạt mục tiêu cam kết",
-          "score2": 3,
-          "score2Label": "Số đại sứ mới active trong đội ngũ"
-        },
-        {
-          "id": "9960",
-          "name": "Đường Thị Thương",
-          "region": "Cấp Phòng",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Cấp bậc",
-              "value": "Trưởng phòng cấp cao"
-            },
-            {
-              "label": "Thực đạt mục tiêu cam kết",
-              "value": "97,30%"
-            },
-            {
-              "label": "Số đại sứ mới active trong đội ngũ",
-              "value": "5"
-            }
-          ],
-          "score": 97.3,
-          "scoreLabel": "Thực đạt mục tiêu cam kết",
-          "score2": 5,
-          "score2Label": "Số đại sứ mới active trong đội ngũ"
-        },
-        {
-          "id": "10386",
-          "name": "Le Vinh",
-          "region": "Cấp Phòng",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Cấp bậc",
-              "value": "Trưởng phòng"
-            },
-            {
-              "label": "Thực đạt mục tiêu cam kết",
-              "value": "82,72%"
-            },
-            {
-              "label": "Số đại sứ mới active trong đội ngũ",
-              "value": "3"
-            }
-          ],
-          "score": 82.72,
-          "scoreLabel": "Thực đạt mục tiêu cam kết",
-          "score2": 3,
-          "score2Label": "Số đại sứ mới active trong đội ngũ"
-        },
-        {
-          "id": "2784",
-          "name": "Phạm Thị Thu Thủy",
-          "region": "Cấp Phòng",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Cấp bậc",
-              "value": "Trưởng phòng cấp cao"
-            },
-            {
-              "label": "Thực đạt mục tiêu cam kết",
-              "value": "48,40%"
-            },
-            {
-              "label": "Số đại sứ mới active trong đội ngũ",
-              "value": "1"
-            }
-          ],
-          "score": 48.4,
-          "scoreLabel": "Thực đạt mục tiêu cam kết",
-          "score2": 1,
-          "score2Label": "Số đại sứ mới active trong đội ngũ"
-        },
-        {
-          "id": "11126",
-          "name": "Thái Vui",
-          "region": "Cấp Phòng",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Cấp bậc",
-              "value": "Trưởng phòng cấp cao"
-            },
-            {
-              "label": "Thực đạt mục tiêu cam kết",
-              "value": "46,94%"
-            },
-            {
-              "label": "Số đại sứ mới active trong đội ngũ",
-              "value": "6"
-            }
-          ],
-          "score": 46.94,
-          "scoreLabel": "Thực đạt mục tiêu cam kết",
-          "score2": 6,
-          "score2Label": "Số đại sứ mới active trong đội ngũ"
-        },
-        {
-          "id": "3289",
-          "name": "Nguyễn Thị Thu Hà",
-          "region": "Cấp Phòng",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Cấp bậc",
-              "value": "Trưởng phòng"
-            },
-            {
-              "label": "Thực đạt mục tiêu cam kết",
-              "value": "43,41%"
-            },
-            {
-              "label": "Số đại sứ mới active trong đội ngũ",
-              "value": "1"
-            }
-          ],
-          "score": 43.41,
-          "scoreLabel": "Thực đạt mục tiêu cam kết",
-          "score2": 1,
-          "score2Label": "Số đại sứ mới active trong đội ngũ"
-        },
-        {
-          "id": "4249",
-          "name": "Vũ Thị Mận",
-          "region": "Cấp Phòng",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Cấp bậc",
-              "value": "Trưởng phòng cấp cao"
-            },
-            {
-              "label": "Thực đạt mục tiêu cam kết",
-              "value": "42,76%"
-            },
-            {
-              "label": "Số đại sứ mới active trong đội ngũ",
-              "value": "0"
-            }
-          ],
-          "score": 42.76,
-          "scoreLabel": "Thực đạt mục tiêu cam kết",
-          "score2": 0,
-          "score2Label": "Số đại sứ mới active trong đội ngũ"
-        },
-        {
-          "id": "12087",
-          "name": "Đào Thị Thúy",
-          "region": "Cấp Phòng",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Cấp bậc",
-              "value": "Trưởng phòng"
-            },
-            {
-              "label": "Thực đạt mục tiêu cam kết",
-              "value": "39,80%"
-            },
-            {
-              "label": "Số đại sứ mới active trong đội ngũ",
-              "value": "2"
-            }
-          ],
-          "score": 39.8,
-          "scoreLabel": "Thực đạt mục tiêu cam kết",
-          "score2": 2,
-          "score2Label": "Số đại sứ mới active trong đội ngũ"
-        },
-        {
-          "id": "2112",
-          "name": "Nguyễn Thị Ngoan",
-          "region": "Cấp Phòng",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Cấp bậc",
-              "value": "Trưởng phòng"
-            },
-            {
-              "label": "Thực đạt mục tiêu cam kết",
-              "value": "33,97%"
-            },
-            {
-              "label": "Số đại sứ mới active trong đội ngũ",
-              "value": "0"
-            }
-          ],
-          "score": 33.97,
-          "scoreLabel": "Thực đạt mục tiêu cam kết",
-          "score2": 0,
-          "score2Label": "Số đại sứ mới active trong đội ngũ"
-        },
-        {
-          "id": "2121",
-          "name": "Mai Thị Tố Nga",
-          "region": "Cấp Khu vực",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Cấp bậc",
-              "value": "GĐ khu vực"
-            },
-            {
-              "label": "Thực đạt mục tiêu cam kết",
-              "value": "76,91%"
-            },
-            {
-              "label": "Số đại sứ mới active trong đội ngũ",
-              "value": "6"
-            }
-          ],
-          "score": 76.91,
-          "scoreLabel": "Thực đạt mục tiêu cam kết",
-          "score2": 6,
-          "score2Label": "Số đại sứ mới active trong đội ngũ"
-        },
-        {
-          "id": "2086",
-          "name": "Lê Thanh Thúy",
-          "region": "Cấp Khu vực",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Cấp bậc",
-              "value": "GĐ khu vực cấp cao"
-            },
-            {
-              "label": "Thực đạt mục tiêu cam kết",
-              "value": "69,40%"
-            },
-            {
-              "label": "Số đại sứ mới active trong đội ngũ",
-              "value": "20"
-            }
-          ],
-          "score": 69.4,
-          "scoreLabel": "Thực đạt mục tiêu cam kết",
-          "score2": 20,
-          "score2Label": "Số đại sứ mới active trong đội ngũ"
-        },
-        {
-          "id": "2772",
-          "name": "Nguyễn Thị Hảo",
-          "region": "Cấp Khu vực",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Cấp bậc",
-              "value": "GĐ khu vực"
-            },
-            {
-              "label": "Thực đạt mục tiêu cam kết",
-              "value": "60,31%"
-            },
-            {
-              "label": "Số đại sứ mới active trong đội ngũ",
-              "value": "3"
-            }
-          ],
-          "score": 60.31,
-          "scoreLabel": "Thực đạt mục tiêu cam kết",
-          "score2": 3,
-          "score2Label": "Số đại sứ mới active trong đội ngũ"
-        },
-        {
-          "id": "10899",
-          "name": "Nguyễn Thị Hường",
-          "region": "Cấp Khu vực",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Cấp bậc",
-              "value": "GĐ khu vực cấp cao"
-            },
-            {
-              "label": "Thực đạt mục tiêu cam kết",
-              "value": "33,02%"
-            },
-            {
-              "label": "Số đại sứ mới active trong đội ngũ",
-              "value": "11"
-            }
-          ],
-          "score": 33.02,
-          "scoreLabel": "Thực đạt mục tiêu cam kết",
-          "score2": 11,
-          "score2Label": "Số đại sứ mới active trong đội ngũ"
-        },
-        {
-          "id": "10911",
-          "name": "Phạm Thị Huệ",
-          "region": "Cấp Khu vực",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Cấp bậc",
-              "value": "GĐ khu vực"
-            },
-            {
-              "label": "Thực đạt mục tiêu cam kết",
-              "value": "27,82%"
-            },
-            {
-              "label": "Số đại sứ mới active trong đội ngũ",
-              "value": "7"
-            }
-          ],
-          "score": 27.82,
-          "scoreLabel": "Thực đạt mục tiêu cam kết",
-          "score2": 7,
-          "score2Label": "Số đại sứ mới active trong đội ngũ"
-        },
-        {
-          "id": "9769",
-          "name": "Trần Thị Ngọc Dung",
-          "region": "Cấp Khu vực",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Cấp bậc",
-              "value": "GĐ khu vực"
-            },
-            {
-              "label": "Thực đạt mục tiêu cam kết",
-              "value": "22,32%"
-            },
-            {
-              "label": "Số đại sứ mới active trong đội ngũ",
-              "value": "2"
-            }
-          ],
-          "score": 22.32,
-          "scoreLabel": "Thực đạt mục tiêu cam kết",
-          "score2": 2,
-          "score2Label": "Số đại sứ mới active trong đội ngũ"
-        }
-      ],
+      "categoryName": "4. QUẢN LÝ TIÊU BIỂU THÁNG 12",
+      "topRankers": [],
+      "otherRankers": [],
       "hasMultipleScores": true,
       "scoreLabels": [
         "Cấp bậc",

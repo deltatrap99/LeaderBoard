@@ -5,9 +5,10 @@ import { join } from 'path';
 let cache: { data: any; timestamp: number } | null = null;
 const CACHE_TTL = 30 * 60 * 1000; // 30 phút
 
+const MONTH = 12; // tháng đang xét (nhãn hiển thị)
 const SHEET_ID = '1LktWs8p4xbTToJJaEu2y6RBwj5W26daoVFKiKMNHhJs';
 const SHEETS = {
-  month: '1702451528',    // Tháng 11
+  month: '1825632611',    // Tháng 12
   quarter: '1455763186',  // Quý IV
   semester: '1782144566', // Kỳ II
 };
@@ -56,6 +57,10 @@ async function fetchCsv(gid: string): Promise<string[][]> {
   const res = await fetch(url);
   if (!res.ok) throw new Error(`Cannot fetch sheet ${gid}: ${res.status}`);
   const text = await res.text();
+  // Sheet không public → Google trả HTML đăng nhập thay vì CSV
+  if (/^\s*<(!doctype|html)/i.test(text)) {
+    throw new Error(`Sheet ${gid} returned non-CSV (${text.slice(0, 30).trim()})`);
+  }
   return parseCsv(text);
 }
 
@@ -82,7 +87,7 @@ function parseMonthData(t07: string[][]) {
     return { hdr, almostStart };
   }
 
-  // 1. Thưởng ĐS Mới Tháng 11
+  // 1. Thưởng ĐS Mới Tháng 12
   // Cols: ,Mã, Tên, Ngày tham gia, Doanh số, Thưởng, Đạt/cận đạt
   {
     const { hdr } = findHeaders(t07, s1, s2);
@@ -106,13 +111,13 @@ function parseMonthData(t07: string[][]) {
       }
     }
     categories.push({
-      categoryId: 'cat_month_dsm', categoryName: '1. THƯỞNG ĐẠI SỨ MỚI THÁNG 11',
+      categoryId: 'cat_month_dsm', categoryName: `1. THƯỞNG ĐẠI SỨ MỚI THÁNG ${MONTH}`,
       topRankers: eligible.slice(0, 3), otherRankers: [...eligible.slice(3), ...almost],
       hasMultipleScores: true, scoreLabels: ['Ngày tham gia', 'Doanh số cá nhân']
     });
   }
 
-  // 2. ĐS GD Xuất sắc Tháng 11
+  // 2. ĐS GD Xuất sắc Tháng 12
   // Top 1: DS >= 200M, Top 2: >= 150M, Top 3: >= 100M
   // Cols: ,Mã, Tên, Doanh số, (empty), Đạt/cận đạt
   {
@@ -141,14 +146,14 @@ function parseMonthData(t07: string[][]) {
     const podiumIds = new Set(podiumRankers.map((r: any) => r.id));
     const tableRest = [...eligible.filter((r: any) => !podiumIds.has(r.id)), ...almost];
     categories.push({
-      categoryId: 'cat_month_dsgd', categoryName: '2. ĐẠI SỨ GIÁO DỤC XUẤT SẮC THÁNG 11',
+      categoryId: 'cat_month_dsgd', categoryName: `2. ĐẠI SỨ GIÁO DỤC XUẤT SẮC THÁNG ${MONTH}`,
       topRankers: podiumRankers,
       otherRankers: tableRest,
       hasMultipleScores: false, scoreLabels: ['Doanh số cá nhân']
     });
   }
 
-  // 3. QL Tuyển dụng Tháng 11
+  // 3. QL Tuyển dụng Tháng 12
   // Cols: ,Mã, Tên, SL ĐS mới PSDT, Doanh thu ĐS mới, Thưởng, Đạt/cận đạt
   {
     const { hdr } = findHeaders(t07, s3, s4);
@@ -171,14 +176,14 @@ function parseMonthData(t07: string[][]) {
     }
     const hasEligible = allRankers.some(r => r.highlight);
     categories.push({
-      categoryId: 'cat_month_qltd', categoryName: '3. QUẢN LÝ TUYỂN DỤNG XUẤT SẮC THÁNG 11',
+      categoryId: 'cat_month_qltd', categoryName: `3. QUẢN LÝ TUYỂN DỤNG XUẤT SẮC THÁNG ${MONTH}`,
       topRankers: hasEligible ? allRankers.filter(r => r.highlight).slice(0, 3) : [],
       otherRankers: hasEligible ? [...allRankers.filter(r => r.highlight).slice(3), ...allRankers.filter(r => !r.highlight)] : allRankers,
       hasMultipleScores: true, scoreLabels: ['SL Đại sứ mới PSDT', 'Doanh thu ĐS mới']
     });
   }
 
-  // 4. QL Tiêu biểu Tháng 11
+  // 4. QL Tiêu biểu Tháng 12
   // Cols: Cấp, Mã, Tên, Cấp bậc, Thực đạt, Số ĐS active, Thưởng, Đạt/cận đạt
   {
     let hdr = -1;
@@ -208,7 +213,7 @@ function parseMonthData(t07: string[][]) {
     const eligible = allRankers.filter(r => r.highlight);
     const almost = allRankers.filter(r => !r.highlight);
     categories.push({
-      categoryId: 'cat_month_qltb', categoryName: '4. QUẢN LÝ TIÊU BIỂU THÁNG 11',
+      categoryId: 'cat_month_qltb', categoryName: `4. QUẢN LÝ TIÊU BIỂU THÁNG ${MONTH}`,
       topRankers: eligible.slice(0, 3), 
       otherRankers: [...eligible.slice(3), ...almost],
       hasMultipleScores: true, scoreLabels: ['Cấp bậc', 'Thực đạt mục tiêu cam kết', 'Số đại sứ mới active trong đội ngũ']
@@ -234,9 +239,9 @@ function parseMonthData(t07: string[][]) {
           name: r[2],
           highlight: elig,
           status: elig ? 'đủ điều kiện xét giải' : 'chưa đủ điều kiện',
-          columns: [{ label: 'Doanh thu tháng 11', value: r[3] || '0' }],
+          columns: [{ label: `Doanh thu tháng ${MONTH}`, value: r[3] || '0' }],
           score: parseNum(r[3]),
-          scoreLabel: 'Doanh thu tháng 11'
+          scoreLabel: `Doanh thu tháng ${MONTH}`
         });
       }
       const eligible = allRankers.filter(r => r.highlight);
@@ -247,7 +252,7 @@ function parseMonthData(t07: string[][]) {
         topRankers: eligible.slice(0, 3).map((r, i) => ({ ...r, rank: i + 1 })),
         otherRankers: [...eligible.slice(3), ...almost],
         hasMultipleScores: false,
-        scoreLabels: ['Doanh thu tháng 11']
+        scoreLabels: [`Doanh thu tháng ${MONTH}`]
       };
       categories.push(challengeMonthCategory);
     }
@@ -580,13 +585,16 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     };
 
     cache = { data, timestamp: Date.now() };
+    res.setHeader('X-Data-Source', 'live');
     return res.json(data);
   } catch (err) {
-    // Fallback: serve from api_response.json
+    console.error('[leaderboard] live fetch failed, serving api_response.json:', err);
+    // Fallback: serve from api_response.json (không cache, không để CDN giữ lâu)
     try {
       const filePath = join(process.cwd(), 'api_response.json');
       const staticData = JSON.parse(readFileSync(filePath, 'utf8'));
-      cache = { data: staticData, timestamp: Date.now() };
+      res.setHeader('Cache-Control', 's-maxage=60');
+      res.setHeader('X-Data-Source', 'fallback');
       return res.json(staticData);
     } catch {
       return res.status(500).json({ error: 'No data available' });
