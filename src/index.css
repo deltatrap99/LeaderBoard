@@ -64,6 +64,19 @@
   .festive-bulb { animation: none; box-shadow: 0 0 6px 1px currentColor; }
 }
 
+/* Máy bay bay ngang khu vực du lịch quốc tế (Kỳ II) */
+@keyframes planeFly {
+  0% { transform: translateX(-10%) translateY(6px); opacity: 0; }
+  10% { opacity: 1; }
+  50% { transform: translateX(50vw) translateY(-6px); }
+  90% { opacity: 1; }
+  100% { transform: translateX(100vw) translateY(8px); opacity: 0; }
+}
+.travel-plane { animation: planeFly 14s linear infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .travel-plane { animation: none; opacity: 0; }
+}
+
 /* No scrollbar utility */
 .no-scrollbar::-webkit-scrollbar { display: none; }
 .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }

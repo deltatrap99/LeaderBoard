@@ -4,12 +4,15 @@ import { useSiteSettings } from '../hooks/useSiteSettings';
 import { useAwards, type Award } from '../hooks/useAwards';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Trophy, Star, Award as AwardIcon, Gift, ChevronDown, ChevronUp, Plane } from 'lucide-react';
+import { DestinationShowcase } from '../components/DestinationShowcase';
 
 type PeriodFilter = 'all' | 'month' | 'quarter' | 'semester';
 
 function AwardCard({ award, index, theme }: { award: Award; index: number; theme: string }) {
   const [expanded, setExpanded] = useState(true);
   const isBlue = theme === 'blue';
+  // Giải Kỳ II (chuyến du lịch quốc tế): tông xanh hành trình thay cho đỏ
+  const isTrip = award.category === 'semester';
 
   return (
     <motion.div
@@ -27,7 +30,9 @@ function AwardCard({ award, index, theme }: { award: Award; index: number; theme
         className="relative px-4 sm:px-6 py-4 sm:py-5 cursor-pointer overflow-hidden"
         onClick={() => setExpanded(!expanded)}
         style={{
-          background: 'linear-gradient(135deg, #8B1A1A 0%, #C62828 30%, #B71C1C 60%, #8B1A1A 100%)',
+          background: isTrip
+            ? 'linear-gradient(135deg, #0b1d4a 0%, #1e3a8a 45%, #0f766e 100%)'
+            : 'linear-gradient(135deg, #8B1A1A 0%, #C62828 30%, #B71C1C 60%, #8B1A1A 100%)',
         }}
       >
         {/* Decorative elements */}
@@ -37,7 +42,7 @@ function AwardCard({ award, index, theme }: { award: Award; index: number; theme
         <div className="flex items-center justify-between relative z-10">
           <div className="flex items-center gap-3">
             <div className="p-2.5 bg-gradient-to-br from-amber-400 to-amber-600 rounded-xl shadow-lg shadow-amber-600/30">
-              <Trophy className="w-5 h-5 text-white" />
+              {isTrip ? <Plane className="w-5 h-5 text-white" fill="currentColor" /> : <Trophy className="w-5 h-5 text-white" />}
             </div>
             <div>
               <h2 className="text-base sm:text-xl font-heading font-extrabold text-white uppercase tracking-wide leading-tight">
@@ -120,7 +125,9 @@ function AwardCard({ award, index, theme }: { award: Award; index: number; theme
                 <table className="w-full text-sm min-w-[600px]">
                   <thead>
                     <tr style={{
-                      background: isBlue
+                      background: isTrip
+                        ? (isBlue ? 'linear-gradient(135deg, #0b1d4a, #1e3a8a)' : 'linear-gradient(135deg, #0a1633, #172554)')
+                        : isBlue
                         ? 'linear-gradient(135deg, #8B1A1A, #C62828)'
                         : 'linear-gradient(135deg, #451a03, #78350f)',
                     }}>
@@ -234,6 +241,7 @@ export function AwardsPage() {
   const isBlue = theme === 'blue';
 
   const filteredAwards = filter === 'all' ? awards : awards.filter(a => a.category === filter);
+  const firstSemesterIndex = filteredAwards.findIndex(a => a.category === 'semester');
 
   const filterButtons: { key: PeriodFilter; label: string; icon: string }[] = [
     { key: 'all', label: 'Tất cả', icon: '🏆' },
@@ -332,7 +340,10 @@ export function AwardsPage() {
         className="w-full flex flex-col gap-6"
       >
         {filteredAwards.map((award, index) => (
-          <AwardCard key={award.id || index} award={award} index={index} theme={theme} />
+          <React.Fragment key={award.id || index}>
+            {award.category === 'semester' && index === firstSemesterIndex && <DestinationShowcase />}
+            <AwardCard award={award} index={index} theme={theme} />
+          </React.Fragment>
         ))}
 
         {filteredAwards.length === 0 && (
