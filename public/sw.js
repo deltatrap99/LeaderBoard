@@ -1,4 +1,5 @@
-const CACHE_NAME = 'dsigiaoduc-v1';
+// Đổi số phiên bản để xóa cache cũ trên máy người dùng (bản trước giữ index.html cũ nên người dùng thấy giao diện/số liệu cũ)
+const CACHE_NAME = 'dsigiaoduc-v2';
 const PRECACHE_URLS = [
   '/',
   '/index.html',
@@ -28,6 +29,22 @@ self.addEventListener('fetch', (event) => {
 
   // Always go network for API calls
   if (url.pathname.startsWith('/api') || url.hostname.includes('googleapis') || url.hostname.includes('script.google.com')) {
+    return;
+  }
+
+  // Trang HTML: luôn ưu tiên mạng để nhận bản mới ngay; chỉ dùng cache khi offline
+  if (event.request.mode === 'navigate') {
+    event.respondWith(
+      fetch(event.request)
+        .then((response) => {
+          if (response && response.status === 200 && response.type === 'basic') {
+            const clone = response.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
+          }
+          return response;
+        })
+        .catch(() => caches.match(event.request).then((c) => c || caches.match('/')))
+    );
     return;
   }
 
