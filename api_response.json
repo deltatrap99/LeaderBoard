@@ -5856,7 +5856,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "56,83%"
+              "value": "56,85%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -5867,7 +5867,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 56.83,
+          "score": 56.85,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 48,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -6458,14 +6458,14 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "28.196.608.206"
+              "value": "28.199.808.206"
             },
             {
               "label": "Số ĐS Active",
               "value": "341"
             }
           ],
-          "score": 28196608206,
+          "score": 28199808206,
           "scoreLabel": "Doanh số Kỳ II",
           "score2": 341,
           "score2Label": "Số ĐS Active",
