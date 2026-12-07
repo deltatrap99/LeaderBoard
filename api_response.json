@@ -2,7 +2,7 @@
   "month": [
     {
       "categoryId": "cat_month_dsm",
-      "categoryName": "1. THƯỞNG ĐẠI SỨ MỚI THÁNG 11",
+      "categoryName": "1. THƯỞNG ĐẠI SỨ MỚI THÁNG 12",
       "topRankers": [],
       "otherRankers": [
         {
@@ -34,7 +34,7 @@
     },
     {
       "categoryId": "cat_month_dsgd",
-      "categoryName": "2. ĐẠI SỨ GIÁO DỤC XUẤT SẮC THÁNG 11",
+      "categoryName": "2. ĐẠI SỨ GIÁO DỤC XUẤT SẮC THÁNG 12",
       "topRankers": [],
       "otherRankers": [
         {
@@ -1165,7 +1165,7 @@
     },
     {
       "categoryId": "cat_month_qltd",
-      "categoryName": "3. QUẢN LÝ TUYỂN DỤNG XUẤT SẮC THÁNG 11",
+      "categoryName": "3. QUẢN LÝ TUYỂN DỤNG XUẤT SẮC THÁNG 12",
       "topRankers": [],
       "otherRankers": [
         {
@@ -1197,7 +1197,7 @@
     },
     {
       "categoryId": "cat_month_qltb",
-      "categoryName": "4. QUẢN LÝ TIÊU BIỂU THÁNG 11",
+      "categoryName": "4. QUẢN LÝ TIÊU BIỂU THÁNG 12",
       "topRankers": [],
       "otherRankers": [],
       "hasMultipleScores": true,
