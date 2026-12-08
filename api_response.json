@@ -506,6 +506,20 @@
           "scoreLabel": "Doanh số cá nhân"
         },
         {
+          "id": "4448",
+          "name": "Hoàng Anh Tú",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "14.112.000"
+            }
+          ],
+          "score": 14112000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
           "id": "5790",
           "name": "Kiều Kim Anh",
           "highlight": false,
@@ -1152,20 +1166,6 @@
         {
           "id": "14582",
           "name": "PHẠM OANH",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "5.040.000"
-            }
-          ],
-          "score": 5040000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "16530",
-          "name": "Nguyễn Thị Bình Phương",
           "highlight": false,
           "status": "chưa đủ điều kiện",
           "columns": [
@@ -5336,7 +5336,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "59,35%"
+              "value": "61,31%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -5347,7 +5347,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 59.35,
+          "score": 61.31,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 3,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -5856,7 +5856,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "57,24%"
+              "value": "57,42%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -5867,7 +5867,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 57.24,
+          "score": 57.42,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 48,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -6458,14 +6458,14 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "28.261.827.106"
+              "value": "28.275.939.106"
             },
             {
               "label": "Số ĐS Active",
               "value": "341"
             }
           ],
-          "score": 28261827106,
+          "score": 28275939106,
           "scoreLabel": "Doanh số Kỳ II",
           "score2": 341,
           "score2Label": "Số ĐS Active",
