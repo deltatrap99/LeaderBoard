@@ -232,6 +232,20 @@
           "scoreLabel": "Doanh số cá nhân"
         },
         {
+          "id": "4357",
+          "name": "Trương Việt Phương",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "25.612.000"
+            }
+          ],
+          "score": 25612000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
           "id": "10227",
           "name": "Phạm Thị Thu Hương",
           "highlight": false,
@@ -1144,20 +1158,6 @@
         {
           "id": "3861",
           "name": "Nguyễn Thị Ngọc Diệp",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "5.200.000"
-            }
-          ],
-          "score": 5200000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "4357",
-          "name": "Trương Việt Phương",
           "highlight": false,
           "status": "chưa đủ điều kiện",
           "columns": [
@@ -5564,7 +5564,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "34,85%"
+              "value": "36,16%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -5575,7 +5575,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 34.85,
+          "score": 36.16,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 1,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
