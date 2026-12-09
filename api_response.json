@@ -6056,20 +6056,20 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "1.364.064.800"
+              "value": "1.365.464.800"
             },
             {
               "label": "Số HV tuyển sinh",
-              "value": "164"
+              "value": "165"
             },
             {
               "label": "Team",
               "value": "10899"
             }
           ],
-          "score": 1364064800,
+          "score": 1365464800,
           "scoreLabel": "Doanh số Kỳ II",
-          "score2": 164,
+          "score2": 165,
           "score2Label": "Số HV tuyển sinh",
           "rank": 3,
           "hideBadge": false
@@ -6240,20 +6240,20 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "715.656.000"
+              "value": "720.556.000"
             },
             {
               "label": "Số HV tuyển sinh",
-              "value": "61"
+              "value": "62"
             },
             {
               "label": "Team",
               "value": "10899"
             }
           ],
-          "score": 715656000,
+          "score": 720556000,
           "scoreLabel": "Doanh số Kỳ II",
-          "score2": 61,
+          "score2": 62,
           "score2Label": "Số HV tuyển sinh",
           "rank": 10,
           "hideBadge": false
@@ -6560,14 +6560,14 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "24.117.018.660"
+              "value": "24.123.318.660"
             },
             {
               "label": "Số ĐS Active",
               "value": "316"
             }
           ],
-          "score": 24117018660,
+          "score": 24123318660,
           "scoreLabel": "Doanh số Kỳ II",
           "score2": 316,
           "score2Label": "Số ĐS Active",
