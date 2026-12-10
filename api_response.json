@@ -195,10 +195,10 @@
           "columns": [
             {
               "label": "Doanh số cá nhân",
-              "value": "46.085.000"
+              "value": "47.485.000"
             }
           ],
-          "score": 46085000,
+          "score": 47485000,
           "scoreLabel": "Doanh số cá nhân"
         },
         {
@@ -2157,7 +2157,7 @@
             },
             {
               "label": "Doanh số quý",
-              "value": "232.461.000"
+              "value": "233.861.000"
             },
             {
               "label": "Team",
@@ -2170,7 +2170,7 @@
           ],
           "score": 29,
           "scoreLabel": "Số HV tuyển sinh",
-          "score2": 232461000,
+          "score2": 233861000,
           "score2Label": "Doanh số quý"
         },
         {
@@ -6005,7 +6005,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "32,02%"
+              "value": "32,03%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -6016,7 +6016,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 32.02,
+          "score": 32.03,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 19,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -6280,7 +6280,7 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "725.456.000"
+              "value": "726.856.000"
             },
             {
               "label": "Số HV tuyển sinh",
@@ -6291,7 +6291,7 @@
               "value": "10899"
             }
           ],
-          "score": 725456000,
+          "score": 726856000,
           "scoreLabel": "Doanh số Kỳ II",
           "score2": 63,
           "score2Label": "Số HV tuyển sinh",
@@ -6600,14 +6600,14 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "24.229.522.660"
+              "value": "24.230.922.660"
             },
             {
               "label": "Số ĐS Active",
               "value": "317"
             }
           ],
-          "score": 24229522660,
+          "score": 24230922660,
           "scoreLabel": "Doanh số Kỳ II",
           "score2": 317,
           "score2Label": "Số ĐS Active",
