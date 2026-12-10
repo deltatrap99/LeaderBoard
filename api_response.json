@@ -132,6 +132,20 @@
           "scoreLabel": "Doanh số cá nhân"
         },
         {
+          "id": "7659",
+          "name": "Vũ Thị Thu Thủy",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "76.371.000"
+            }
+          ],
+          "score": 76371000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
           "id": "14659",
           "name": "Nguyễn Phước Cẩm Chi",
           "highlight": false,
@@ -143,20 +157,6 @@
             }
           ],
           "score": 75448000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "7659",
-          "name": "Vũ Thị Thu Thủy",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "68.196.000"
-            }
-          ],
-          "score": 68196000,
           "scoreLabel": "Doanh số cá nhân"
         },
         {
@@ -986,6 +986,20 @@
           "scoreLabel": "Doanh số cá nhân"
         },
         {
+          "id": "7071",
+          "name": "Huỳnh Thị Tuyết Nhung",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "12.600.000"
+            }
+          ],
+          "score": 12600000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
           "id": "14810",
           "name": "Nguyễn Phương Nga",
           "highlight": false,
@@ -1221,20 +1235,6 @@
             }
           ],
           "score": 9750000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "12814",
-          "name": "Phan Hiên",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "8.720.000"
-            }
-          ],
-          "score": 8720000,
           "scoreLabel": "Doanh số cá nhân"
         }
       ],
@@ -2056,20 +2056,20 @@
           "columns": [
             {
               "label": "Số HV tuyển sinh",
-              "value": "25"
+              "value": "26"
             },
             {
               "label": "Doanh số quý",
-              "value": "305.804.800"
+              "value": "313.979.800"
             },
             {
               "label": "Team",
               "value": "2086"
             }
           ],
-          "score": 25,
+          "score": 26,
           "scoreLabel": "Số HV tuyển sinh",
-          "score2": 305804800,
+          "score2": 313979800,
           "score2Label": "Doanh số quý",
           "rank": 2,
           "hideBadge": true
@@ -5210,7 +5210,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "174,95%"
+              "value": "177,13%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -5221,7 +5221,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 174.95,
+          "score": 177.13,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 1,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -5528,7 +5528,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "125,80%"
+              "value": "126,22%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -5539,7 +5539,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 125.8,
+          "score": 126.22,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 10,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -5615,7 +5615,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "47,08%"
+              "value": "47,89%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -5626,7 +5626,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 47.08,
+          "score": 47.89,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 2,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -5846,7 +5846,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "72,67%"
+              "value": "72,78%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -5857,7 +5857,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 72.67,
+          "score": 72.78,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 22,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -5875,7 +5875,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "52,53%"
+              "value": "52,75%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -5886,7 +5886,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 52.53,
+          "score": 52.75,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 6,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -5976,7 +5976,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "59,03%"
+              "value": "59,06%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -5987,7 +5987,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 59.03,
+          "score": 59.06,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 49,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -6228,20 +6228,20 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "786.920.440"
+              "value": "795.095.440"
             },
             {
               "label": "Số HV tuyển sinh",
-              "value": "59"
+              "value": "60"
             },
             {
               "label": "Team",
               "value": "2086"
             }
           ],
-          "score": 786920440,
+          "score": 795095440,
           "scoreLabel": "Doanh số Kỳ II",
-          "score2": 59,
+          "score2": 60,
           "score2Label": "Số HV tuyển sinh",
           "rank": 8,
           "hideBadge": false
@@ -6578,14 +6578,14 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "28.573.874.106"
+              "value": "28.582.049.106"
             },
             {
               "label": "Số ĐS Active",
               "value": "342"
             }
           ],
-          "score": 28573874106,
+          "score": 28582049106,
           "scoreLabel": "Doanh số Kỳ II",
           "score2": 342,
           "score2Label": "Số ĐS Active",
@@ -6622,14 +6622,14 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "15.199.416.400"
+              "value": "15.207.591.400"
             },
             {
               "label": "Số ĐS Active",
               "value": "168"
             }
           ],
-          "score": 15199416400,
+          "score": 15207591400,
           "scoreLabel": "Doanh số Kỳ II",
           "score2": 168,
           "score2Label": "Số ĐS Active",
@@ -6646,16 +6646,16 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "14.033.245.650"
+              "value": "14.045.845.650"
             },
             {
               "label": "Số ĐS Active",
-              "value": "194"
+              "value": "195"
             }
           ],
-          "score": 14033245650,
+          "score": 14045845650,
           "scoreLabel": "Doanh số Kỳ II",
-          "score2": 194,
+          "score2": 195,
           "score2Label": "Số ĐS Active",
           "rank": 4,
           "hideBadge": false
@@ -6756,14 +6756,14 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "5.744.112.630"
+              "value": "5.752.287.630"
             },
             {
               "label": "Số ĐS Active",
               "value": "65"
             }
           ],
-          "score": 5744112630,
+          "score": 5752287630,
           "scoreLabel": "Doanh số Kỳ II",
           "score2": 65,
           "score2Label": "Số ĐS Active",
