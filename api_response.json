@@ -423,6 +423,20 @@
           "scoreLabel": "Doanh số cá nhân"
         },
         {
+          "id": "12773",
+          "name": "Vũ Hoàng Hà",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "39.312.000"
+            }
+          ],
+          "score": 39312000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
           "id": "8975",
           "name": "Nguyễn Thị Vân Anh",
           "highlight": false,
@@ -546,20 +560,6 @@
             }
           ],
           "score": 28247000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "12773",
-          "name": "Vũ Hoàng Hà",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "26.712.000"
-            }
-          ],
-          "score": 26712000,
           "scoreLabel": "Doanh số cá nhân"
         },
         {
@@ -1081,6 +1081,20 @@
           "scoreLabel": "Doanh số cá nhân"
         },
         {
+          "id": "3276",
+          "name": "Nguyễn Thanh Hương",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "16.280.000"
+            }
+          ],
+          "score": 16280000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
           "id": "16336",
           "name": "Đỗ Thị Thanh Tâm",
           "highlight": false,
@@ -1302,20 +1316,6 @@
             }
           ],
           "score": 13965000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "16707",
-          "name": "Tạ Quyên",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "13.750.000"
-            }
-          ],
-          "score": 13750000,
           "scoreLabel": "Doanh số cá nhân"
         }
       ],
