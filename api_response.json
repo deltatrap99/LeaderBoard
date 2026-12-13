@@ -383,6 +383,20 @@
           "scoreLabel": "Doanh số cá nhân"
         },
         {
+          "id": "14709",
+          "name": "Ha Nai Ly",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "43.731.000"
+            }
+          ],
+          "score": 43731000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
           "id": "8005",
           "name": "Vũ Thị Thuỷ",
           "highlight": false,
@@ -1010,20 +1024,6 @@
             }
           ],
           "score": 18900000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "14709",
-          "name": "Ha Nai Ly",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "18.607.000"
-            }
-          ],
-          "score": 18607000,
           "scoreLabel": "Doanh số cá nhân"
         },
         {
@@ -3129,6 +3129,34 @@
           "score2Label": "Doanh số quý"
         },
         {
+          "id": "14709",
+          "name": "Ha Nai Ly",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số HV tuyển sinh",
+              "value": "13"
+            },
+            {
+              "label": "Doanh số quý",
+              "value": "186.114.560"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 13,
+          "scoreLabel": "Số HV tuyển sinh",
+          "score2": 186114560,
+          "score2Label": "Doanh số quý"
+        },
+        {
           "id": "2905",
           "name": "Lê Thị Thanh Yên",
           "highlight": false,
@@ -3238,34 +3266,6 @@
           "score": 13,
           "scoreLabel": "Số HV tuyển sinh",
           "score2": 69778000,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "14709",
-          "name": "Ha Nai Ly",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "12"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "160.990.560"
-            },
-            {
-              "label": "Team",
-              "value": "2086"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 12,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 160990560,
           "score2Label": "Doanh số quý"
         },
         {
@@ -5888,7 +5888,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "37,81%"
+              "value": "38,48%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -5899,7 +5899,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 37.81,
+          "score": 38.48,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 6,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -5989,7 +5989,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "75,37%"
+              "value": "75,71%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -6000,7 +6000,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 75.37,
+          "score": 75.71,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 23,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -6119,7 +6119,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "61,64%"
+              "value": "61,72%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -6130,7 +6130,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 61.64,
+          "score": 61.72,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 50,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -6494,6 +6494,32 @@
           "hideBadge": false
         },
         {
+          "id": "14709",
+          "name": "Ha Nai Ly",
+          "highlight": true,
+          "status": "đủ điều kiện xét giải",
+          "columns": [
+            {
+              "label": "Doanh số Kỳ II",
+              "value": "600.921.400"
+            },
+            {
+              "label": "Số HV tuyển sinh",
+              "value": "32"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            }
+          ],
+          "score": 600921400,
+          "scoreLabel": "Doanh số Kỳ II",
+          "score2": 32,
+          "score2Label": "Số HV tuyển sinh",
+          "rank": 13,
+          "hideBadge": false
+        },
+        {
           "id": "10386",
           "name": "Le Vinh",
           "highlight": true,
@@ -6516,7 +6542,7 @@
           "scoreLabel": "Doanh số Kỳ II",
           "score2": 59,
           "score2Label": "Số HV tuyển sinh",
-          "rank": 13,
+          "rank": 14,
           "hideBadge": false
         },
         {
@@ -6542,7 +6568,7 @@
           "scoreLabel": "Doanh số Kỳ II",
           "score2": 42,
           "score2Label": "Số HV tuyển sinh",
-          "rank": 14,
+          "rank": 15,
           "hideBadge": false
         },
         {
@@ -6565,32 +6591,6 @@
             }
           ],
           "score": 586392200,
-          "scoreLabel": "Doanh số Kỳ II",
-          "score2": 31,
-          "score2Label": "Số HV tuyển sinh",
-          "rank": 15,
-          "hideBadge": false
-        },
-        {
-          "id": "14709",
-          "name": "Ha Nai Ly",
-          "highlight": true,
-          "status": "đủ điều kiện xét giải",
-          "columns": [
-            {
-              "label": "Doanh số Kỳ II",
-              "value": "575.797.400"
-            },
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "31"
-            },
-            {
-              "label": "Team",
-              "value": "2086"
-            }
-          ],
-          "score": 575797400,
           "scoreLabel": "Doanh số Kỳ II",
           "score2": 31,
           "score2Label": "Số HV tuyển sinh",
@@ -6721,14 +6721,14 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "28.927.702.613"
+              "value": "28.952.826.613"
             },
             {
               "label": "Số ĐS Active",
               "value": "343"
             }
           ],
-          "score": 28927702613,
+          "score": 28952826613,
           "scoreLabel": "Doanh số Kỳ II",
           "score2": 343,
           "score2Label": "Số ĐS Active",
@@ -6765,14 +6765,14 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "15.390.086.300"
+              "value": "15.415.210.300"
             },
             {
               "label": "Số ĐS Active",
               "value": "169"
             }
           ],
-          "score": 15390086300,
+          "score": 15415210300,
           "scoreLabel": "Doanh số Kỳ II",
           "score2": 169,
           "score2Label": "Số ĐS Active",
@@ -6921,14 +6921,14 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "5.519.363.220"
+              "value": "5.544.487.220"
             },
             {
               "label": "Số ĐS Active",
               "value": "56"
             }
           ],
-          "score": 5519363220,
+          "score": 5544487220,
           "scoreLabel": "Doanh số Kỳ II",
           "score2": 56,
           "score2Label": "Số ĐS Active",
