@@ -733,6 +733,20 @@
           "scoreLabel": "Doanh số cá nhân"
         },
         {
+          "id": "4588",
+          "name": "Vũ Thị Luyến",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "22.614.000"
+            }
+          ],
+          "score": 22614000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
           "id": "7991",
           "name": "Trần Thị Mỹ Huyền",
           "highlight": false,
@@ -1304,20 +1318,6 @@
             }
           ],
           "score": 14479560,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "10894",
-          "name": "Nguyễn Thị Bích Thủy",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "14.240.000"
-            }
-          ],
-          "score": 14240000,
           "scoreLabel": "Doanh số cá nhân"
         }
       ],
@@ -3073,6 +3073,34 @@
           "score2Label": "Doanh số quý"
         },
         {
+          "id": "4588",
+          "name": "Vũ Thị Luyến",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số HV tuyển sinh",
+              "value": "14"
+            },
+            {
+              "label": "Doanh số quý",
+              "value": "160.303.080"
+            },
+            {
+              "label": "Team",
+              "value": "9960"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 14,
+          "scoreLabel": "Số HV tuyển sinh",
+          "score2": 160303080,
+          "score2Label": "Doanh số quý"
+        },
+        {
           "id": "14553",
           "name": "Tạ Xuân Trang",
           "highlight": false,
@@ -3182,34 +3210,6 @@
           "score": 13,
           "scoreLabel": "Số HV tuyển sinh",
           "score2": 178341640,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "4588",
-          "name": "Vũ Thị Luyến",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "13"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "149.839.080"
-            },
-            {
-              "label": "Team",
-              "value": "9960"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 13,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 149839080,
           "score2Label": "Doanh số quý"
         },
         {
@@ -5700,7 +5700,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "74,42%"
+              "value": "75,64%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -5711,7 +5711,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 74.42,
+          "score": 75.64,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 5,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -5830,7 +5830,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "73,88%"
+              "value": "74,20%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -5841,7 +5841,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 73.88,
+          "score": 74.2,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 9,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -6855,14 +6855,14 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "8.783.201.300"
+              "value": "8.799.115.300"
             },
             {
               "label": "Số ĐS Active",
               "value": "124"
             }
           ],
-          "score": 8783201300,
+          "score": 8799115300,
           "scoreLabel": "Doanh số Kỳ II",
           "score2": 124,
           "score2Label": "Số ĐS Active",
