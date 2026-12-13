@@ -985,6 +985,20 @@
           "scoreLabel": "Doanh số cá nhân"
         },
         {
+          "id": "6383",
+          "name": "Lê Thu Huyền",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "18.900.000"
+            }
+          ],
+          "score": 18900000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
           "id": "12934",
           "name": "Hà Tuyết Nhung",
           "highlight": false,
@@ -1295,20 +1309,6 @@
         {
           "id": "5790",
           "name": "Kiều Kim Anh",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "14.112.000"
-            }
-          ],
-          "score": 14112000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "14805",
-          "name": "Lê Thị Hương",
           "highlight": false,
           "status": "chưa đủ điều kiện",
           "columns": [
@@ -5787,7 +5787,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "37,02%"
+              "value": "38,23%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -5798,7 +5798,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 37.02,
+          "score": 38.23,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 1,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
