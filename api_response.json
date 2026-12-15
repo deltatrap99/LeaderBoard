@@ -4624,8 +4624,2389 @@
     {
       "categoryId": "cat_q4_qltd",
       "categoryName": "3. QUẢN LÝ TUYỂN DỤNG XUẤT SẮC QUÝ IV",
-      "topRankers": [],
+      "topRankers": [
+        {
+          "id": "11163",
+          "name": "Nguyễn Nhài",
+          "highlight": true,
+          "status": "đủ điều kiện xét giải",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "23"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "773.890.140"
+            },
+            {
+              "label": "Team",
+              "value": "9960"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Đủ điều kiện xét giải"
+            }
+          ],
+          "score": 23,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 773890140,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "10449",
+          "name": "Nguyen Thi Hong",
+          "highlight": true,
+          "status": "đủ điều kiện xét giải",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "20"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "419.808.440"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Đủ điều kiện xét giải"
+            }
+          ],
+          "score": 20,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 419808440,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "15471",
+          "name": "Trần Trung Thu",
+          "highlight": true,
+          "status": "đủ điều kiện xét giải",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "16"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "412.969.480"
+            },
+            {
+              "label": "Team",
+              "value": "9960"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Đủ điều kiện xét giải"
+            }
+          ],
+          "score": 16,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 412969480,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        }
+      ],
       "otherRankers": [
+        {
+          "id": "15442",
+          "name": "Lê Thanh Xuân",
+          "highlight": true,
+          "status": "đủ điều kiện xét giải",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "16"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "312.369.600"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Đủ điều kiện xét giải"
+            }
+          ],
+          "score": 16,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 312369600,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "12814",
+          "name": "Phan Hiên",
+          "highlight": true,
+          "status": "đủ điều kiện xét giải",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "15"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "288.688.720"
+            },
+            {
+              "label": "Team",
+              "value": "10899"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Đủ điều kiện xét giải"
+            }
+          ],
+          "score": 15,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 288688720,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "2784",
+          "name": "Phạm Thị Thu Thủy",
+          "highlight": true,
+          "status": "đủ điều kiện xét giải",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "24"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "272.548.500"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Đủ điều kiện xét giải"
+            }
+          ],
+          "score": 24,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 272548500,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "12984",
+          "name": "Nguyễn Thị Bích Cẩm",
+          "highlight": true,
+          "status": "đủ điều kiện xét giải",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "13"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "254.793.000"
+            },
+            {
+              "label": "Team",
+              "value": "10899"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Đủ điều kiện xét giải"
+            }
+          ],
+          "score": 13,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 254793000,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "5792",
+          "name": "Bùi Thị Hằng",
+          "highlight": true,
+          "status": "đủ điều kiện xét giải",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "18"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "253.341.780"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Đủ điều kiện xét giải"
+            }
+          ],
+          "score": 18,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 253341780,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "2772",
+          "name": "Nguyễn Thị Hảo",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "17"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "238.084.680"
+            },
+            {
+              "label": "Team",
+              "value": "2772"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 17,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 238084680,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "8005",
+          "name": "Vũ Thị Thuỷ",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "22"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "229.054.680"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 22,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 229054680,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "14659",
+          "name": "Nguyễn Phước Cẩm Chi",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "24"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "224.311.000"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 24,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 224311000,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "10425",
+          "name": "Trịnh Lan Phương",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "23"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "223.831.500"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 23,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 223831500,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "10386",
+          "name": "Le Vinh",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "22"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "213.838.000"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 22,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 213838000,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "4777",
+          "name": "Nguyễn Thị Hương",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "23"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "208.140.840"
+            },
+            {
+              "label": "Team",
+              "value": "9769"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 23,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 208140840,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "16336",
+          "name": "Đỗ Thị Thanh Tâm",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "18"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "204.281.600"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 18,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 204281600,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "12773",
+          "name": "Vũ Hoàng Hà",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "11"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "202.736.000"
+            },
+            {
+              "label": "Team",
+              "value": "10899"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 11,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 202736000,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "9362",
+          "name": "Nguyễn Thị Kim Phương",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "15"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "197.306.600"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 15,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 197306600,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "3289",
+          "name": "Nguyễn Thị Thu Hà",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "8"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "190.935.000"
+            },
+            {
+              "label": "Team",
+              "value": "2772"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 8,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 190935000,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "11745",
+          "name": "Vu Que",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "9"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "187.728.560"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 9,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 187728560,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "14709",
+          "name": "Ha Nai Ly",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "13"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "186.114.560"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 13,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 186114560,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "6050",
+          "name": "Nguyễn Thị Thu Phương",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "14"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "182.955.500"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 14,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 182955500,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "11126",
+          "name": "Thái Vui",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "18"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "179.766.000"
+            },
+            {
+              "label": "Team",
+              "value": "10899"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 18,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 179766000,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "2905",
+          "name": "Lê Thị Thanh Yên",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "13"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "178.341.640"
+            },
+            {
+              "label": "Team",
+              "value": "2772"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 13,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 178341640,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "15996",
+          "name": "Nguyễn Thuỷ",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "24"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "173.266.200"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 24,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 173266200,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "13144",
+          "name": "Đỗ Thị Hoà",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "19"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "172.031.880"
+            },
+            {
+              "label": "Team",
+              "value": "10899"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 19,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 172031880,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "4588",
+          "name": "Vũ Thị Luyến",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "15"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "167.743.080"
+            },
+            {
+              "label": "Team",
+              "value": "9960"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 15,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 167743080,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "14183",
+          "name": "Nguyễn Minh",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "17"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "160.191.200"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 17,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 160191200,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "5996",
+          "name": "Nguyễn Thị Quế",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "20"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "157.231.040"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 20,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 157231040,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "1699",
+          "name": "Hoàng Thị Tuyết Mai",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "27"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "150.681.000"
+            },
+            {
+              "label": "Team",
+              "value": "1699"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 27,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 150681000,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "6285",
+          "name": "Nguyễn Thị Thanh",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "14"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "146.971.600"
+            },
+            {
+              "label": "Team",
+              "value": "9960"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 14,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 146971600,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "3276",
+          "name": "Nguyễn Thanh Hương",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "25"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "143.949.400"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 25,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 143949400,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "15731",
+          "name": "Phạm Ngọc",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "11"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "143.619.400"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 11,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 143619400,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "15563",
+          "name": "Nguyễn Hoàn",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "9"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "143.494.900"
+            },
+            {
+              "label": "Team",
+              "value": "2772"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 9,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 143494900,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "11663",
+          "name": "Hoang Van Anh",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "12"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "143.141.200"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 12,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 143141200,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "10740",
+          "name": "Hoàng Thanh Xuân",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "12"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "136.160.800"
+            },
+            {
+              "label": "Team",
+              "value": "2772"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 12,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 136160800,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "13717",
+          "name": "Phạm Thị Minh",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "10"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "132.456.000"
+            },
+            {
+              "label": "Team",
+              "value": "10899"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 10,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 132456000,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "9960",
+          "name": "Đường Thị Thương",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "9"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "128.130.800"
+            },
+            {
+              "label": "Team",
+              "value": "9960"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 9,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 128130800,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "15025",
+          "name": "Ngô Kim Anh",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "20"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "121.483.807"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 20,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 121483807,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "16117",
+          "name": "Lê Tâm",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "9"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "119.369.400"
+            },
+            {
+              "label": "Team",
+              "value": "2772"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 9,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 119369400,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "11684",
+          "name": "Bùi Thị Thanh",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "7"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "116.422.600"
+            },
+            {
+              "label": "Team",
+              "value": "9960"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 7,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 116422600,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "2401",
+          "name": "Nguyễn Thị Nhàn",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "6"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "116.323.600"
+            },
+            {
+              "label": "Team",
+              "value": "9769"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 6,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 116323600,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "15541",
+          "name": "Nguyễn Thị Hương",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "11"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "114.994.670"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 11,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 114994670,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "12723",
+          "name": "Giang Hồng Diệp",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "20"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "114.681.000"
+            },
+            {
+              "label": "Team",
+              "value": "9769"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 20,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 114681000,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "15925",
+          "name": "Trịnh Thị Huệ",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "7"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "112.673.000"
+            },
+            {
+              "label": "Team",
+              "value": "2772"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 7,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 112673000,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "12586",
+          "name": "Trần Thị Thu Thanh",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "9"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "105.606.400"
+            },
+            {
+              "label": "Team",
+              "value": "2772"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 9,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 105606400,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "5790",
+          "name": "Kiều Kim Anh",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "7"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "104.001.000"
+            },
+            {
+              "label": "Team",
+              "value": "2772"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 7,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 104001000,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "12767",
+          "name": "Vũ Thị Thanh Tâm",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "13"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "100.863.800"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 13,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 100863800,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "2121",
+          "name": "Mai Thị Tố Nga",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "8"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "98.444.400"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 8,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 98444400,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "4508",
+          "name": "Chu Quỳnh Anh",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "8"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "97.094.660"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 8,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 97094660,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "8975",
+          "name": "Nguyễn Thị Vân Anh",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "9"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "95.641.600"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 9,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 95641600,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "12087",
+          "name": "Đào Thị Thúy",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "17"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "95.592.000"
+            },
+            {
+              "label": "Team",
+              "value": "10899"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 17,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 95592000,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "5826",
+          "name": "Nguyễn Thị Vân",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "8"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "94.551.000"
+            },
+            {
+              "label": "Team",
+              "value": "2772"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 8,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 94551000,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "15878",
+          "name": "Chu Hang",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "5"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "94.467.000"
+            },
+            {
+              "label": "Team",
+              "value": "10899"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 5,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 94467000,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "11412",
+          "name": "Tống Tuyến",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "4"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "93.955.000"
+            },
+            {
+              "label": "Team",
+              "value": "10899"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 4,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 93955000,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "15526",
+          "name": "Bùi Quân",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "4"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "92.448.000"
+            },
+            {
+              "label": "Team",
+              "value": "10899"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 4,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 92448000,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "1586",
+          "name": "Nguyễn Thị Hồng Hạnh",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "14"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "91.018.000"
+            },
+            {
+              "label": "Team",
+              "value": "9769"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 14,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 91018000,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "14645",
+          "name": "Lý Minh",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "9"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "90.632.000"
+            },
+            {
+              "label": "Team",
+              "value": "10899"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 9,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 90632000,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "9412",
+          "name": "Nguyễn Thị Ngọc",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "9"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "89.790.400"
+            },
+            {
+              "label": "Team",
+              "value": "2772"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 9,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 89790400,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "13682",
+          "name": "Nguyễn Thị Phượng",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "4"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "88.957.800"
+            },
+            {
+              "label": "Team",
+              "value": "2772"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 4,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 88957800,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "15239",
+          "name": "Nguyễn Bích",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "9"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "86.180.000"
+            },
+            {
+              "label": "Team",
+              "value": "2772"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 9,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 86180000,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "2059",
+          "name": "Nguyễn Văn Hưng",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "11"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "85.960.000"
+            },
+            {
+              "label": "Team",
+              "value": "9769"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 11,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 85960000,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "10464",
+          "name": "Lê Thủy",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "4"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "81.164.000"
+            },
+            {
+              "label": "Team",
+              "value": "2772"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 4,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 81164000,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "11836",
+          "name": "Nguyễn Minh Hiền",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "8"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "81.080.980"
+            },
+            {
+              "label": "Team",
+              "value": "2772"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 8,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 81080980,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "9300",
+          "name": "Mai Thị Thuỳ",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "7"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "80.664.600"
+            },
+            {
+              "label": "Team",
+              "value": "9769"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 7,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 80664600,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "2112",
+          "name": "Nguyễn Thị Ngoan",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "5"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "76.358.600"
+            },
+            {
+              "label": "Team",
+              "value": "2112"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 5,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 76358600,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "10985",
+          "name": "Vũ Thị Huê",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "6"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "74.957.000"
+            },
+            {
+              "label": "Team",
+              "value": "10899"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 6,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 74957000,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "12989",
+          "name": "Nhâm Thu Trang",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "7"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "73.896.000"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 7,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 73896000,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "11626",
+          "name": "Nguyen Triu",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "5"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "73.528.400"
+            },
+            {
+              "label": "Team",
+              "value": "2772"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 5,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 73528400,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "13368",
+          "name": "Nguyễn Thị Bích Thảo",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "4"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "73.329.600"
+            },
+            {
+              "label": "Team",
+              "value": "9960"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 4,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 73329600,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "7475",
+          "name": "Lê Kim Oanh",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "12"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "73.210.000"
+            },
+            {
+              "label": "Team",
+              "value": "9769"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 12,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 73210000,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "15489",
+          "name": "Nguyen Le Minh Anh",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "7"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "72.902.000"
+            },
+            {
+              "label": "Team",
+              "value": "2772"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 7,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 72902000,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "1086",
+          "name": "Vương Thị Huế",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "6"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "72.541.000"
+            },
+            {
+              "label": "Team",
+              "value": "9769"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 6,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 72541000,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "15448",
+          "name": "Phùng Thị Hằng",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "3"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "71.820.000"
+            },
+            {
+              "label": "Team",
+              "value": "10899"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 3,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 71820000,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "11858",
+          "name": "Cao Thu Hà",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "8"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "71.784.000"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 8,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 71784000,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "4118",
+          "name": "Nguyễn Thị Trang",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "7"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "70.855.500"
+            },
+            {
+              "label": "Team",
+              "value": "2772"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 7,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 70855500,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "12229",
+          "name": "Trần Thị Xuân",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "10"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "68.859.200"
+            },
+            {
+              "label": "Team",
+              "value": "10899"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 10,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 68859200,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "3414",
+          "name": "Hoàng Phương Dung",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "7"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "68.140.160"
+            },
+            {
+              "label": "Team",
+              "value": "2772"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 7,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 68140160,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "12479",
+          "name": "Nguyễn Thị Thu Hằng",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "6"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "67.840.500"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 6,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 67840500,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "13919",
+          "name": "Nguyễn Thúy Hằng",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "5"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "65.868.000"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 5,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 65868000,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "4517",
+          "name": "Nguyễn Thị Hà",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "9"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "65.614.000"
+            },
+            {
+              "label": "Team",
+              "value": "2772"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 9,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 65614000,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "10895",
+          "name": "Nguyễn Thị Mai",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "4"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "65.221.000"
+            },
+            {
+              "label": "Team",
+              "value": "10899"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 4,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 65221000,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "13638",
+          "name": "Đoàn Thị Luật",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "5"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "64.158.000"
+            },
+            {
+              "label": "Team",
+              "value": "10899"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 5,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 64158000,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "14553",
+          "name": "Tạ Xuân Trang",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "14"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "63.885.000"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 14,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 63885000,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "12902",
+          "name": "Nguyễn Hoà",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "3"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "63.656.000"
+            },
+            {
+              "label": "Team",
+              "value": "10899"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 3,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 63656000,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "7826",
+          "name": "Phạm Thị Vân",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "5"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "63.607.600"
+            },
+            {
+              "label": "Team",
+              "value": "2112"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 5,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 63607600,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
         {
           "id": "14183",
           "name": "Nguyễn Minh",
@@ -6162,6 +8543,35 @@
           "score": 35.24,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 20,
+          "score2Label": "Số đại sứ mới active trong đội ngũ"
+        },
+        {
+          "id": "30",
+          "name": "75000000",
+          "region": "Suất tham dự GEA",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Cấp bậc",
+              "value": "Suất tham dự GEA"
+            },
+            {
+              "label": "Thực đạt mục tiêu cam kết",
+              "value": ""
+            },
+            {
+              "label": "Số đại sứ mới active trong đội ngũ",
+              "value": "0"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": ""
+            }
+          ],
+          "score": 0,
+          "scoreLabel": "Thực đạt mục tiêu cam kết",
+          "score2": 0,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
         }
       ],
