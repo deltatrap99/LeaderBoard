@@ -8573,7 +8573,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "35,95%"
+              "value": "35,99%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -8584,7 +8584,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 35.95,
+          "score": 35.99,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 15,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -8674,7 +8674,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "35,99%"
+              "value": "36,01%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -8685,7 +8685,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 35.99,
+          "score": 36.01,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 21,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -9298,14 +9298,14 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "24.695.661.660"
+              "value": "24.697.611.660"
             },
             {
               "label": "Số ĐS Active",
               "value": "321"
             }
           ],
-          "score": 24695661660,
+          "score": 24697611660,
           "scoreLabel": "Doanh số Kỳ II",
           "score2": 321,
           "score2Label": "Số ĐS Active",
@@ -9366,14 +9366,14 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "13.779.093.680"
+              "value": "13.781.043.680"
             },
             {
               "label": "Số ĐS Active",
               "value": "200"
             }
           ],
-          "score": 13779093680,
+          "score": 13781043680,
           "scoreLabel": "Doanh số Kỳ II",
           "score2": 200,
           "score2Label": "Số ĐS Active",
