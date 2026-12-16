@@ -2142,14 +2142,14 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "19,39%"
+              "value": "19,61%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "1"
             }
           ],
-          "score": 19.39,
+          "score": 19.61,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 1,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -2242,14 +2242,14 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "28,41%"
+              "value": "28,45%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "4"
             }
           ],
-          "score": 28.41,
+          "score": 28.45,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 4,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -3534,7 +3534,7 @@
             },
             {
               "label": "Doanh số quý",
-              "value": "143.141.200"
+              "value": "144.541.200"
             },
             {
               "label": "Team",
@@ -3547,7 +3547,7 @@
           ],
           "score": 12,
           "scoreLabel": "Số HV tuyển sinh",
-          "score2": 143141200,
+          "score2": 144541200,
           "score2Label": "Doanh số quý"
         },
         {
@@ -5666,6 +5666,34 @@
           "score2Label": "Tổng doanh số Đại sứ mới active"
         },
         {
+          "id": "11663",
+          "name": "Hoang Van Anh",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "12"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "144.541.200"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 12,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 144541200,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
           "id": "3276",
           "name": "Nguyễn Thanh Hương",
           "highlight": false,
@@ -5747,34 +5775,6 @@
           "score": 9,
           "scoreLabel": "Số lượng Đại sứ mới active",
           "score2": 143494900,
-          "score2Label": "Tổng doanh số Đại sứ mới active"
-        },
-        {
-          "id": "11663",
-          "name": "Hoang Van Anh",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số lượng Đại sứ mới active",
-              "value": "12"
-            },
-            {
-              "label": "Tổng doanh số Đại sứ mới active",
-              "value": "143.141.200"
-            },
-            {
-              "label": "Team",
-              "value": "2086"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 12,
-          "scoreLabel": "Số lượng Đại sứ mới active",
-          "score2": 143141200,
           "score2Label": "Tổng doanh số Đại sứ mới active"
         },
         {
@@ -8336,7 +8336,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "69,36%"
+              "value": "69,43%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -8347,7 +8347,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 69.36,
+          "score": 69.43,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 9,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -8726,7 +8726,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "65,17%"
+              "value": "65,19%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -8737,7 +8737,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 65.17,
+          "score": 65.19,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 51,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -9357,14 +9357,14 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "29.331.682.613"
+              "value": "29.333.082.613"
             },
             {
               "label": "Số ĐS Active",
               "value": "345"
             }
           ],
-          "score": 29331682613,
+          "score": 29333082613,
           "scoreLabel": "Doanh số Kỳ II",
           "score2": 345,
           "score2Label": "Số ĐS Active",
