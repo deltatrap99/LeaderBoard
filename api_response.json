@@ -2186,14 +2186,14 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "22,97%"
+              "value": "23,08%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "0"
             }
           ],
-          "score": 22.97,
+          "score": 23.08,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 0,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -8443,7 +8443,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "32,81%"
+              "value": "33,10%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -8454,7 +8454,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 32.81,
+          "score": 33.1,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 2,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -8544,7 +8544,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "56,82%"
+              "value": "56,96%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -8555,7 +8555,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 56.82,
+          "score": 56.96,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 6,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -9344,16 +9344,16 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "14.267.826.650"
+              "value": "14.275.726.650"
             },
             {
               "label": "Số ĐS Active",
-              "value": "195"
+              "value": "196"
             }
           ],
-          "score": 14267826650,
+          "score": 14275726650,
           "scoreLabel": "Doanh số Kỳ II",
-          "score2": 195,
+          "score2": 196,
           "score2Label": "Số ĐS Active",
           "rank": 4,
           "hideBadge": false
