@@ -56,12 +56,12 @@
             },
             {
               "label": "Doanh số cá nhân",
-              "value": "19.090.000"
+              "value": "20.650.000"
             }
           ],
           "score2": "15/11/2026",
           "score2Label": "Ngày tham gia",
-          "score": 19090000,
+          "score": 20650000,
           "scoreLabel": "Doanh số cá nhân"
         }
       ],
@@ -1148,6 +1148,20 @@
           "scoreLabel": "Doanh số cá nhân"
         },
         {
+          "id": "16754",
+          "name": "Nguyễn Thị Thư",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "20.650.000"
+            }
+          ],
+          "score": 20650000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
           "id": "10386",
           "name": "Le Vinh",
           "highlight": false,
@@ -1316,20 +1330,6 @@
           "scoreLabel": "Doanh số cá nhân"
         },
         {
-          "id": "16754",
-          "name": "Nguyễn Thị Thư",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "19.090.000"
-            }
-          ],
-          "score": 19090000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
           "id": "4508",
           "name": "Chu Quỳnh Anh",
           "highlight": false,
@@ -1484,12 +1484,12 @@
             },
             {
               "label": "Doanh thu ĐS mới",
-              "value": "28.610.000"
+              "value": "30.170.000"
             }
           ],
           "score": 2,
           "scoreLabel": "SL Đại sứ mới PSDT",
-          "score2": 28610000,
+          "score2": 30170000,
           "score2Label": "Doanh thu ĐS mới"
         },
         {
@@ -1992,14 +1992,14 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "68,22%"
+              "value": "68,54%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "3"
             }
           ],
-          "score": 68.22,
+          "score": 68.54,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 3,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -2017,14 +2017,14 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "50,75%"
+              "value": "50,84%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "5"
             }
           ],
-          "score": 50.75,
+          "score": 50.84,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 5,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -7581,7 +7581,7 @@
             },
             {
               "label": "Tổng doanh số Đại sứ mới active",
-              "value": "28.610.000"
+              "value": "30.170.000"
             },
             {
               "label": "Team",
@@ -7594,7 +7594,7 @@
           ],
           "score": 2,
           "scoreLabel": "Số lượng Đại sứ mới active",
-          "score2": 28610000,
+          "score2": 30170000,
           "score2Label": "Tổng doanh số Đại sứ mới active"
         },
         {
@@ -8307,7 +8307,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "89,71%"
+              "value": "89,95%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -8318,7 +8318,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 89.71,
+          "score": 89.95,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 7,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -8437,7 +8437,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "81,49%"
+              "value": "81,55%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -8448,7 +8448,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 81.49,
+          "score": 81.55,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 13,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -9469,14 +9469,14 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "9.029.946.300"
+              "value": "9.031.506.300"
             },
             {
               "label": "Số ĐS Active",
               "value": "128"
             }
           ],
-          "score": 9029946300,
+          "score": 9031506300,
           "scoreLabel": "Doanh số Kỳ II",
           "score2": 128,
           "score2Label": "Số ĐS Active",
