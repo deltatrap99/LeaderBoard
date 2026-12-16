@@ -357,10 +357,10 @@
           "columns": [
             {
               "label": "Doanh số cá nhân",
-              "value": "80.685.000"
+              "value": "93.285.000"
             }
           ],
-          "score": 80685000,
+          "score": 93285000,
           "scoreLabel": "Doanh số cá nhân"
         },
         {
@@ -1742,14 +1742,14 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "82,73%"
+              "value": "95,33%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "0"
             }
           ],
-          "score": 82.73,
+          "score": 95.33,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 0,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -1805,6 +1805,31 @@
           "score2Label": "Số đại sứ mới active trong đội ngũ"
         },
         {
+          "id": "4448",
+          "name": "Hoàng Anh Tú",
+          "region": "Cấp Nhóm",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Cấp bậc",
+              "value": "Trưởng nhóm cấp cao"
+            },
+            {
+              "label": "Thực đạt mục tiêu cam kết",
+              "value": "68,35%"
+            },
+            {
+              "label": "Số đại sứ mới active trong đội ngũ",
+              "value": "0"
+            }
+          ],
+          "score": 68.35,
+          "scoreLabel": "Thực đạt mục tiêu cam kết",
+          "score2": 0,
+          "score2Label": "Số đại sứ mới active trong đội ngũ"
+        },
+        {
           "id": "8950",
           "name": "Phan Thi Lan Anh",
           "region": "Cấp Nhóm",
@@ -1850,31 +1875,6 @@
             }
           ],
           "score": 67.15,
-          "scoreLabel": "Thực đạt mục tiêu cam kết",
-          "score2": 0,
-          "score2Label": "Số đại sứ mới active trong đội ngũ"
-        },
-        {
-          "id": "4448",
-          "name": "Hoàng Anh Tú",
-          "region": "Cấp Nhóm",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Cấp bậc",
-              "value": "Trưởng nhóm cấp cao"
-            },
-            {
-              "label": "Thực đạt mục tiêu cam kết",
-              "value": "65,72%"
-            },
-            {
-              "label": "Số đại sứ mới active trong đội ngũ",
-              "value": "0"
-            }
-          ],
-          "score": 65.72,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 0,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -2217,14 +2217,14 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "38,77%"
+              "value": "38,85%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "3"
             }
           ],
-          "score": 38.77,
+          "score": 38.85,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 3,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -2242,14 +2242,14 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "28,13%"
+              "value": "28,39%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "4"
             }
           ],
-          "score": 28.13,
+          "score": 28.39,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 4,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -3019,6 +3019,34 @@
           "score2Label": "Doanh số quý"
         },
         {
+          "id": "9362",
+          "name": "Nguyễn Thị Kim Phương",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số HV tuyển sinh",
+              "value": "18"
+            },
+            {
+              "label": "Doanh số quý",
+              "value": "241.031.600"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 18,
+          "scoreLabel": "Số HV tuyển sinh",
+          "score2": 241031600,
+          "score2Label": "Doanh số quý"
+        },
+        {
           "id": "11126",
           "name": "Thái Vui",
           "highlight": false,
@@ -3072,34 +3100,6 @@
           "score": 17,
           "scoreLabel": "Số HV tuyển sinh",
           "score2": 238084680,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "9362",
-          "name": "Nguyễn Thị Kim Phương",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "17"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "228.431.600"
-            },
-            {
-              "label": "Team",
-              "value": "2086"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 17,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 228431600,
           "score2Label": "Doanh số quý"
         },
         {
@@ -4055,6 +4055,34 @@
           "score2Label": "Doanh số quý"
         },
         {
+          "id": "2121",
+          "name": "Mai Thị Tố Nga",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số HV tuyển sinh",
+              "value": "9"
+            },
+            {
+              "label": "Doanh số quý",
+              "value": "99.844.400"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 9,
+          "scoreLabel": "Số HV tuyển sinh",
+          "score2": 99844400,
+          "score2Label": "Doanh số quý"
+        },
+        {
           "id": "14645",
           "name": "Lý Minh",
           "highlight": false,
@@ -4220,34 +4248,6 @@
           "score": 8,
           "scoreLabel": "Số HV tuyển sinh",
           "score2": 135061600,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "2121",
-          "name": "Mai Thị Tố Nga",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "8"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "98.444.400"
-            },
-            {
-              "label": "Team",
-              "value": "2086"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 8,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 98444400,
           "score2Label": "Doanh số quý"
         },
         {
@@ -5078,6 +5078,34 @@
           "score2Label": "Tổng doanh số Đại sứ mới active"
         },
         {
+          "id": "9362",
+          "name": "Nguyễn Thị Kim Phương",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "18"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "241.031.600"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 18,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 241031600,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
           "id": "2772",
           "name": "Nguyễn Thị Hảo",
           "highlight": false,
@@ -5131,34 +5159,6 @@
           "score": 22,
           "scoreLabel": "Số lượng Đại sứ mới active",
           "score2": 229054680,
-          "score2Label": "Tổng doanh số Đại sứ mới active"
-        },
-        {
-          "id": "9362",
-          "name": "Nguyễn Thị Kim Phương",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số lượng Đại sứ mới active",
-              "value": "17"
-            },
-            {
-              "label": "Tổng doanh số Đại sứ mới active",
-              "value": "228.431.600"
-            },
-            {
-              "label": "Team",
-              "value": "2086"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 17,
-          "scoreLabel": "Số lượng Đại sứ mới active",
-          "score2": 228431600,
           "score2Label": "Tổng doanh số Đại sứ mới active"
         },
         {
@@ -6261,11 +6261,11 @@
           "columns": [
             {
               "label": "Số lượng Đại sứ mới active",
-              "value": "8"
+              "value": "9"
             },
             {
               "label": "Tổng doanh số Đại sứ mới active",
-              "value": "98.444.400"
+              "value": "99.844.400"
             },
             {
               "label": "Team",
@@ -6276,9 +6276,9 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 8,
+          "score": 9,
           "scoreLabel": "Số lượng Đại sứ mới active",
-          "score2": 98444400,
+          "score2": 99844400,
           "score2Label": "Tổng doanh số Đại sứ mới active"
         },
         {
@@ -8148,7 +8148,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "79,86%"
+              "value": "81,61%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -8159,7 +8159,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 79.86,
+          "score": 81.61,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 3,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -8596,7 +8596,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "80,25%"
+              "value": "80,27%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -8607,7 +8607,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 80.25,
+          "score": 80.27,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 24,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -8726,7 +8726,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "65,00%"
+              "value": "65,17%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -8737,7 +8737,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 65,
+          "score": 65.17,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 51,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -9357,14 +9357,14 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "29.317.192.613"
+              "value": "29.331.192.613"
             },
             {
               "label": "Số ĐS Active",
               "value": "345"
             }
           ],
-          "score": 29317192613,
+          "score": 29331192613,
           "scoreLabel": "Doanh số Kỳ II",
           "score2": 345,
           "score2Label": "Số ĐS Active",
@@ -9401,14 +9401,14 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "15.633.121.300"
+              "value": "15.634.521.300"
             },
             {
               "label": "Số ĐS Active",
               "value": "170"
             }
           ],
-          "score": 15633121300,
+          "score": 15634521300,
           "scoreLabel": "Doanh số Kỳ II",
           "score2": 170,
           "score2Label": "Số ĐS Active",
