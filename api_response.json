@@ -1342,8 +1342,8 @@
       "topRankers": [],
       "otherRankers": [
         {
-          "id": "13144",
-          "name": "Đỗ Thị Hoà",
+          "id": "14659",
+          "name": "Nguyễn Phước Cẩm Chi",
           "region": "Cấp Nhóm",
           "highlight": false,
           "status": "chưa đủ điều kiện",
@@ -1354,66 +1354,41 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "5,53%"
-            },
-            {
-              "label": "Số đại sứ mới active trong đội ngũ",
-              "value": "1"
-            }
-          ],
-          "score": 5.53,
-          "scoreLabel": "Thực đạt mục tiêu cam kết",
-          "score2": 1,
-          "score2Label": "Số đại sứ mới active trong đội ngũ"
-        },
-        {
-          "id": "13450",
-          "name": "Phạm Thị Quyên",
-          "region": "Cấp Nhóm",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Cấp bậc",
-              "value": "Trưởng nhóm"
-            },
-            {
-              "label": "Thực đạt mục tiêu cam kết",
-              "value": "3,97%"
+              "value": "40,65%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "0"
             }
           ],
-          "score": 3.97,
+          "score": 40.65,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 0,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
         },
         {
-          "id": "11614",
-          "name": "Đinh Thị Hoa Sen",
+          "id": "1586",
+          "name": "Nguyễn Thị Hồng Hạnh",
           "region": "Cấp Nhóm",
           "highlight": false,
           "status": "chưa đủ điều kiện",
           "columns": [
             {
               "label": "Cấp bậc",
-              "value": "Trưởng nhóm cấp cao"
+              "value": "Trưởng nhóm"
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "2,30%"
+              "value": "16,77%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
-              "value": "1"
+              "value": "0"
             }
           ],
-          "score": 2.3,
+          "score": 16.77,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
-          "score2": 1,
+          "score2": 0,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
         },
         {
@@ -1429,146 +1404,196 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "2,13%"
+              "value": "14,00%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "0"
             }
           ],
-          "score": 2.13,
+          "score": 14,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 0,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
         },
         {
-          "id": "12814",
-          "name": "Phan Hiên",
-          "region": "Cấp Phòng",
+          "id": "13450",
+          "name": "Phạm Thị Quyên",
+          "region": "Cấp Nhóm",
           "highlight": false,
           "status": "chưa đủ điều kiện",
           "columns": [
             {
               "label": "Cấp bậc",
-              "value": "Trưởng phòng"
+              "value": "Trưởng nhóm"
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "3,10%"
+              "value": "12,49%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "0"
             }
           ],
-          "score": 3.1,
+          "score": 12.49,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 0,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
         },
         {
-          "id": "11126",
-          "name": "Thái Vui",
-          "region": "Cấp Phòng",
+          "id": "13144",
+          "name": "Đỗ Thị Hoà",
+          "region": "Cấp Nhóm",
           "highlight": false,
           "status": "chưa đủ điều kiện",
           "columns": [
             {
               "label": "Cấp bậc",
-              "value": "Trưởng phòng cấp cao"
+              "value": "Trưởng nhóm"
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "1,22%"
+              "value": "11,75%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "1"
             }
           ],
-          "score": 1.22,
+          "score": 11.75,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 1,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
         },
         {
-          "id": "12087",
-          "name": "Đào Thị Thúy",
-          "region": "Cấp Phòng",
+          "id": "9300",
+          "name": "Mai Thị Thuỳ",
+          "region": "Cấp Nhóm",
           "highlight": false,
           "status": "chưa đủ điều kiện",
           "columns": [
             {
               "label": "Cấp bậc",
-              "value": "Trưởng phòng"
+              "value": "Trưởng nhóm"
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "0,53%"
-            },
-            {
-              "label": "Số đại sứ mới active trong đội ngũ",
-              "value": "1"
-            }
-          ],
-          "score": 0.53,
-          "scoreLabel": "Thực đạt mục tiêu cam kết",
-          "score2": 1,
-          "score2Label": "Số đại sứ mới active trong đội ngũ"
-        },
-        {
-          "id": "4588",
-          "name": "Vũ Thị Luyến",
-          "region": "Cấp Phòng",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Cấp bậc",
-              "value": "Trưởng phòng"
-            },
-            {
-              "label": "Thực đạt mục tiêu cam kết",
-              "value": "0,31%"
-            },
-            {
-              "label": "Số đại sứ mới active trong đội ngũ",
-              "value": "2"
-            }
-          ],
-          "score": 0.31,
-          "scoreLabel": "Thực đạt mục tiêu cam kết",
-          "score2": 2,
-          "score2Label": "Số đại sứ mới active trong đội ngũ"
-        },
-        {
-          "id": "2784",
-          "name": "Phạm Thị Thu Thủy",
-          "region": "Cấp Phòng",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Cấp bậc",
-              "value": "Trưởng phòng cấp cao"
-            },
-            {
-              "label": "Thực đạt mục tiêu cam kết",
-              "value": "0,30%"
+              "value": "9,22%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "0"
             }
           ],
-          "score": 0.3,
+          "score": 9.22,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 0,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
         },
         {
-          "id": "5792",
-          "name": "Bùi Thị Hằng",
+          "id": "12834",
+          "name": "Phan Thị Định",
+          "region": "Cấp Nhóm",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Cấp bậc",
+              "value": "Trưởng nhóm"
+            },
+            {
+              "label": "Thực đạt mục tiêu cam kết",
+              "value": "8,60%"
+            },
+            {
+              "label": "Số đại sứ mới active trong đội ngũ",
+              "value": "0"
+            }
+          ],
+          "score": 8.6,
+          "scoreLabel": "Thực đạt mục tiêu cam kết",
+          "score2": 0,
+          "score2Label": "Số đại sứ mới active trong đội ngũ"
+        },
+        {
+          "id": "5790",
+          "name": "Kiều Kim Anh",
+          "region": "Cấp Nhóm",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Cấp bậc",
+              "value": "Trưởng nhóm"
+            },
+            {
+              "label": "Thực đạt mục tiêu cam kết",
+              "value": "8,32%"
+            },
+            {
+              "label": "Số đại sứ mới active trong đội ngũ",
+              "value": "0"
+            }
+          ],
+          "score": 8.32,
+          "scoreLabel": "Thực đạt mục tiêu cam kết",
+          "score2": 0,
+          "score2Label": "Số đại sứ mới active trong đội ngũ"
+        },
+        {
+          "id": "13717",
+          "name": "Phạm Thị Minh",
+          "region": "Cấp Nhóm",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Cấp bậc",
+              "value": "Trưởng nhóm"
+            },
+            {
+              "label": "Thực đạt mục tiêu cam kết",
+              "value": "7,68%"
+            },
+            {
+              "label": "Số đại sứ mới active trong đội ngũ",
+              "value": "0"
+            }
+          ],
+          "score": 7.68,
+          "scoreLabel": "Thực đạt mục tiêu cam kết",
+          "score2": 0,
+          "score2Label": "Số đại sứ mới active trong đội ngũ"
+        },
+        {
+          "id": "5826",
+          "name": "Nguyễn Thị Vân",
+          "region": "Cấp Nhóm",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Cấp bậc",
+              "value": "Trưởng nhóm cấp cao"
+            },
+            {
+              "label": "Thực đạt mục tiêu cam kết",
+              "value": "7,57%"
+            },
+            {
+              "label": "Số đại sứ mới active trong đội ngũ",
+              "value": "0"
+            }
+          ],
+          "score": 7.57,
+          "scoreLabel": "Thực đạt mục tiêu cam kết",
+          "score2": 0,
+          "score2Label": "Số đại sứ mới active trong đội ngũ"
+        },
+        {
+          "id": "10386",
+          "name": "Le Vinh",
           "region": "Cấp Phòng",
           "highlight": false,
           "status": "chưa đủ điều kiện",
@@ -1579,39 +1604,14 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "0,20%"
+              "value": "11,11%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "0"
             }
           ],
-          "score": 0.2,
-          "scoreLabel": "Thực đạt mục tiêu cam kết",
-          "score2": 0,
-          "score2Label": "Số đại sứ mới active trong đội ngũ"
-        },
-        {
-          "id": "2059",
-          "name": "Nguyễn Văn Hưng",
-          "region": "Cấp Phòng",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Cấp bậc",
-              "value": "Trưởng phòng cấp cao"
-            },
-            {
-              "label": "Thực đạt mục tiêu cam kết",
-              "value": "0,20%"
-            },
-            {
-              "label": "Số đại sứ mới active trong đội ngũ",
-              "value": "0"
-            }
-          ],
-          "score": 0.2,
+          "score": 11.11,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 0,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -1629,114 +1629,214 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "0,08%"
+              "value": "8,07%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "3"
             }
           ],
-          "score": 0.08,
+          "score": 8.07,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 3,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
         },
         {
-          "id": "10911",
-          "name": "Phạm Thị Huệ",
-          "region": "Cấp Khu vực",
+          "id": "5792",
+          "name": "Bùi Thị Hằng",
+          "region": "Cấp Phòng",
           "highlight": false,
           "status": "chưa đủ điều kiện",
           "columns": [
             {
               "label": "Cấp bậc",
-              "value": "GĐ khu vực"
+              "value": "Trưởng phòng"
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "0,73%"
-            },
-            {
-              "label": "Số đại sứ mới active trong đội ngũ",
-              "value": "2"
-            }
-          ],
-          "score": 0.73,
-          "scoreLabel": "Thực đạt mục tiêu cam kết",
-          "score2": 2,
-          "score2Label": "Số đại sứ mới active trong đội ngũ"
-        },
-        {
-          "id": "10899",
-          "name": "Nguyễn Thị Hường",
-          "region": "Cấp Khu vực",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Cấp bậc",
-              "value": "GĐ khu vực cấp cao"
-            },
-            {
-              "label": "Thực đạt mục tiêu cam kết",
-              "value": "0,31%"
-            },
-            {
-              "label": "Số đại sứ mới active trong đội ngũ",
-              "value": "2"
-            }
-          ],
-          "score": 0.31,
-          "scoreLabel": "Thực đạt mục tiêu cam kết",
-          "score2": 2,
-          "score2Label": "Số đại sứ mới active trong đội ngũ"
-        },
-        {
-          "id": "2121",
-          "name": "Mai Thị Tố Nga",
-          "region": "Cấp Khu vực",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Cấp bậc",
-              "value": "GĐ khu vực"
-            },
-            {
-              "label": "Thực đạt mục tiêu cam kết",
-              "value": "0,16%"
+              "value": "7,46%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "0"
             }
           ],
-          "score": 0.16,
+          "score": 7.46,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 0,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
         },
         {
-          "id": "9769",
-          "name": "Trần Thị Ngọc Dung",
-          "region": "Cấp Khu vực",
+          "id": "12087",
+          "name": "Đào Thị Thúy",
+          "region": "Cấp Phòng",
           "highlight": false,
           "status": "chưa đủ điều kiện",
           "columns": [
             {
               "label": "Cấp bậc",
-              "value": "GĐ khu vực"
+              "value": "Trưởng phòng"
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "0,05%"
+              "value": "6,46%"
+            },
+            {
+              "label": "Số đại sứ mới active trong đội ngũ",
+              "value": "1"
+            }
+          ],
+          "score": 6.46,
+          "scoreLabel": "Thực đạt mục tiêu cam kết",
+          "score2": 1,
+          "score2Label": "Số đại sứ mới active trong đội ngũ"
+        },
+        {
+          "id": "11126",
+          "name": "Thái Vui",
+          "region": "Cấp Phòng",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Cấp bậc",
+              "value": "Trưởng phòng cấp cao"
+            },
+            {
+              "label": "Thực đạt mục tiêu cam kết",
+              "value": "6,12%"
+            },
+            {
+              "label": "Số đại sứ mới active trong đội ngũ",
+              "value": "1"
+            }
+          ],
+          "score": 6.12,
+          "scoreLabel": "Thực đạt mục tiêu cam kết",
+          "score2": 1,
+          "score2Label": "Số đại sứ mới active trong đội ngũ"
+        },
+        {
+          "id": "4588",
+          "name": "Vũ Thị Luyến",
+          "region": "Cấp Phòng",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Cấp bậc",
+              "value": "Trưởng phòng"
+            },
+            {
+              "label": "Thực đạt mục tiêu cam kết",
+              "value": "5,49%"
+            },
+            {
+              "label": "Số đại sứ mới active trong đội ngũ",
+              "value": "2"
+            }
+          ],
+          "score": 5.49,
+          "scoreLabel": "Thực đạt mục tiêu cam kết",
+          "score2": 2,
+          "score2Label": "Số đại sứ mới active trong đội ngũ"
+        },
+        {
+          "id": "2059",
+          "name": "Nguyễn Văn Hưng",
+          "region": "Cấp Phòng",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Cấp bậc",
+              "value": "Trưởng phòng cấp cao"
+            },
+            {
+              "label": "Thực đạt mục tiêu cam kết",
+              "value": "5,09%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "0"
             }
           ],
-          "score": 0.05,
+          "score": 5.09,
+          "scoreLabel": "Thực đạt mục tiêu cam kết",
+          "score2": 0,
+          "score2Label": "Số đại sứ mới active trong đội ngũ"
+        },
+        {
+          "id": "12814",
+          "name": "Phan Hiên",
+          "region": "Cấp Phòng",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Cấp bậc",
+              "value": "Trưởng phòng"
+            },
+            {
+              "label": "Thực đạt mục tiêu cam kết",
+              "value": "4,76%"
+            },
+            {
+              "label": "Số đại sứ mới active trong đội ngũ",
+              "value": "0"
+            }
+          ],
+          "score": 4.76,
+          "scoreLabel": "Thực đạt mục tiêu cam kết",
+          "score2": 0,
+          "score2Label": "Số đại sứ mới active trong đội ngũ"
+        },
+        {
+          "id": "3289",
+          "name": "Nguyễn Thị Thu Hà",
+          "region": "Cấp Phòng",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Cấp bậc",
+              "value": "Trưởng phòng"
+            },
+            {
+              "label": "Thực đạt mục tiêu cam kết",
+              "value": "3,37%"
+            },
+            {
+              "label": "Số đại sứ mới active trong đội ngũ",
+              "value": "0"
+            }
+          ],
+          "score": 3.37,
+          "scoreLabel": "Thực đạt mục tiêu cam kết",
+          "score2": 0,
+          "score2Label": "Số đại sứ mới active trong đội ngũ"
+        },
+        {
+          "id": "2071",
+          "name": "Nguyễn Thị Uyên",
+          "region": "Cấp Phòng",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Cấp bậc",
+              "value": "Trưởng phòng"
+            },
+            {
+              "label": "Thực đạt mục tiêu cam kết",
+              "value": "3,12%"
+            },
+            {
+              "label": "Số đại sứ mới active trong đội ngũ",
+              "value": "0"
+            }
+          ],
+          "score": 3.12,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 0,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -1754,14 +1854,139 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "0,04%"
+              "value": "5,15%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "0"
             }
           ],
-          "score": 0.04,
+          "score": 5.15,
+          "scoreLabel": "Thực đạt mục tiêu cam kết",
+          "score2": 0,
+          "score2Label": "Số đại sứ mới active trong đội ngũ"
+        },
+        {
+          "id": "2121",
+          "name": "Mai Thị Tố Nga",
+          "region": "Cấp Khu vực",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Cấp bậc",
+              "value": "GĐ khu vực"
+            },
+            {
+              "label": "Thực đạt mục tiêu cam kết",
+              "value": "3,69%"
+            },
+            {
+              "label": "Số đại sứ mới active trong đội ngũ",
+              "value": "0"
+            }
+          ],
+          "score": 3.69,
+          "scoreLabel": "Thực đạt mục tiêu cam kết",
+          "score2": 0,
+          "score2Label": "Số đại sứ mới active trong đội ngũ"
+        },
+        {
+          "id": "9769",
+          "name": "Trần Thị Ngọc Dung",
+          "region": "Cấp Khu vực",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Cấp bậc",
+              "value": "GĐ khu vực"
+            },
+            {
+              "label": "Thực đạt mục tiêu cam kết",
+              "value": "2,87%"
+            },
+            {
+              "label": "Số đại sứ mới active trong đội ngũ",
+              "value": "0"
+            }
+          ],
+          "score": 2.87,
+          "scoreLabel": "Thực đạt mục tiêu cam kết",
+          "score2": 0,
+          "score2Label": "Số đại sứ mới active trong đội ngũ"
+        },
+        {
+          "id": "10911",
+          "name": "Phạm Thị Huệ",
+          "region": "Cấp Khu vực",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Cấp bậc",
+              "value": "GĐ khu vực"
+            },
+            {
+              "label": "Thực đạt mục tiêu cam kết",
+              "value": "2,51%"
+            },
+            {
+              "label": "Số đại sứ mới active trong đội ngũ",
+              "value": "2"
+            }
+          ],
+          "score": 2.51,
+          "scoreLabel": "Thực đạt mục tiêu cam kết",
+          "score2": 2,
+          "score2Label": "Số đại sứ mới active trong đội ngũ"
+        },
+        {
+          "id": "10899",
+          "name": "Nguyễn Thị Hường",
+          "region": "Cấp Khu vực",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Cấp bậc",
+              "value": "GĐ khu vực cấp cao"
+            },
+            {
+              "label": "Thực đạt mục tiêu cam kết",
+              "value": "2,12%"
+            },
+            {
+              "label": "Số đại sứ mới active trong đội ngũ",
+              "value": "2"
+            }
+          ],
+          "score": 2.12,
+          "scoreLabel": "Thực đạt mục tiêu cam kết",
+          "score2": 2,
+          "score2Label": "Số đại sứ mới active trong đội ngũ"
+        },
+        {
+          "id": "2772",
+          "name": "Nguyễn Thị Hảo",
+          "region": "Cấp Khu vực",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Cấp bậc",
+              "value": "GĐ khu vực"
+            },
+            {
+              "label": "Thực đạt mục tiêu cam kết",
+              "value": "2,08%"
+            },
+            {
+              "label": "Số đại sứ mới active trong đội ngũ",
+              "value": "0"
+            }
+          ],
+          "score": 2.08,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 0,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
