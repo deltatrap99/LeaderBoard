@@ -407,6 +407,20 @@
           "scoreLabel": "Doanh số cá nhân"
         },
         {
+          "id": "1699",
+          "name": "Hoàng Thị Tuyết Mai",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "67.747.000"
+            }
+          ],
+          "score": 67747000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
           "id": "9412",
           "name": "Nguyễn Thị Ngọc",
           "highlight": false,
@@ -631,17 +645,17 @@
           "scoreLabel": "Doanh số cá nhân"
         },
         {
-          "id": "1699",
-          "name": "Hoàng Thị Tuyết Mai",
+          "id": "10895",
+          "name": "Nguyễn Thị Mai",
           "highlight": false,
           "status": "chưa đủ điều kiện",
           "columns": [
             {
               "label": "Doanh số cá nhân",
-              "value": "47.335.000"
+              "value": "46.472.000"
             }
           ],
-          "score": 47335000,
+          "score": 46472000,
           "scoreLabel": "Doanh số cá nhân"
         },
         {
@@ -1427,20 +1441,6 @@
           ],
           "score": 18900000,
           "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "6383",
-          "name": "Lê Thu Huyền",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "18.900.000"
-            }
-          ],
-          "score": 18900000,
-          "scoreLabel": "Doanh số cá nhân"
         }
       ],
       "hasMultipleScores": false,
@@ -2156,6 +2156,31 @@
           "score2Label": "Số đại sứ mới active trong đội ngũ"
         },
         {
+          "id": "10895",
+          "name": "Nguyễn Thị Mai",
+          "region": "Cấp Phòng",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Cấp bậc",
+              "value": "Trưởng phòng cấp cao"
+            },
+            {
+              "label": "Thực đạt mục tiêu cam kết",
+              "value": "17,34%"
+            },
+            {
+              "label": "Số đại sứ mới active trong đội ngũ",
+              "value": "0"
+            }
+          ],
+          "score": 17.34,
+          "scoreLabel": "Thực đạt mục tiêu cam kết",
+          "score2": 0,
+          "score2Label": "Số đại sứ mới active trong đội ngũ"
+        },
+        {
           "id": "2112",
           "name": "Nguyễn Thị Ngoan",
           "region": "Cấp Phòng",
@@ -2176,31 +2201,6 @@
             }
           ],
           "score": 15.12,
-          "scoreLabel": "Thực đạt mục tiêu cam kết",
-          "score2": 0,
-          "score2Label": "Số đại sứ mới active trong đội ngũ"
-        },
-        {
-          "id": "2059",
-          "name": "Nguyễn Văn Hưng",
-          "region": "Cấp Phòng",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Cấp bậc",
-              "value": "Trưởng phòng cấp cao"
-            },
-            {
-              "label": "Thực đạt mục tiêu cam kết",
-              "value": "14,47%"
-            },
-            {
-              "label": "Số đại sứ mới active trong đội ngũ",
-              "value": "0"
-            }
-          ],
-          "score": 14.47,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 0,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -2293,14 +2293,14 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "16,57%"
+              "value": "17,44%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "5"
             }
           ],
-          "score": 16.57,
+          "score": 17.44,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 5,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -2551,11 +2551,11 @@
           "columns": [
             {
               "label": "Số HV tuyển sinh",
-              "value": "29"
+              "value": "30"
             },
             {
               "label": "Doanh số quý",
-              "value": "156.679.000"
+              "value": "177.091.000"
             },
             {
               "label": "Team",
@@ -2566,9 +2566,9 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 29,
+          "score": 30,
           "scoreLabel": "Số HV tuyển sinh",
-          "score2": 156679000,
+          "score2": 177091000,
           "score2Label": "Doanh số quý"
         },
         {
@@ -5527,6 +5527,34 @@
           "score2Label": "Tổng doanh số Đại sứ mới active"
         },
         {
+          "id": "1699",
+          "name": "Hoàng Thị Tuyết Mai",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "30"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "177.091.000"
+            },
+            {
+              "label": "Team",
+              "value": "1699"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 30,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 177091000,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
           "id": "15996",
           "name": "Nguyễn Thuỷ",
           "highlight": false,
@@ -5636,34 +5664,6 @@
           "score": 20,
           "scoreLabel": "Số lượng Đại sứ mới active",
           "score2": 157231040,
-          "score2Label": "Tổng doanh số Đại sứ mới active"
-        },
-        {
-          "id": "1699",
-          "name": "Hoàng Thị Tuyết Mai",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số lượng Đại sứ mới active",
-              "value": "29"
-            },
-            {
-              "label": "Tổng doanh số Đại sứ mới active",
-              "value": "156.679.000"
-            },
-            {
-              "label": "Team",
-              "value": "1699"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 29,
-          "scoreLabel": "Số lượng Đại sứ mới active",
-          "score2": 156679000,
           "score2Label": "Tổng doanh số Đại sứ mới active"
         },
         {
@@ -6280,6 +6280,34 @@
           "score": 9,
           "scoreLabel": "Số lượng Đại sứ mới active",
           "score2": 99844400,
+          "score2Label": "Tổng doanh số Đại sứ mới active"
+        },
+        {
+          "id": "10895",
+          "name": "Nguyễn Thị Mai",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số lượng Đại sứ mới active",
+              "value": "5"
+            },
+            {
+              "label": "Tổng doanh số Đại sứ mới active",
+              "value": "99.493.000"
+            },
+            {
+              "label": "Team",
+              "value": "10899"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 5,
+          "scoreLabel": "Số lượng Đại sứ mới active",
+          "score2": 99493000,
           "score2Label": "Tổng doanh số Đại sứ mới active"
         },
         {
@@ -7148,34 +7176,6 @@
           "score": 9,
           "scoreLabel": "Số lượng Đại sứ mới active",
           "score2": 65614000,
-          "score2Label": "Tổng doanh số Đại sứ mới active"
-        },
-        {
-          "id": "10895",
-          "name": "Nguyễn Thị Mai",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số lượng Đại sứ mới active",
-              "value": "4"
-            },
-            {
-              "label": "Tổng doanh số Đại sứ mới active",
-              "value": "65.221.000"
-            },
-            {
-              "label": "Team",
-              "value": "10899"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 4,
-          "scoreLabel": "Số lượng Đại sứ mới active",
-          "score2": 65221000,
           "score2Label": "Tổng doanh số Đại sứ mới active"
         },
         {
@@ -8756,7 +8756,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "35,78%"
+              "value": "36,07%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -8767,7 +8767,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 35.78,
+          "score": 36.07,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 21,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -9380,14 +9380,14 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "24.744.056.660"
+              "value": "24.778.328.660"
             },
             {
               "label": "Số ĐS Active",
               "value": "321"
             }
           ],
-          "score": 24744056660,
+          "score": 24778328660,
           "scoreLabel": "Doanh số Kỳ II",
           "score2": 321,
           "score2Label": "Số ĐS Active",
