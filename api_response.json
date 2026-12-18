@@ -631,6 +631,20 @@
           "scoreLabel": "Doanh số cá nhân"
         },
         {
+          "id": "1699",
+          "name": "Hoàng Thị Tuyết Mai",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "47.335.000"
+            }
+          ],
+          "score": 47335000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
           "id": "12087",
           "name": "Đào Thị Thúy",
           "highlight": false,
@@ -698,20 +712,6 @@
             }
           ],
           "score": 43470000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "1699",
-          "name": "Hoàng Thị Tuyết Mai",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "42.825.000"
-            }
-          ],
-          "score": 42825000,
           "scoreLabel": "Doanh số cá nhân"
         },
         {
@@ -2551,11 +2551,11 @@
           "columns": [
             {
               "label": "Số HV tuyển sinh",
-              "value": "28"
+              "value": "29"
             },
             {
               "label": "Doanh số quý",
-              "value": "152.169.000"
+              "value": "156.679.000"
             },
             {
               "label": "Team",
@@ -2566,9 +2566,9 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 28,
+          "score": 29,
           "scoreLabel": "Số HV tuyển sinh",
-          "score2": 152169000,
+          "score2": 156679000,
           "score2Label": "Doanh số quý"
         },
         {
@@ -5646,11 +5646,11 @@
           "columns": [
             {
               "label": "Số lượng Đại sứ mới active",
-              "value": "28"
+              "value": "29"
             },
             {
               "label": "Tổng doanh số Đại sứ mới active",
-              "value": "152.169.000"
+              "value": "156.679.000"
             },
             {
               "label": "Team",
@@ -5661,9 +5661,9 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 28,
+          "score": 29,
           "scoreLabel": "Số lượng Đại sứ mới active",
-          "score2": 152169000,
+          "score2": 156679000,
           "score2Label": "Tổng doanh số Đại sứ mới active"
         },
         {
