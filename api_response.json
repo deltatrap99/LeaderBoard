@@ -9347,6 +9347,32 @@
           "hideBadge": false
         },
         {
+          "id": "6050",
+          "name": "Nguyễn Thị Thu Phương",
+          "highlight": true,
+          "status": "đủ điều kiện xét giải",
+          "columns": [
+            {
+              "label": "Doanh số Kỳ II",
+              "value": "571.736.700"
+            },
+            {
+              "label": "Số HV tuyển sinh",
+              "value": "44"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            }
+          ],
+          "score": 571736700,
+          "scoreLabel": "Doanh số Kỳ II",
+          "score2": 44,
+          "score2Label": "Số HV tuyển sinh",
+          "rank": 19,
+          "hideBadge": false
+        },
+        {
           "id": "12586",
           "name": "Trần Thị Thu Thanh",
           "highlight": true,
@@ -9368,32 +9394,6 @@
           "score": 571142300,
           "scoreLabel": "Doanh số Kỳ II",
           "score2": 42,
-          "score2Label": "Số HV tuyển sinh",
-          "rank": 19,
-          "hideBadge": false
-        },
-        {
-          "id": "6050",
-          "name": "Nguyễn Thị Thu Phương",
-          "highlight": true,
-          "status": "đủ điều kiện xét giải",
-          "columns": [
-            {
-              "label": "Doanh số Kỳ II",
-              "value": "559.136.700"
-            },
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "43"
-            },
-            {
-              "label": "Team",
-              "value": "2086"
-            }
-          ],
-          "score": 559136700,
-          "scoreLabel": "Doanh số Kỳ II",
-          "score2": 43,
           "score2Label": "Số HV tuyển sinh",
           "rank": 20,
           "hideBadge": false
@@ -9418,14 +9418,14 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "29.431.773.453"
+              "value": "29.444.373.453"
             },
             {
               "label": "Số ĐS Active",
               "value": "346"
             }
           ],
-          "score": 29431773453,
+          "score": 29444373453,
           "scoreLabel": "Doanh số Kỳ II",
           "score2": 346,
           "score2Label": "Số ĐS Active",
