@@ -146,6 +146,30 @@ const DEFAULT_AWARDS: Award[] = [
     ],
     order: 8,
   },
+  {
+    id: 'egc-mo-rong-q4',
+    title: 'Đại sứ Giáo dục xuất sắc (EGC) - mở rộng',
+    period: 'Quý IV Năm 2026',
+    category: 'quarter',
+    mechanism: '- Thưởng ghi nhận nỗ lực tuyển sinh của Đại sứ, dựa trên doanh thu bán mới trong quý\n- Không áp dụng với Đại sứ đã nằm trong hạng mục Đại sứ giáo dục xuất sắc',
+    columns: ['Giải', 'Chỉ tiêu số lượng học sinh mới', 'Số lượng giải', 'Giá trị giải thưởng', '', 'Điều kiện ràng buộc doanh số'],
+    tiers: [
+      { label: 'EGC mở rộng', condition: 'Không yêu cầu', quantity: '15', prizeValue: '500,000', cellValues: ['EGC mở rộng', 'Không yêu cầu', '15', '500.000 ₫', 'Suất tham dự GEA', '>= 250 triệu đồng'] },
+    ],
+    order: 8.1,
+  },
+  {
+    id: 'dai-su-but-toc-q4',
+    title: 'Đại sứ bứt tốc',
+    period: 'Quý IV Năm 2026',
+    category: 'quarter',
+    mechanism: '- Thưởng ghi nhận Đại sứ bứt tốc ngoạn mục, chinh phục mốc 75 triệu đồng trong tháng cuối quý\n- Dành cho Đại sứ có kết quả tuyển sinh bứt tốc tháng cuối, không áp dụng với Đại sứ nằm trong hạng mục Đại sứ Giáo dục xuất sắc\n- Trường hợp có trên 30 Đại sứ đủ điều kiện: Ưu tiên xét theo thứ tự:\n  1. Đại sứ mới active trong tháng 12, sau đó đến tháng 11 và tháng 10.\n  2. Đại sứ có tỷ lệ tăng trưởng doanh thu cá nhân tháng 12 so với tháng 10, 11 cao nhất',
+    columns: ['Top', 'Doanh số tháng 12/2026', 'Giá trị giải thưởng'],
+    tiers: [
+      { label: '30', condition: '>= 75,000,000', quantity: '30', prizeValue: 'Suất tham dự GEA', cellValues: ['30', '75.000.000 ₫', 'Suất tham dự GEA'] },
+    ],
+    order: 8.2,
+  },
 
   // ============================================================
   // III. Chương trình Thưởng Kỳ II Năm 2026

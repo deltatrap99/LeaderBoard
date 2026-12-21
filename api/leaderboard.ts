@@ -261,92 +261,134 @@ function parseMonthData(t07: string[][]) {
   return { categories, challengeMonthCategory };
 }
 
+// Xác định các mục trong sheet Quý theo TIÊU ĐỀ (không theo số thứ tự),
+// vì sheet có thể đánh trùng số (vd. hai mục "3.") hoặc có mục không đánh số (Bứt tốc).
+type QuarterSectionKey = 'top3' | 'vang' | 'vangMR' | 'qltd' | 'qltb' | 'buttoc';
+function findQuarterSections(rows: string[][]) {
+  const found: { key: QuarterSectionKey; row: number }[] = [];
+  for (let i = 0; i < rows.length; i++) {
+    const c0 = (rows[i][0] || '').trim();
+    if (!c0) continue;
+    const up = c0.toUpperCase();
+    let key: QuarterSectionKey | null = null;
+    if (/^\d+\.\s/.test(c0)) {
+      if (up.includes('TOP 3')) key = 'top3';
+      else if (up.includes('MỞ RỘNG')) key = 'vangMR';
+      else if (up.includes('VÀNG')) key = 'vang';
+      else if (up.includes('TUYỂN DỤNG')) key = 'qltd';
+      else if (up.includes('TIÊU BIỂU')) key = 'qltb';
+      else if (up.includes('BỨT TỐC')) key = 'buttoc';
+    } else if (up.startsWith('GIẢI THƯỞNG') && up.includes('BỨT TỐC')) {
+      key = 'buttoc';
+    }
+    if (key && !found.some(f => f.key === key)) found.push({ key, row: i });
+  }
+  const sections: Partial<Record<QuarterSectionKey, { start: number; end: number }>> = {};
+  const starts = found.map(f => f.row).sort((a, b) => a - b);
+  for (const f of found) {
+    const next = starts.find(s => s > f.row);
+    sections[f.key] = { start: f.row, end: next ?? rows.length };
+  }
+  return sections;
+}
+
+function findHeaderIn(rows: string[][], start: number, end: number): { hdr: number; col: number } {
+  for (let i = start; i < end; i++) {
+    for (let j = 0; j < Math.min(3, rows[i].length); j++) {
+      const c = (rows[i][j] || '').trim().toLowerCase();
+      if (c === 'mã đại sứ' || c === 'mã đs') return { hdr: i, col: j };
+    }
+  }
+  return { hdr: -1, col: 0 };
+}
+
 function parseQuarterData(q3: string[][]) {
-  const q1s = findSection(q3, '1');
-  const q2s = findSection(q3, '2');
-  const q3s = findSection(q3, '3');
-  const q4s = findSection(q3, '4');
-  const q5s = findSection(q3, '5');
+  const sec = findQuarterSections(q3);
   const categories: any[] = [];
+
+  // Danh sách Vàng / Vàng mở rộng: cùng cấu trúc cột
+  function parseGoldList(start: number, end: number) {
+    const { hdr, col } = findHeaderIn(q3, start, end);
+    const list: any[] = [];
+    if (hdr < 0) return list;
+    for (let i = hdr + 1; i < end; i++) {
+      const r = q3[i].slice(col);
+      if (!r[0] || !/^\d+$/.test(r[0])) continue;
+      const statusRaw = (r[5] || '').trim();
+      const elig = isEligibleStatus(statusRaw);
+      list.push({
+        id: r[0], name: (r[1] || '').trim(),
+        highlight: elig,
+        status: elig ? 'đủ điều kiện xét giải' : 'chưa đủ điều kiện',
+        columns: [{ label: 'Số HV tuyển sinh', value: r[2] || '0' }, { label: 'Doanh số quý', value: r[3] || '0' }, { label: 'Team', value: r[4] || '' }, { label: 'Trạng thái điều kiện', value: r[5] || '' }],
+        score: parseNum(r[2]), scoreLabel: 'Số HV tuyển sinh',
+        score2: parseNum(r[3]), score2Label: 'Doanh số quý'
+      });
+    }
+    return list;
+  }
 
   // 1. Top 3 ĐS GD Xuất sắc Quý IV
   {
-    let hdr = -1;
-    const end1 = q2s >= 0 ? q2s : q3.length;
-    for (let i = q1s; i < end1; i++) {
-      if (q3[i][0] === 'Mã Đại sứ') { hdr = i; break; }
-    }
+    const s = sec.top3;
     const rankers: any[] = [];
-    if (hdr >= 0) {
-      for (let i = hdr + 1; i < end1; i++) {
-        const r = q3[i];
-        if (!r[0] || !/^\d+$/.test(r[0])) break;
-        rankers.push({
-          id: r[0], name: r[1], highlight: true,
-          columns: [{ label: 'Số HV tuyển sinh', value: r[2] || '0' }, { label: 'Doanh số quý', value: r[3] || '0' }, { label: 'Team', value: r[4] || '' }],
-          score: parseNum(r[2]), scoreLabel: 'Số HV tuyển sinh',
-          score2: parseNum(r[3]), score2Label: 'Doanh số quý',
-          rank: parseNum(r[5]), hideBadge: true
-        });
+    if (s) {
+      const { hdr, col } = findHeaderIn(q3, s.start, s.end);
+      if (hdr >= 0) {
+        for (let i = hdr + 1; i < s.end; i++) {
+          const r = q3[i].slice(col);
+          if (!r[0] || !/^\d+$/.test(r[0])) break;
+          rankers.push({
+            id: r[0], name: (r[1] || '').trim(), highlight: true,
+            columns: [{ label: 'Số HV tuyển sinh', value: r[2] || '0' }, { label: 'Doanh số quý', value: r[3] || '0' }, { label: 'Team', value: r[4] || '' }],
+            score: parseNum(r[2]), scoreLabel: 'Số HV tuyển sinh',
+            score2: parseNum(r[3]), score2Label: 'Doanh số quý',
+            rank: parseNum(r[5]), hideBadge: true
+          });
+        }
       }
     }
-    const isUpdating = rankers.length === 0;
     categories.push({
       categoryId: 'cat_q4_top3', categoryName: '1. TOP 3 ĐẠI SỨ GIÁO DỤC XUẤT SẮC QUÝ IV',
       topRankers: rankers.slice(0, 3), otherRankers: rankers.slice(3),
       hasMultipleScores: true, scoreLabels: ['Số HV tuyển sinh', 'Doanh số quý', 'Team'],
-      isUpdating
+      isUpdating: rankers.length === 0
     });
   }
 
   // 2. Đại sứ Vàng Quý IV
-  if (q2s >= 0) {
-    const end2 = q3s >= 0 ? q3s : q3.length;
-    let hdr = -1;
-    for (let i = q2s; i < end2; i++) {
-      if (q3[i][0] === 'Mã Đại sứ') { hdr = i; break; }
-    }
-    const allRankers: any[] = [];
-    if (hdr >= 0) {
-      for (let i = hdr + 1; i < end2; i++) {
-        const r = q3[i];
-        if (!r[0] || !/^\d+$/.test(r[0])) continue;
-        const statusRaw = (r[5] || '').trim();
-        const elig = isEligibleStatus(statusRaw);
-        allRankers.push({
-          id: r[0], name: r[1],
-          highlight: elig,
-          status: elig ? 'đủ điều kiện xét giải' : 'chưa đủ điều kiện',
-          columns: [{ label: 'Số HV tuyển sinh', value: r[2] || '0' }, { label: 'Doanh số quý', value: r[3] || '0' }, { label: 'Team', value: r[4] || '' }, { label: 'Trạng thái điều kiện', value: r[5] || '' }],
-          score: parseNum(r[2]), scoreLabel: 'Số HV tuyển sinh',
-          score2: parseNum(r[3]), score2Label: 'Doanh số quý'
-        });
-      }
-    }
+  if (sec.vang) {
     categories.push({
       categoryId: 'cat_q4_vang', categoryName: '2. ĐẠI SỨ VÀNG QUÝ IV',
       topRankers: [],
-      otherRankers: allRankers,
+      otherRankers: parseGoldList(sec.vang.start, sec.vang.end),
       hasMultipleScores: true, scoreLabels: ['Số HV tuyển sinh', 'Doanh số quý', 'Team', 'Trạng thái điều kiện']
     });
   }
 
-  // 3. QL Tuyển dụng Quý IV
-  if (q3s >= 0) {
-    const end3 = q4s >= 0 ? q4s : (q5s >= 0 ? q5s : q3.length);
-    let hdr = -1;
-    for (let i = q3s; i < end3; i++) {
-      if (q3[i][0] === 'Mã Đại sứ') { hdr = i; break; }
-    }
+  // 3. Đại sứ Vàng - EGC mở rộng Quý IV (DS từ 250M, không yêu cầu tuyển sinh)
+  if (sec.vangMR) {
+    categories.push({
+      categoryId: 'cat_q4_vang_mr', categoryName: '3. ĐẠI SỨ VÀNG - EGC MỞ RỘNG QUÝ IV',
+      topRankers: [],
+      otherRankers: parseGoldList(sec.vangMR.start, sec.vangMR.end),
+      hasMultipleScores: true, scoreLabels: ['Số HV tuyển sinh', 'Doanh số quý', 'Team', 'Trạng thái điều kiện']
+    });
+  }
+
+  // 4. QL Tuyển dụng Quý IV
+  if (sec.qltd) {
+    const { start, end } = sec.qltd;
+    const { hdr, col } = findHeaderIn(q3, start, end);
     const allRankers: any[] = [];
     if (hdr >= 0) {
-      for (let i = hdr + 1; i < end3; i++) {
-        const r = q3[i];
+      for (let i = hdr + 1; i < end; i++) {
+        const r = q3[i].slice(col);
         if (!r[0] || !/^\d+$/.test(r[0])) continue;
         const statusRaw = (r[5] || '').trim();
         const elig = isEligibleStatus(statusRaw);
         allRankers.push({
-          id: r[0], name: r[1],
+          id: r[0], name: (r[1] || '').trim(),
           highlight: elig,
           status: elig ? 'đủ điều kiện xét giải' : 'chưa đủ điều kiện',
           columns: [{ label: 'Số lượng Đại sứ mới active', value: r[2] || '0' }, { label: 'Tổng doanh số Đại sứ mới active', value: r[3] || '0' }, { label: 'Team', value: r[4] || '' }, { label: 'Trạng thái điều kiện', value: r[5] || '' }],
@@ -357,24 +399,24 @@ function parseQuarterData(q3: string[][]) {
     }
     const hasEligible = allRankers.some(r => r.highlight);
     categories.push({
-      categoryId: 'cat_q4_qltd', categoryName: '3. QUẢN LÝ TUYỂN DỤNG XUẤT SẮC QUÝ IV',
+      categoryId: 'cat_q4_qltd', categoryName: '4. QUẢN LÝ TUYỂN DỤNG XUẤT SẮC QUÝ IV',
       topRankers: hasEligible ? allRankers.filter(r => r.highlight).slice(0, 3) : [],
       otherRankers: hasEligible ? [...allRankers.filter(r => r.highlight).slice(3), ...allRankers.filter(r => !r.highlight)] : allRankers,
       hasMultipleScores: true, scoreLabels: ['Số lượng Đại sứ mới active', 'Tổng doanh số Đại sứ mới active', 'Team', 'Trạng thái điều kiện']
     });
   }
 
-  // 4. QL Tiêu biểu Quý IV
-  if (q4s >= 0) {
-    const end4 = q5s >= 0 ? q5s : q3.length;
+  // 5. QL Tiêu biểu Quý IV (chia theo cấp)
+  if (sec.qltb) {
+    const { start, end } = sec.qltb;
     let hdr = -1;
-    for (let i = q4s; i < end4; i++) {
+    for (let i = start; i < end; i++) {
       if (q3[i][1] === 'Mã Đại sứ' && (q3[i][2] || '').includes('Họ và tên')) { hdr = i; break; }
     }
     let currentLevel = '';
     const levelGroups: Record<string, any[]> = {};
     if (hdr >= 0) {
-      for (let i = hdr + 1; i < end4; i++) {
+      for (let i = hdr + 1; i < end; i++) {
         const r = q3[i];
         if (r[0] && r[0].startsWith('Cấp')) currentLevel = r[0];
         if (!r[1] || !/^\d+$/.test(r[1])) continue;
@@ -382,7 +424,7 @@ function parseQuarterData(q3: string[][]) {
         const elig = isEligibleStatus(statusRaw);
         if (!levelGroups[currentLevel]) levelGroups[currentLevel] = [];
         levelGroups[currentLevel].push({
-          id: r[1], name: r[2], region: r[3] || currentLevel,
+          id: r[1], name: (r[2] || '').trim(), region: r[3] || currentLevel,
           highlight: elig,
           status: elig ? 'đủ điều kiện xét giải' : 'chưa đủ điều kiện',
           columns: [
@@ -402,11 +444,9 @@ function parseQuarterData(q3: string[][]) {
       for (const level of levelOrder) {
         const ambassadors = levelGroups[level];
         if (!ambassadors.length) continue;
-        const levelName = level || 'Khác';
-        const catTitle = `4.${subIdx}. QUẢN LÝ TIÊU BIỂU QUÝ IV - ${levelName}`;
         categories.push({
           categoryId: `cat_q4_qltb_${subIdx}`,
-          categoryName: catTitle,
+          categoryName: `5.${subIdx}. QUẢN LÝ TIÊU BIỂU QUÝ IV - ${level || 'Khác'}`,
           topRankers: [],
           otherRankers: ambassadors,
           hasMultipleScores: true,
@@ -417,7 +457,7 @@ function parseQuarterData(q3: string[][]) {
     } else {
       categories.push({
         categoryId: 'cat_q4_qltb',
-        categoryName: '4. QUẢN LÝ TIÊU BIỂU QUÝ IV',
+        categoryName: '5. QUẢN LÝ TIÊU BIỂU QUÝ IV',
         topRankers: [],
         otherRankers: [],
         hasMultipleScores: true,
@@ -427,36 +467,32 @@ function parseQuarterData(q3: string[][]) {
     }
   }
 
-  // 5. Đại sứ bứt tốc (nếu có trong sheet)
-  if (q5s >= 0) {
-    let hdr = -1;
-    for (let i = q5s; i < q3.length; i++) {
-      const cell1 = (q3[i][1] || '').trim().toLowerCase();
-      if (cell1 === 'mã đs' || cell1 === 'mã đại sứ') { hdr = i; break; }
-    }
+  // 6. Đại sứ bứt tốc tháng cuối quý (Tháng 12)
+  if (sec.buttoc) {
+    const { start, end } = sec.buttoc;
+    const { hdr, col } = findHeaderIn(q3, start, end);
     const allRankers: any[] = [];
+    const dtLabel = `Doanh thu tháng ${MONTH}`;
     if (hdr >= 0) {
-      for (let i = hdr + 1; i < q3.length; i++) {
-        const r = q3[i];
-        if (!r[1] || !/^\d+$/.test(r[1].trim())) continue;
-        const statusRaw = (r[5] || '').trim();
+      for (let i = hdr + 1; i < end; i++) {
+        const r = q3[i].slice(col);
+        if (!r[0] || !/^\d+$/.test(r[0].trim())) continue;
+        const statusRaw = (r[4] || '').trim();
         const elig = isEligibleStatus(statusRaw);
         allRankers.push({
-          id: r[1].trim(), name: (r[2] || '').trim(),
+          id: r[0].trim(), name: (r[1] || '').trim(),
           highlight: elig,
           status: elig ? 'đủ điều kiện xét giải' : 'chưa đủ điều kiện',
-          columns: [{ label: 'Doanh thu tháng 9', value: r[3] || '0' }, { label: 'Team', value: r[4] || '' }],
-          score: parseNum(r[3]), scoreLabel: 'Doanh thu tháng 9',
+          columns: [{ label: dtLabel, value: r[2] || '0' }, { label: 'Team', value: r[3] || '' }, { label: 'Trạng thái điều kiện', value: r[4] || '' }],
+          score: parseNum(r[2]), scoreLabel: dtLabel,
         });
       }
     }
-    const eligibleBT = allRankers.filter(r => r.highlight);
-    const almostBT = allRankers.filter(r => !r.highlight);
     categories.push({
-      categoryId: 'cat_q4_buttoc', categoryName: '5. ĐẠI SỨ BỨT TỐC THÁNG 09',
-      topRankers: eligibleBT.slice(0, 3),
-      otherRankers: [...eligibleBT.slice(3), ...almostBT],
-      hasMultipleScores: true, scoreLabels: ['Doanh thu tháng 9', 'Team']
+      categoryId: 'cat_q4_buttoc', categoryName: `6. ĐẠI SỨ BỨT TỐC THÁNG ${MONTH}`,
+      topRankers: [],
+      otherRankers: allRankers,
+      hasMultipleScores: true, scoreLabels: [dtLabel, 'Team', 'Trạng thái điều kiện']
     });
   }
 
@@ -562,19 +598,9 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
 
     const { categories: monthCategories, challengeMonthCategory } = parseMonthData(monthCsv);
     const quarterCategories = parseQuarterData(quarterCsv);
-    // Move "Đại sứ bứt tốc" from quarter to challenge
-    const buttocIdx = quarterCategories.findIndex((c: any) => c.categoryId === 'cat_q3_buttoc');
-    let challengeCategories: any[] = [];
+    const challengeCategories: any[] = [];
     if (challengeMonthCategory) {
       challengeCategories.push(challengeMonthCategory);
-    }
-    if (buttocIdx >= 0) {
-      const buttoc = quarterCategories.splice(buttocIdx, 1)[0];
-      // No podium for bứt tốc, only table
-      const allRankers = [...(buttoc.topRankers || []), ...(buttoc.otherRankers || [])];
-      buttoc.topRankers = [];
-      buttoc.otherRankers = allRankers;
-      challengeCategories.push(buttoc);
     }
 
     const data = {
