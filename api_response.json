@@ -1953,14 +1953,14 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "72,38%"
+              "value": "73,18%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "2"
             }
           ],
-          "score": 72.38,
+          "score": 73.18,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 2,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -2053,14 +2053,14 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "100,55%"
+              "value": "100,92%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "3"
             }
           ],
-          "score": 100.55,
+          "score": 100.92,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 3,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -2278,14 +2278,14 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "40,96%"
+              "value": "41,01%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "4"
             }
           ],
-          "score": 40.96,
+          "score": 41.01,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 4,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -2303,14 +2303,14 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "31,41%"
+              "value": "31,43%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "5"
             }
           ],
-          "score": 31.41,
+          "score": 31.43,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 5,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -4295,7 +4295,7 @@
             },
             {
               "label": "Doanh số quý",
-              "value": "58.749.840"
+              "value": "62.424.840"
             },
             {
               "label": "Team",
@@ -4308,7 +4308,7 @@
           ],
           "score": 9,
           "scoreLabel": "Số HV tuyển sinh",
-          "score2": 58749840,
+          "score2": 62424840,
           "score2Label": "Doanh số quý"
         },
         {
@@ -8238,7 +8238,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "73,55%"
+              "value": "74,06%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -8249,7 +8249,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 73.55,
+          "score": 74.06,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 3,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -8267,7 +8267,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "69,85%"
+              "value": "70,10%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -8278,7 +8278,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 69.85,
+          "score": 70.1,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 5,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -8339,7 +8339,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "138,35%"
+              "value": "138,47%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -8350,7 +8350,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 138.35,
+          "score": 138.47,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 13,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -8657,7 +8657,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "80,87%"
+              "value": "80,91%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -8668,7 +8668,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 80.87,
+          "score": 80.91,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 25,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
