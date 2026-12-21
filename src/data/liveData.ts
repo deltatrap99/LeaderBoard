@@ -14,6 +14,7 @@ export interface Ambassador {
   columns?: { label: string; value: string | number }[]; // Mảng các cột dữ liệu động
   rank?: number;          // Xếp hạng cụ thể (nếu có từ file)
   hideBadge?: boolean;    // Ẩn badge trạng thái
+  tier?: string;          // Hạng đạt được trong hạng mục gộp (vd: 'egc' | 'egc_mr')
 }
 
 export interface CategoryResult {
@@ -25,6 +26,7 @@ export interface CategoryResult {
   hasMultipleScores?: boolean;
   scoreLabels?: string[];
   isUpdating?: boolean;   // Đánh dấu hạng mục đang cập nhật giải
+  goal?: number;          // Mốc đích của hạng mục dạng đường đua (vd: Đại sứ bứt tốc)
   totalRankers?: number;  // Tổng số người trong hạng mục trước khi giới hạn hiển thị
 }
 
