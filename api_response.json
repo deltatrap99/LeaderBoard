@@ -2516,125 +2516,15 @@
     },
     {
       "categoryId": "cat_q4_vang",
-      "categoryName": "2. ĐẠI SỨ VÀNG QUÝ IV",
+      "categoryName": "2. ĐẠI SỨ VÀNG (EGC) QUÝ IV",
+      "categorySubtitle": "EGC: từ 25 HV tuyển sinh & doanh số từ 200 triệu · EGC mở rộng: doanh số từ 250 triệu, không yêu cầu tuyển sinh",
       "topRankers": [],
       "otherRankers": [
-        {
-          "id": "10899",
-          "name": "Nguyễn Thị Hường",
-          "highlight": true,
-          "status": "đủ điều kiện xét giải",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "38"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "243.843.000"
-            },
-            {
-              "label": "Team",
-              "value": "10899"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Đủ điều kiện xét giải"
-            }
-          ],
-          "score": 38,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 243843000,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "11306",
-          "name": "Ngô Hương Thảo",
-          "highlight": true,
-          "status": "đủ điều kiện xét giải",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "33"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "227.020.720"
-            },
-            {
-              "label": "Team",
-              "value": "2086"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Đủ điều kiện xét giải"
-            }
-          ],
-          "score": 33,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 227020720,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "11990",
-          "name": "Phạm Thị Huệ",
-          "highlight": true,
-          "status": "đủ điều kiện xét giải",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "31"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "243.511.000"
-            },
-            {
-              "label": "Team",
-              "value": "10899"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Đủ điều kiện xét giải"
-            }
-          ],
-          "score": 31,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 243511000,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "1699",
-          "name": "Hoàng Thị Tuyết Mai",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "30"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "177.091.000"
-            },
-            {
-              "label": "Team",
-              "value": "1699"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 30,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 177091000,
-          "score2Label": "Doanh số quý"
-        },
         {
           "id": "2784",
           "name": "Phạm Thị Thu Thủy",
           "highlight": true,
+          "tier": "egc",
           "status": "đủ điều kiện xét giải",
           "columns": [
             {
@@ -2651,7 +2541,7 @@
             },
             {
               "label": "Trạng thái điều kiện",
-              "value": "Đủ điều kiện xét giải"
+              "value": "Đạt EGC"
             }
           ],
           "score": 25,
@@ -2660,46 +2550,19 @@
           "score2Label": "Doanh số quý"
         },
         {
-          "id": "3276",
-          "name": "Nguyễn Thanh Hương",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
+          "id": "10899",
+          "name": "Nguyễn Thị Hường",
+          "highlight": true,
+          "tier": "egc",
+          "status": "đủ điều kiện xét giải",
           "columns": [
             {
               "label": "Số HV tuyển sinh",
-              "value": "25"
+              "value": "38"
             },
             {
               "label": "Doanh số quý",
-              "value": "143.949.400"
-            },
-            {
-              "label": "Team",
-              "value": "2086"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 25,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 143949400,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "16050",
-          "name": "Phạm Vang",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "25"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "48.975.000"
+              "value": "243.843.000"
             },
             {
               "label": "Team",
@@ -2707,279 +2570,28 @@
             },
             {
               "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
+              "value": "Đạt EGC"
             }
           ],
-          "score": 25,
+          "score": 38,
           "scoreLabel": "Số HV tuyển sinh",
-          "score2": 48975000,
+          "score2": 243843000,
           "score2Label": "Doanh số quý"
         },
         {
-          "id": "14659",
-          "name": "Nguyễn Phước Cẩm Chi",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
+          "id": "11990",
+          "name": "Phạm Thị Huệ",
+          "highlight": true,
+          "tier": "egc",
+          "status": "đủ điều kiện xét giải",
           "columns": [
             {
               "label": "Số HV tuyển sinh",
-              "value": "24"
+              "value": "31"
             },
             {
               "label": "Doanh số quý",
-              "value": "224.311.000"
-            },
-            {
-              "label": "Team",
-              "value": "2086"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 24,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 224311000,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "15996",
-          "name": "Nguyễn Thuỷ",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "24"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "173.266.200"
-            },
-            {
-              "label": "Team",
-              "value": "2086"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 24,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 173266200,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "8005",
-          "name": "Vũ Thị Thuỷ",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "23"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "248.734.680"
-            },
-            {
-              "label": "Team",
-              "value": "2086"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 23,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 248734680,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "10425",
-          "name": "Trịnh Lan Phương",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "23"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "223.831.500"
-            },
-            {
-              "label": "Team",
-              "value": "2086"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 23,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 223831500,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "4777",
-          "name": "Nguyễn Thị Hương",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "23"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "208.140.840"
-            },
-            {
-              "label": "Team",
-              "value": "9769"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 23,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 208140840,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "10386",
-          "name": "Le Vinh",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "22"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "214.328.000"
-            },
-            {
-              "label": "Team",
-              "value": "2086"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 22,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 214328000,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "12723",
-          "name": "Giang Hồng Diệp",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "21"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "117.481.000"
-            },
-            {
-              "label": "Team",
-              "value": "9769"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 21,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 117481000,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "10449",
-          "name": "Nguyen Thi Hong",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "20"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "419.808.440"
-            },
-            {
-              "label": "Team",
-              "value": "2086"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 20,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 419808440,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "16336",
-          "name": "Đỗ Thị Thanh Tâm",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "20"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "242.081.600"
-            },
-            {
-              "label": "Team",
-              "value": "2086"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 20,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 242081600,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "13144",
-          "name": "Đỗ Thị Hoà",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "20"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "182.495.880"
+              "value": "243.511.000"
             },
             {
               "label": "Team",
@@ -2987,55 +2599,28 @@
             },
             {
               "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
+              "value": "Đạt EGC"
             }
           ],
-          "score": 20,
+          "score": 31,
           "scoreLabel": "Số HV tuyển sinh",
-          "score2": 182495880,
+          "score2": 243511000,
           "score2Label": "Doanh số quý"
         },
         {
-          "id": "5996",
-          "name": "Nguyễn Thị Quế",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
+          "id": "11306",
+          "name": "Ngô Hương Thảo",
+          "highlight": true,
+          "tier": "egc",
+          "status": "đủ điều kiện xét giải",
           "columns": [
             {
               "label": "Số HV tuyển sinh",
-              "value": "20"
+              "value": "33"
             },
             {
               "label": "Doanh số quý",
-              "value": "157.231.040"
-            },
-            {
-              "label": "Team",
-              "value": "2086"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 20,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 157231040,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "15025",
-          "name": "Ngô Kim Anh",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "20"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "121.483.807"
+              "value": "227.020.720"
             },
             {
               "label": "Team",
@@ -3043,1880 +2628,19 @@
             },
             {
               "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
+              "value": "Đạt EGC"
             }
           ],
-          "score": 20,
+          "score": 33,
           "scoreLabel": "Số HV tuyển sinh",
-          "score2": 121483807,
+          "score2": 227020720,
           "score2Label": "Doanh số quý"
         },
-        {
-          "id": "15471",
-          "name": "Trần Trung Thu",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "19"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "476.338.840"
-            },
-            {
-              "label": "Team",
-              "value": "9960"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 19,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 476338840,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "5792",
-          "name": "Bùi Thị Hằng",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "19"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "254.672.780"
-            },
-            {
-              "label": "Team",
-              "value": "2086"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 19,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 254672780,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "9362",
-          "name": "Nguyễn Thị Kim Phương",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "18"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "241.031.600"
-            },
-            {
-              "label": "Team",
-              "value": "2086"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 18,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 241031600,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "4588",
-          "name": "Vũ Thị Luyến",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "18"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "204.092.080"
-            },
-            {
-              "label": "Team",
-              "value": "9960"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 18,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 204092080,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "11126",
-          "name": "Thái Vui",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "18"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "179.766.000"
-            },
-            {
-              "label": "Team",
-              "value": "10899"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 18,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 179766000,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "14183",
-          "name": "Nguyễn Minh",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "18"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "166.191.200"
-            },
-            {
-              "label": "Team",
-              "value": "2086"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 18,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 166191200,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "2772",
-          "name": "Nguyễn Thị Hảo",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "17"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "238.084.680"
-            },
-            {
-              "label": "Team",
-              "value": "2772"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 17,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 238084680,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "6285",
-          "name": "Nguyễn Thị Thanh",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "17"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "187.581.600"
-            },
-            {
-              "label": "Team",
-              "value": "9960"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 17,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 187581600,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "12087",
-          "name": "Đào Thị Thúy",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "17"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "107.592.000"
-            },
-            {
-              "label": "Team",
-              "value": "10899"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 17,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 107592000,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "15442",
-          "name": "Lê Thanh Xuân",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "16"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "312.369.600"
-            },
-            {
-              "label": "Team",
-              "value": "2086"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 16,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 312369600,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "6050",
-          "name": "Nguyễn Thị Thu Phương",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "16"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "204.195.500"
-            },
-            {
-              "label": "Team",
-              "value": "2086"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 16,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 204195500,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "12814",
-          "name": "Phan Hiên",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "15"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "288.688.720"
-            },
-            {
-              "label": "Team",
-              "value": "10899"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 15,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 288688720,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "1586",
-          "name": "Nguyễn Thị Hồng Hạnh",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "15"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "95.918.000"
-            },
-            {
-              "label": "Team",
-              "value": "9769"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 15,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 95918000,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "14553",
-          "name": "Tạ Xuân Trang",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "15"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "71.265.000"
-            },
-            {
-              "label": "Team",
-              "value": "2086"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 15,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 71265000,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "2905",
-          "name": "Lê Thị Thanh Yên",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "14"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "191.748.640"
-            },
-            {
-              "label": "Team",
-              "value": "2772"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 14,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 191748640,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "12984",
-          "name": "Nguyễn Thị Bích Cẩm",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "13"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "254.793.000"
-            },
-            {
-              "label": "Team",
-              "value": "10899"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 13,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 254793000,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "14709",
-          "name": "Ha Nai Ly",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "13"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "186.114.560"
-            },
-            {
-              "label": "Team",
-              "value": "2086"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 13,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 186114560,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "12767",
-          "name": "Vũ Thị Thanh Tâm",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "13"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "100.863.800"
-            },
-            {
-              "label": "Team",
-              "value": "2086"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 13,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 100863800,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "12773",
-          "name": "Vũ Hoàng Hà",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "12"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "209.036.000"
-            },
-            {
-              "label": "Team",
-              "value": "10899"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 12,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 209036000,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "11663",
-          "name": "Hoang Van Anh",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "12"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "144.541.200"
-            },
-            {
-              "label": "Team",
-              "value": "2086"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 12,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 144541200,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "10740",
-          "name": "Hoàng Thanh Xuân",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "12"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "140.560.800"
-            },
-            {
-              "label": "Team",
-              "value": "2772"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 12,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 140560800,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "7475",
-          "name": "Lê Kim Oanh",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "12"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "73.210.000"
-            },
-            {
-              "label": "Team",
-              "value": "9769"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 12,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 73210000,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "11614",
-          "name": "Đinh Thị Hoa Sen",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "12"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "56.380.360"
-            },
-            {
-              "label": "Team",
-              "value": "10899"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 12,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 56380360,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "15731",
-          "name": "Phạm Ngọc",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "11"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "143.619.400"
-            },
-            {
-              "label": "Team",
-              "value": "2086"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 11,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 143619400,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "15541",
-          "name": "Nguyễn Thị Hương",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "11"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "114.994.670"
-            },
-            {
-              "label": "Team",
-              "value": "2086"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 11,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 114994670,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "2059",
-          "name": "Nguyễn Văn Hưng",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "11"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "85.960.000"
-            },
-            {
-              "label": "Team",
-              "value": "9769"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 11,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 85960000,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "10650",
-          "name": "Trịnh Thị Thu Hà",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "11"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "74.639.600"
-            },
-            {
-              "label": "Team",
-              "value": "2086"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 11,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 74639600,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "13450",
-          "name": "Phạm Thị Quyên",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "11"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "60.327.500"
-            },
-            {
-              "label": "Team",
-              "value": "9769"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 11,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 60327500,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "12676",
-          "name": "ĐÀO THỊ PHƯƠNG LIÊN",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "11"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "36.048.000"
-            },
-            {
-              "label": "Team",
-              "value": "10899"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 11,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 36048000,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "15563",
-          "name": "Nguyễn Hoàn",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "10"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "172.597.900"
-            },
-            {
-              "label": "Team",
-              "value": "2772"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 10,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 172597900,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "9412",
-          "name": "Nguyễn Thị Ngọc",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "10"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "134.665.400"
-            },
-            {
-              "label": "Team",
-              "value": "2772"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 10,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 134665400,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "16117",
-          "name": "Lê Tâm",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "10"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "132.776.400"
-            },
-            {
-              "label": "Team",
-              "value": "2772"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 10,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 132776400,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "13717",
-          "name": "Phạm Thị Minh",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "10"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "132.456.000"
-            },
-            {
-              "label": "Team",
-              "value": "10899"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 10,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 132456000,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "8975",
-          "name": "Nguyễn Thị Vân Anh",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "10"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "120.601.600"
-            },
-            {
-              "label": "Team",
-              "value": "2086"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 10,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 120601600,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "12586",
-          "name": "Trần Thị Thu Thanh",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "10"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "118.206.400"
-            },
-            {
-              "label": "Team",
-              "value": "2772"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 10,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 118206400,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "12229",
-          "name": "Trần Thị Xuân",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "10"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "68.859.200"
-            },
-            {
-              "label": "Team",
-              "value": "10899"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 10,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 68859200,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "11745",
-          "name": "Vu Que",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "9"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "187.728.560"
-            },
-            {
-              "label": "Team",
-              "value": "2086"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 9,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 187728560,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "11684",
-          "name": "Bùi Thị Thanh",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "9"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "153.700.600"
-            },
-            {
-              "label": "Team",
-              "value": "9960"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 9,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 153700600,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "9960",
-          "name": "Đường Thị Thương",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "9"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "128.130.800"
-            },
-            {
-              "label": "Team",
-              "value": "9960"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 9,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 128130800,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "2121",
-          "name": "Mai Thị Tố Nga",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "9"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "99.844.400"
-            },
-            {
-              "label": "Team",
-              "value": "2086"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 9,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 99844400,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "14645",
-          "name": "Lý Minh",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "9"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "90.632.000"
-            },
-            {
-              "label": "Team",
-              "value": "10899"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 9,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 90632000,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "15239",
-          "name": "Nguyễn Bích",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "9"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "86.180.000"
-            },
-            {
-              "label": "Team",
-              "value": "2772"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 9,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 86180000,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "4448",
-          "name": "Hoàng Anh Tú",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "9"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "65.943.840"
-            },
-            {
-              "label": "Team",
-              "value": "2086"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 9,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 65943840,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "4517",
-          "name": "Nguyễn Thị Hà",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "9"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "65.614.000"
-            },
-            {
-              "label": "Team",
-              "value": "2772"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 9,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 65614000,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "5608",
-          "name": "Hà Thị Hoài Thu",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "9"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "62.424.840"
-            },
-            {
-              "label": "Team",
-              "value": "2086"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 9,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 62424840,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "3289",
-          "name": "Nguyễn Thị Thu Hà",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "8"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "190.935.000"
-            },
-            {
-              "label": "Team",
-              "value": "2772"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 8,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 190935000,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "4508",
-          "name": "Chu Quỳnh Anh",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "8"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "97.094.660"
-            },
-            {
-              "label": "Team",
-              "value": "2086"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 8,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 97094660,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "5826",
-          "name": "Nguyễn Thị Vân",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "8"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "94.551.000"
-            },
-            {
-              "label": "Team",
-              "value": "2772"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 8,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 94551000,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "11836",
-          "name": "Nguyễn Minh Hiền",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "8"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "81.080.980"
-            },
-            {
-              "label": "Team",
-              "value": "2772"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 8,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 81080980,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "11858",
-          "name": "Cao Thu Hà",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "8"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "71.784.000"
-            },
-            {
-              "label": "Team",
-              "value": "2086"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 8,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 71784000,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "8950",
-          "name": "Phan Thi Lan Anh",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "8"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "63.439.000"
-            },
-            {
-              "label": "Team",
-              "value": "2086"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 8,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 63439000,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "14613",
-          "name": "Nguyễn Hồng",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "8"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "59.000.800"
-            },
-            {
-              "label": "Team",
-              "value": "2086"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 8,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 59000800,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "12779",
-          "name": "Nguyễn Minh Nguyệt",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "8"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "58.760.000"
-            },
-            {
-              "label": "Team",
-              "value": "10899"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 8,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 58760000,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "12008",
-          "name": "Thạch Thị Đào Liên",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "8"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "58.207.000"
-            },
-            {
-              "label": "Team",
-              "value": "10899"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 8,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 58207000,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "9146",
-          "name": "Nguyễn Thị Thuận",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "8"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "54.169.000"
-            },
-            {
-              "label": "Team",
-              "value": "2086"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 8,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 54169000,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "14875",
-          "name": "Nguyễn Giang",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "8"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "51.397.400"
-            },
-            {
-              "label": "Team",
-              "value": "2086"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 8,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 51397400,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "14202",
-          "name": "Nguyễn Thị Trâm Anh",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "8"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "40.810.000"
-            },
-            {
-              "label": "Team",
-              "value": "2086"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 8,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 40810000,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "14298",
-          "name": "Nguyễn Thị Loan",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "8"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "29.556.000"
-            },
-            {
-              "label": "Team",
-              "value": "10899"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 8,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 29556000,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "11788",
-          "name": "Đinh Thị Hoài Oanh",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "8"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "27.558.000"
-            },
-            {
-              "label": "Team",
-              "value": "9769"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 8,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 27558000,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "13853",
-          "name": "Hoàng Minh Nguyệt",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "8"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "24.296.000"
-            },
-            {
-              "label": "Team",
-              "value": "10899"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 8,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 24296000,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "15925",
-          "name": "Trịnh Thị Huệ",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "7"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "112.673.000"
-            },
-            {
-              "label": "Team",
-              "value": "2772"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 7,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 112673000,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "5790",
-          "name": "Kiều Kim Anh",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "7"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "104.001.000"
-            },
-            {
-              "label": "Team",
-              "value": "2772"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 7,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 104001000,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "13638",
-          "name": "Đoàn Thị Luật",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "7"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "101.958.000"
-            },
-            {
-              "label": "Team",
-              "value": "10899"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 7,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 101958000,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "9300",
-          "name": "Mai Thị Thuỳ",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "7"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "80.664.600"
-            },
-            {
-              "label": "Team",
-              "value": "9769"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 7,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 80664600,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "12989",
-          "name": "Nhâm Thu Trang",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "7"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "73.896.000"
-            },
-            {
-              "label": "Team",
-              "value": "2086"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 7,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 73896000,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "15489",
-          "name": "Nguyen Le Minh Anh",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "7"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "72.902.000"
-            },
-            {
-              "label": "Team",
-              "value": "2772"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 7,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 72902000,
-          "score2Label": "Doanh số quý"
-        }
-      ],
-      "hasMultipleScores": true,
-      "scoreLabels": [
-        "Số HV tuyển sinh",
-        "Doanh số quý",
-        "Team",
-        "Trạng thái điều kiện"
-      ]
-    },
-    {
-      "categoryId": "cat_q4_vang_mr",
-      "categoryName": "3. ĐẠI SỨ VÀNG - EGC MỞ RỘNG QUÝ IV",
-      "topRankers": [],
-      "otherRankers": [
         {
           "id": "15471",
           "name": "Trần Trung Thu",
           "highlight": true,
+          "tier": "egc_mr",
           "status": "đủ điều kiện xét giải",
           "columns": [
             {
@@ -4933,7 +2657,7 @@
             },
             {
               "label": "Trạng thái điều kiện",
-              "value": "Đủ điều kiện xét giải"
+              "value": "Đạt EGC mở rộng"
             }
           ],
           "score": 19,
@@ -4945,6 +2669,7 @@
           "id": "10449",
           "name": "Nguyen Thi Hong",
           "highlight": true,
+          "tier": "egc_mr",
           "status": "đủ điều kiện xét giải",
           "columns": [
             {
@@ -4961,7 +2686,7 @@
             },
             {
               "label": "Trạng thái điều kiện",
-              "value": "Đủ điều kiện xét giải"
+              "value": "Đạt EGC mở rộng"
             }
           ],
           "score": 20,
@@ -4973,6 +2698,7 @@
           "id": "15442",
           "name": "Lê Thanh Xuân",
           "highlight": true,
+          "tier": "egc_mr",
           "status": "đủ điều kiện xét giải",
           "columns": [
             {
@@ -4989,7 +2715,7 @@
             },
             {
               "label": "Trạng thái điều kiện",
-              "value": "Đủ điều kiện xét giải"
+              "value": "Đạt EGC mở rộng"
             }
           ],
           "score": 16,
@@ -5001,6 +2727,7 @@
           "id": "12814",
           "name": "Phan Hiên",
           "highlight": true,
+          "tier": "egc_mr",
           "status": "đủ điều kiện xét giải",
           "columns": [
             {
@@ -5017,7 +2744,7 @@
             },
             {
               "label": "Trạng thái điều kiện",
-              "value": "Đủ điều kiện xét giải"
+              "value": "Đạt EGC mở rộng"
             }
           ],
           "score": 15,
@@ -5029,6 +2756,7 @@
           "id": "12984",
           "name": "Nguyễn Thị Bích Cẩm",
           "highlight": true,
+          "tier": "egc_mr",
           "status": "đủ điều kiện xét giải",
           "columns": [
             {
@@ -5045,7 +2773,7 @@
             },
             {
               "label": "Trạng thái điều kiện",
-              "value": "Đủ điều kiện xét giải"
+              "value": "Đạt EGC mở rộng"
             }
           ],
           "score": 13,
@@ -5057,6 +2785,7 @@
           "id": "5792",
           "name": "Bùi Thị Hằng",
           "highlight": true,
+          "tier": "egc_mr",
           "status": "đủ điều kiện xét giải",
           "columns": [
             {
@@ -5073,7 +2802,7 @@
             },
             {
               "label": "Trạng thái điều kiện",
-              "value": "Đủ điều kiện xét giải"
+              "value": "Đạt EGC mở rộng"
             }
           ],
           "score": 19,
@@ -5085,6 +2814,7 @@
           "id": "8005",
           "name": "Vũ Thị Thuỷ",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -5113,6 +2843,7 @@
           "id": "16336",
           "name": "Đỗ Thị Thanh Tâm",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -5141,6 +2872,7 @@
           "id": "9362",
           "name": "Nguyễn Thị Kim Phương",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -5169,6 +2901,7 @@
           "id": "2772",
           "name": "Nguyễn Thị Hảo",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -5197,6 +2930,7 @@
           "id": "14659",
           "name": "Nguyễn Phước Cẩm Chi",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -5225,6 +2959,7 @@
           "id": "10425",
           "name": "Trịnh Lan Phương",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -5253,6 +2988,7 @@
           "id": "10386",
           "name": "Le Vinh",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -5281,6 +3017,7 @@
           "id": "12773",
           "name": "Vũ Hoàng Hà",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -5309,6 +3046,7 @@
           "id": "4777",
           "name": "Nguyễn Thị Hương",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -5337,6 +3075,7 @@
           "id": "6050",
           "name": "Nguyễn Thị Thu Phương",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -5365,6 +3104,7 @@
           "id": "4588",
           "name": "Vũ Thị Luyến",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -5393,6 +3133,7 @@
           "id": "2905",
           "name": "Lê Thị Thanh Yên",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -5421,6 +3162,7 @@
           "id": "3289",
           "name": "Nguyễn Thị Thu Hà",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -5449,6 +3191,7 @@
           "id": "11745",
           "name": "Vu Que",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -5477,6 +3220,7 @@
           "id": "6285",
           "name": "Nguyễn Thị Thanh",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -5505,6 +3249,7 @@
           "id": "14709",
           "name": "Ha Nai Ly",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -5533,6 +3278,7 @@
           "id": "13144",
           "name": "Đỗ Thị Hoà",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -5561,6 +3307,7 @@
           "id": "11126",
           "name": "Thái Vui",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -5589,6 +3336,7 @@
           "id": "1699",
           "name": "Hoàng Thị Tuyết Mai",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -5617,6 +3365,7 @@
           "id": "15996",
           "name": "Nguyễn Thuỷ",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -5645,6 +3394,7 @@
           "id": "15563",
           "name": "Nguyễn Hoàn",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -5673,6 +3423,7 @@
           "id": "14183",
           "name": "Nguyễn Minh",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -5701,6 +3452,7 @@
           "id": "5996",
           "name": "Nguyễn Thị Quế",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -5729,6 +3481,7 @@
           "id": "11684",
           "name": "Bùi Thị Thanh",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -5757,6 +3510,7 @@
           "id": "11663",
           "name": "Hoang Van Anh",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -5785,6 +3539,7 @@
           "id": "3276",
           "name": "Nguyễn Thanh Hương",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -5813,6 +3568,7 @@
           "id": "15731",
           "name": "Phạm Ngọc",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -5841,6 +3597,7 @@
           "id": "10740",
           "name": "Hoàng Thanh Xuân",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -5869,6 +3626,7 @@
           "id": "9412",
           "name": "Nguyễn Thị Ngọc",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -5897,6 +3655,7 @@
           "id": "16117",
           "name": "Lê Tâm",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -5925,6 +3684,7 @@
           "id": "13717",
           "name": "Phạm Thị Minh",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -5953,6 +3713,7 @@
           "id": "9960",
           "name": "Đường Thị Thương",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -5981,6 +3742,7 @@
           "id": "15025",
           "name": "Ngô Kim Anh",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -6009,6 +3771,7 @@
           "id": "8975",
           "name": "Nguyễn Thị Vân Anh",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -6037,6 +3800,7 @@
           "id": "12586",
           "name": "Trần Thị Thu Thanh",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -6065,6 +3829,7 @@
           "id": "12723",
           "name": "Giang Hồng Diệp",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -6093,6 +3858,7 @@
           "id": "2401",
           "name": "Nguyễn Thị Nhàn",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -6121,6 +3887,7 @@
           "id": "15541",
           "name": "Nguyễn Thị Hương",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -6149,6 +3916,7 @@
           "id": "15925",
           "name": "Trịnh Thị Huệ",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -6177,6 +3945,7 @@
           "id": "12087",
           "name": "Đào Thị Thúy",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -6205,6 +3974,7 @@
           "id": "5790",
           "name": "Kiều Kim Anh",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -6233,6 +4003,7 @@
           "id": "13638",
           "name": "Đoàn Thị Luật",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -6261,6 +4032,7 @@
           "id": "12767",
           "name": "Vũ Thị Thanh Tâm",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -6289,6 +4061,7 @@
           "id": "2121",
           "name": "Mai Thị Tố Nga",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -6317,6 +4090,7 @@
           "id": "10895",
           "name": "Nguyễn Thị Mai",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -6345,6 +4119,7 @@
           "id": "4508",
           "name": "Chu Quỳnh Anh",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -6373,6 +4148,7 @@
           "id": "1586",
           "name": "Nguyễn Thị Hồng Hạnh",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -6401,6 +4177,7 @@
           "id": "5826",
           "name": "Nguyễn Thị Vân",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -6429,6 +4206,7 @@
           "id": "15878",
           "name": "Chu Hang",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -6457,6 +4235,7 @@
           "id": "11412",
           "name": "Tống Tuyến",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -6485,6 +4264,7 @@
           "id": "15526",
           "name": "Bùi Quân",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -6513,6 +4293,7 @@
           "id": "14645",
           "name": "Lý Minh",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -6541,6 +4322,7 @@
           "id": "13682",
           "name": "Nguyễn Thị Phượng",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -6569,6 +4351,7 @@
           "id": "15239",
           "name": "Nguyễn Bích",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -6597,6 +4380,7 @@
           "id": "2059",
           "name": "Nguyễn Văn Hưng",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -6625,6 +4409,7 @@
           "id": "10464",
           "name": "Lê Thủy",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -6653,6 +4438,7 @@
           "id": "11836",
           "name": "Nguyễn Minh Hiền",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -6681,6 +4467,7 @@
           "id": "9300",
           "name": "Mai Thị Thuỳ",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -6709,6 +4496,7 @@
           "id": "2112",
           "name": "Nguyễn Thị Ngoan",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -6737,6 +4525,7 @@
           "id": "10985",
           "name": "Vũ Thị Huê",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -6765,6 +4554,7 @@
           "id": "10650",
           "name": "Trịnh Thị Thu Hà",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -6793,6 +4583,7 @@
           "id": "15167",
           "name": "Phạm Mai Phương",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -6821,6 +4612,7 @@
           "id": "12989",
           "name": "Nhâm Thu Trang",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -6849,6 +4641,7 @@
           "id": "11626",
           "name": "Nguyen Triu",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -6877,6 +4670,7 @@
           "id": "13368",
           "name": "Nguyễn Thị Bích Thảo",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -6905,6 +4699,7 @@
           "id": "7475",
           "name": "Lê Kim Oanh",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -6933,6 +4728,7 @@
           "id": "15489",
           "name": "Nguyen Le Minh Anh",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -6961,6 +4757,7 @@
           "id": "1086",
           "name": "Vương Thị Huế",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -6989,6 +4786,7 @@
           "id": "15448",
           "name": "Phùng Thị Hằng",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -7017,6 +4815,7 @@
           "id": "11858",
           "name": "Cao Thu Hà",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -7045,6 +4844,7 @@
           "id": "14553",
           "name": "Tạ Xuân Trang",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -7073,6 +4873,7 @@
           "id": "4118",
           "name": "Nguyễn Thị Trang",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -7101,6 +4902,7 @@
           "id": "12229",
           "name": "Trần Thị Xuân",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -7129,6 +4931,7 @@
           "id": "3414",
           "name": "Hoàng Phương Dung",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -7157,6 +4960,7 @@
           "id": "12479",
           "name": "Nguyễn Thị Thu Hằng",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -7185,6 +4989,7 @@
           "id": "4448",
           "name": "Hoàng Anh Tú",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -7213,6 +5018,7 @@
           "id": "13919",
           "name": "Nguyễn Thúy Hằng",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -7241,6 +5047,7 @@
           "id": "4517",
           "name": "Nguyễn Thị Hà",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -7269,6 +5076,7 @@
           "id": "12902",
           "name": "Nguyễn Hoà",
           "highlight": false,
+          "tier": "",
           "status": "chưa đủ điều kiện",
           "columns": [
             {
@@ -7292,6 +5100,441 @@
           "scoreLabel": "Số HV tuyển sinh",
           "score2": 63656000,
           "score2Label": "Doanh số quý"
+        },
+        {
+          "id": "8950",
+          "name": "Phan Thi Lan Anh",
+          "highlight": false,
+          "tier": "",
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số HV tuyển sinh",
+              "value": "8"
+            },
+            {
+              "label": "Doanh số quý",
+              "value": "63.439.000"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 8,
+          "scoreLabel": "Số HV tuyển sinh",
+          "score2": 63439000,
+          "score2Label": "Doanh số quý"
+        },
+        {
+          "id": "5608",
+          "name": "Hà Thị Hoài Thu",
+          "highlight": false,
+          "tier": "",
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số HV tuyển sinh",
+              "value": "9"
+            },
+            {
+              "label": "Doanh số quý",
+              "value": "62.424.840"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 9,
+          "scoreLabel": "Số HV tuyển sinh",
+          "score2": 62424840,
+          "score2Label": "Doanh số quý"
+        },
+        {
+          "id": "13450",
+          "name": "Phạm Thị Quyên",
+          "highlight": false,
+          "tier": "",
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số HV tuyển sinh",
+              "value": "11"
+            },
+            {
+              "label": "Doanh số quý",
+              "value": "60.327.500"
+            },
+            {
+              "label": "Team",
+              "value": "9769"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 11,
+          "scoreLabel": "Số HV tuyển sinh",
+          "score2": 60327500,
+          "score2Label": "Doanh số quý"
+        },
+        {
+          "id": "14613",
+          "name": "Nguyễn Hồng",
+          "highlight": false,
+          "tier": "",
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số HV tuyển sinh",
+              "value": "8"
+            },
+            {
+              "label": "Doanh số quý",
+              "value": "59.000.800"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 8,
+          "scoreLabel": "Số HV tuyển sinh",
+          "score2": 59000800,
+          "score2Label": "Doanh số quý"
+        },
+        {
+          "id": "12779",
+          "name": "Nguyễn Minh Nguyệt",
+          "highlight": false,
+          "tier": "",
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số HV tuyển sinh",
+              "value": "8"
+            },
+            {
+              "label": "Doanh số quý",
+              "value": "58.760.000"
+            },
+            {
+              "label": "Team",
+              "value": "10899"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 8,
+          "scoreLabel": "Số HV tuyển sinh",
+          "score2": 58760000,
+          "score2Label": "Doanh số quý"
+        },
+        {
+          "id": "12008",
+          "name": "Thạch Thị Đào Liên",
+          "highlight": false,
+          "tier": "",
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số HV tuyển sinh",
+              "value": "8"
+            },
+            {
+              "label": "Doanh số quý",
+              "value": "58.207.000"
+            },
+            {
+              "label": "Team",
+              "value": "10899"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 8,
+          "scoreLabel": "Số HV tuyển sinh",
+          "score2": 58207000,
+          "score2Label": "Doanh số quý"
+        },
+        {
+          "id": "11614",
+          "name": "Đinh Thị Hoa Sen",
+          "highlight": false,
+          "tier": "",
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số HV tuyển sinh",
+              "value": "12"
+            },
+            {
+              "label": "Doanh số quý",
+              "value": "56.380.360"
+            },
+            {
+              "label": "Team",
+              "value": "10899"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 12,
+          "scoreLabel": "Số HV tuyển sinh",
+          "score2": 56380360,
+          "score2Label": "Doanh số quý"
+        },
+        {
+          "id": "9146",
+          "name": "Nguyễn Thị Thuận",
+          "highlight": false,
+          "tier": "",
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số HV tuyển sinh",
+              "value": "8"
+            },
+            {
+              "label": "Doanh số quý",
+              "value": "54.169.000"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 8,
+          "scoreLabel": "Số HV tuyển sinh",
+          "score2": 54169000,
+          "score2Label": "Doanh số quý"
+        },
+        {
+          "id": "14875",
+          "name": "Nguyễn Giang",
+          "highlight": false,
+          "tier": "",
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số HV tuyển sinh",
+              "value": "8"
+            },
+            {
+              "label": "Doanh số quý",
+              "value": "51.397.400"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 8,
+          "scoreLabel": "Số HV tuyển sinh",
+          "score2": 51397400,
+          "score2Label": "Doanh số quý"
+        },
+        {
+          "id": "16050",
+          "name": "Phạm Vang",
+          "highlight": false,
+          "tier": "",
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số HV tuyển sinh",
+              "value": "25"
+            },
+            {
+              "label": "Doanh số quý",
+              "value": "48.975.000"
+            },
+            {
+              "label": "Team",
+              "value": "10899"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 25,
+          "scoreLabel": "Số HV tuyển sinh",
+          "score2": 48975000,
+          "score2Label": "Doanh số quý"
+        },
+        {
+          "id": "14202",
+          "name": "Nguyễn Thị Trâm Anh",
+          "highlight": false,
+          "tier": "",
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số HV tuyển sinh",
+              "value": "8"
+            },
+            {
+              "label": "Doanh số quý",
+              "value": "40.810.000"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 8,
+          "scoreLabel": "Số HV tuyển sinh",
+          "score2": 40810000,
+          "score2Label": "Doanh số quý"
+        },
+        {
+          "id": "12676",
+          "name": "ĐÀO THỊ PHƯƠNG LIÊN",
+          "highlight": false,
+          "tier": "",
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số HV tuyển sinh",
+              "value": "11"
+            },
+            {
+              "label": "Doanh số quý",
+              "value": "36.048.000"
+            },
+            {
+              "label": "Team",
+              "value": "10899"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 11,
+          "scoreLabel": "Số HV tuyển sinh",
+          "score2": 36048000,
+          "score2Label": "Doanh số quý"
+        },
+        {
+          "id": "14298",
+          "name": "Nguyễn Thị Loan",
+          "highlight": false,
+          "tier": "",
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số HV tuyển sinh",
+              "value": "8"
+            },
+            {
+              "label": "Doanh số quý",
+              "value": "29.556.000"
+            },
+            {
+              "label": "Team",
+              "value": "10899"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 8,
+          "scoreLabel": "Số HV tuyển sinh",
+          "score2": 29556000,
+          "score2Label": "Doanh số quý"
+        },
+        {
+          "id": "11788",
+          "name": "Đinh Thị Hoài Oanh",
+          "highlight": false,
+          "tier": "",
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số HV tuyển sinh",
+              "value": "8"
+            },
+            {
+              "label": "Doanh số quý",
+              "value": "27.558.000"
+            },
+            {
+              "label": "Team",
+              "value": "9769"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 8,
+          "scoreLabel": "Số HV tuyển sinh",
+          "score2": 27558000,
+          "score2Label": "Doanh số quý"
+        },
+        {
+          "id": "13853",
+          "name": "Hoàng Minh Nguyệt",
+          "highlight": false,
+          "tier": "",
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số HV tuyển sinh",
+              "value": "8"
+            },
+            {
+              "label": "Doanh số quý",
+              "value": "24.296.000"
+            },
+            {
+              "label": "Team",
+              "value": "10899"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 8,
+          "scoreLabel": "Số HV tuyển sinh",
+          "score2": 24296000,
+          "score2Label": "Doanh số quý"
         }
       ],
       "hasMultipleScores": true,
@@ -7304,7 +5547,7 @@
     },
     {
       "categoryId": "cat_q4_qltd",
-      "categoryName": "4. QUẢN LÝ TUYỂN DỤNG XUẤT SẮC QUÝ IV",
+      "categoryName": "3. QUẢN LÝ TUYỂN DỤNG XUẤT SẮC QUÝ IV",
       "topRankers": [],
       "otherRankers": [
         {
@@ -8018,7 +6261,7 @@
     },
     {
       "categoryId": "cat_q4_qltb_1",
-      "categoryName": "5.1. QUẢN LÝ TIÊU BIỂU QUÝ IV - Cấp Trưởng Nhóm",
+      "categoryName": "4.1. QUẢN LÝ TIÊU BIỂU QUÝ IV - Cấp Trưởng Nhóm",
       "topRankers": [],
       "otherRankers": [
         {
@@ -8177,7 +6420,7 @@
     },
     {
       "categoryId": "cat_q4_qltb_2",
-      "categoryName": "5.2. QUẢN LÝ TIÊU BIỂU QUÝ IV - Cấp Trưởng Nhóm cấp cao",
+      "categoryName": "4.2. QUẢN LÝ TIÊU BIỂU QUÝ IV - Cấp Trưởng Nhóm cấp cao",
       "topRankers": [],
       "otherRankers": [
         {
@@ -8336,7 +6579,7 @@
     },
     {
       "categoryId": "cat_q4_qltb_3",
-      "categoryName": "5.3. QUẢN LÝ TIÊU BIỂU QUÝ IV - Cấp Trưởng Phòng",
+      "categoryName": "4.3. QUẢN LÝ TIÊU BIỂU QUÝ IV - Cấp Trưởng Phòng",
       "topRankers": [],
       "otherRankers": [
         {
@@ -8495,7 +6738,7 @@
     },
     {
       "categoryId": "cat_q4_qltb_4",
-      "categoryName": "5.4. QUẢN LÝ TIÊU BIỂU QUÝ IV - Cấp Trưởng Phòng cấp cao",
+      "categoryName": "4.4. QUẢN LÝ TIÊU BIỂU QUÝ IV - Cấp Trưởng Phòng cấp cao",
       "topRankers": [],
       "otherRankers": [
         {
@@ -8654,7 +6897,7 @@
     },
     {
       "categoryId": "cat_q4_qltb_5",
-      "categoryName": "5.5. QUẢN LÝ TIÊU BIỂU QUÝ IV - Cấp GĐ Khu vực",
+      "categoryName": "4.5. QUẢN LÝ TIÊU BIỂU QUÝ IV - Cấp GĐ Khu vực",
       "topRankers": [],
       "otherRankers": [
         {
@@ -8784,7 +7027,7 @@
     },
     {
       "categoryId": "cat_q4_qltb_6",
-      "categoryName": "5.6. QUẢN LÝ TIÊU BIỂU QUÝ IV - Cấp GĐ Khu vực cấp cao",
+      "categoryName": "4.6. QUẢN LÝ TIÊU BIỂU QUÝ IV - Cấp GĐ Khu vực cấp cao",
       "topRankers": [],
       "otherRankers": [
         {
@@ -8856,7 +7099,8 @@
     },
     {
       "categoryId": "cat_q4_buttoc",
-      "categoryName": "6. ĐẠI SỨ BỨT TỐC THÁNG 12",
+      "categoryName": "5. ĐẠI SỨ BỨT TỐC THÁNG 12",
+      "goal": 75000000,
       "topRankers": [],
       "otherRankers": [
         {

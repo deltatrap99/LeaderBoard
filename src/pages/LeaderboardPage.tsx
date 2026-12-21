@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react';
 import { Layout } from '../components/Layout';
 import { TabsNav } from '../components/TabsNav';
 import { LeaderboardCard } from '../components/LeaderboardCard';
+import { RaceTrackCard } from '../components/RaceTrackCard';
 import { fetchLeaderboardData } from '../data/liveData';
 import type { LeaderboardData } from '../data/liveData';
 import { useSiteSettings } from '../hooks/useSiteSettings';
@@ -177,7 +178,9 @@ export function LeaderboardPage() {
         </div>
 
         {currentData.map((category, index) => (
-          <LeaderboardCard key={category.categoryId} data={category} index={index} theme={theme} lastUpdated={lastUpdated} />
+          category.categoryId === 'cat_q4_buttoc'
+            ? <RaceTrackCard key={category.categoryId} data={category} index={index} lastUpdated={lastUpdated} />
+            : <LeaderboardCard key={category.categoryId} data={category} index={index} theme={theme} lastUpdated={lastUpdated} />
         ))}
 
         {currentData.length === 0 && (

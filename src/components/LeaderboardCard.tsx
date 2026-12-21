@@ -1,6 +1,6 @@
 import type { CategoryResult } from '../data/liveData';
 import { Podium } from './Podium';
-import { Trophy, Clock } from 'lucide-react';
+import { Trophy, Clock, Crown, Medal } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { useFestive } from '../hooks/useFestive';
 import { SnowCap } from './SnowCap';
@@ -80,6 +80,8 @@ export function LeaderboardCard({ data, index, theme = 'blue', lastUpdated }: { 
   const isManager = data.categoryName.toLowerCase().includes('tiêu biểu');
   const isNewAmbassador = data.categoryName.toLowerCase().includes('đại sứ mới');
   const isKyII = data.categoryName.includes('KỲ II');
+  // Hạng mục Vàng (EGC + EGC mở rộng gộp): người đủ điều kiện được làm nổi bật mạnh hơn
+  const isGold = data.categoryId === 'cat_q4_vang';
   let badgeText = 'ĐẠT ĐIỀU KIỆN';
   let showBadge = true;
   if (isManager) badgeText = 'ĐẠT CHỈ TIÊU';
@@ -244,7 +246,13 @@ export function LeaderboardCard({ data, index, theme = 'blue', lastUpdated }: { 
                     animate={{ opacity: 1, x: 0 }}
                     transition={{ delay: 0.3 + i * 0.03 }}
                     className={`group transition-all duration-300 cursor-pointer ${
-                      isEligible 
+                      isGold && isEligible
+                        ? (isBlue
+                            ? 'bg-gradient-to-r from-amber-100 via-yellow-50 to-amber-50/30 shadow-[inset_4px_0_0_0_#f59e0b] hover:from-amber-200/80'
+                            : 'bg-gradient-to-r from-amber-500/25 via-amber-400/10 to-transparent shadow-[inset_4px_0_0_0_#fbbf24] hover:from-amber-500/35')
+                        : isGold
+                          ? (isBlue ? 'opacity-70 hover:opacity-100 hover:bg-blue-50/60' : 'opacity-60 hover:opacity-100 hover:bg-white/[0.04]')
+                        : isEligible 
                         ? (isBlue ? 'bg-gradient-to-r from-amber-50/80 to-transparent hover:from-amber-100/80' : 'bg-gradient-to-r from-amber-500/10 to-transparent hover:from-amber-500/20')
                         : (isBlue ? 'hover:bg-blue-50/60' : 'hover:bg-white/[0.04]')
                     }`}
@@ -275,7 +283,12 @@ export function LeaderboardCard({ data, index, theme = 'blue', lastUpdated }: { 
                             isEligible
                               ? (isBlue ? 'text-amber-800 group-hover:text-amber-950' : 'text-amber-400 group-hover:text-amber-300')
                               : (isBlue ? 'text-slate-700 group-hover:text-slate-900' : 'text-white/80 group-hover:text-white')
-                          }`}>{ranker.name}</p>
+                          }`}>
+                            {isGold && isEligible && (
+                              <Crown className={`inline-block w-3.5 h-3.5 sm:w-4 sm:h-4 mr-1 -mt-0.5 ${isBlue ? 'text-amber-500' : 'text-amber-400'}`} fill="currentColor" />
+                            )}
+                            {ranker.name}
+                          </p>
                           {rankerShowBadge && !hasStatusColumn && (
                             <div className={`hidden sm:flex items-center mt-0.5 px-1.5 py-0.5 rounded border w-fit transition-colors ${
                               isEligible 
@@ -308,6 +321,20 @@ export function LeaderboardCard({ data, index, theme = 'blue', lastUpdated }: { 
                     {ranker.columns && ranker.columns.length > 0 ? (
                       ranker.columns.map((col, idx) => (
                         <td key={idx} className="px-0.5 sm:px-4 py-2 sm:py-3.5 text-right">
+                          {isGold && col.label.toLowerCase().includes('trạng thái') ? (
+                            ranker.tier ? (
+                              <span className={`inline-flex items-center gap-1 px-2 sm:px-3 py-1 rounded-full text-[9px] sm:text-[11px] font-black uppercase tracking-wide border ${
+                                ranker.tier === 'egc'
+                                  ? 'bg-gradient-to-r from-amber-400 to-yellow-300 text-amber-950 border-amber-300 shadow-[0_0_14px_rgba(251,191,36,0.55)]'
+                                  : 'bg-gradient-to-r from-emerald-500 to-teal-400 text-white border-emerald-300 shadow-[0_0_14px_rgba(16,185,129,0.45)]'
+                              }`}>
+                                <Medal className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
+                                {col.value}
+                              </span>
+                            ) : (
+                              <span className={`text-[10px] sm:text-xs italic ${isBlue ? 'text-slate-400' : 'text-white/35'}`}>{col.value}</span>
+                            )
+                          ) : (
                           <span className={`font-bold tracking-tight text-[11px] sm:text-[14px] ${
                             isEligible
                               ? (isBlue ? (idx === 0 ? 'text-[#1B3A7A]' : 'text-emerald-600') : (idx === 0 ? 'text-amber-400' : 'text-emerald-400'))
@@ -315,6 +342,7 @@ export function LeaderboardCard({ data, index, theme = 'blue', lastUpdated }: { 
                           }`}>
                             {col.value}
                           </span>
+                          )}
                         </td>
                       ))
                     ) : data.hasMultipleScores ? (
