@@ -350,41 +350,39 @@ function parseQuarterData(q3: string[][]) {
     });
   }
 
-  // 2. Đại sứ Vàng (EGC) Quý IV = EGC + EGC mở rộng gộp một hạng mục.
-  // Cùng một người có thể có mặt ở cả hai danh sách: lấy số liệu đầy đủ từ danh sách EGC,
-  // đạt ở danh sách nào thì gắn nhãn danh sách đó (ưu tiên EGC).
-  if (sec.vang || sec.vangMR) {
-    const egc = sec.vang ? parseGoldRaw(sec.vang.start, sec.vang.end) : [];
-    const mr = sec.vangMR ? parseGoldRaw(sec.vangMR.start, sec.vangMR.end) : [];
-    const merged = new Map<string, any>();
-    for (const e of egc) merged.set(e.id, { ...e, tier: e.elig ? 'egc' : '' });
-    for (const m of mr) {
-      const cur = merged.get(m.id);
-      if (!cur) merged.set(m.id, { ...m, tier: m.elig ? 'egc_mr' : '' });
-      else if (!cur.elig && m.elig) merged.set(m.id, { ...cur, elig: true, tier: 'egc_mr' });
-    }
-    const tierText = (t: string) => t === 'egc' ? 'Đạt EGC' : t === 'egc_mr' ? 'Đạt EGC mở rộng' : 'Chưa đủ điều kiện';
-    const tierOrder = (t: string) => t === 'egc' ? 0 : t === 'egc_mr' ? 1 : 2;
-    const all = [...merged.values()].sort((x, y) =>
-      tierOrder(x.tier) - tierOrder(y.tier) || parseNum(y.ds) - parseNum(x.ds));
+  // 2. Đại sứ Vàng (EGC) Quý IV và EGC mở rộng: hai danh sách độc lập trong sheet,
+  // tách thành hai hạng mục. EGC mở rộng hiển thị ở tab Challenge (xem handler).
+  function buildGold(
+    start: number, end: number, tier: 'egc' | 'egc_mr', id: string, name: string, subtitle: string,
+  ) {
+    const tierText = (e: { elig: boolean }) => e.elig ? (tier === 'egc' ? 'Đạt EGC' : 'Đạt EGC mở rộng') : 'Chưa đủ điều kiện';
+    const all = parseGoldRaw(start, end).sort((x, y) =>
+      Number(y.elig) - Number(x.elig) || parseNum(y.ds) - parseNum(x.ds));
     const rankers = all.map(e => ({
       id: e.id, name: e.name,
-      highlight: e.elig, tier: e.tier,
+      highlight: e.elig, tier: e.elig ? tier : '',
       status: e.elig ? 'đủ điều kiện xét giải' : 'chưa đủ điều kiện',
       columns: [
         { label: 'Số HV tuyển sinh', value: e.hv }, { label: 'Doanh số quý', value: e.ds },
-        { label: 'Team', value: e.team }, { label: 'Trạng thái điều kiện', value: tierText(e.tier) },
+        { label: 'Team', value: e.team }, { label: 'Trạng thái điều kiện', value: tierText(e) },
       ],
       score: parseNum(e.hv), scoreLabel: 'Số HV tuyển sinh',
       score2: parseNum(e.ds), score2Label: 'Doanh số quý',
     }));
     categories.push({
-      categoryId: 'cat_q4_vang', categoryName: '2. ĐẠI SỨ VÀNG (EGC) QUÝ IV',
-      categorySubtitle: 'EGC: từ 25 HV tuyển sinh & doanh số từ 200 triệu · EGC mở rộng: doanh số từ 250 triệu, không yêu cầu tuyển sinh',
+      categoryId: id, categoryName: name, categorySubtitle: subtitle,
       topRankers: [],
       otherRankers: rankers,
       hasMultipleScores: true, scoreLabels: ['Số HV tuyển sinh', 'Doanh số quý', 'Team', 'Trạng thái điều kiện']
     });
+  }
+  if (sec.vang) {
+    buildGold(sec.vang.start, sec.vang.end, 'egc', 'cat_q4_vang', '2. ĐẠI SỨ VÀNG (EGC) QUÝ IV',
+      'EGC: từ 25 HV tuyển sinh & doanh số từ 200 triệu');
+  }
+  if (sec.vangMR) {
+    buildGold(sec.vangMR.start, sec.vangMR.end, 'egc_mr', 'cat_q4_egc_mr', '6. ĐẠI SỨ VÀNG MỞ RỘNG (EGC MỞ RỘNG) QUÝ IV',
+      'EGC mở rộng: doanh số từ 250 triệu, không yêu cầu tuyển sinh');
   }
 
   // 4. QL Tuyển dụng Quý IV
@@ -623,9 +621,11 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     if (challengeMonthCategory) {
       challengeCategories.push(challengeMonthCategory);
     }
-    // Đại sứ bứt tốc nằm ở sheet Quý nhưng hiển thị ở tab Challenge
-    const buttocIdx = quarterCategories.findIndex((c: any) => c.categoryId === 'cat_q4_buttoc');
-    if (buttocIdx >= 0) challengeCategories.push(...quarterCategories.splice(buttocIdx, 1));
+    // Đại sứ bứt tốc và EGC mở rộng nằm ở sheet Quý nhưng hiển thị ở tab Challenge
+    for (const id of ['cat_q4_buttoc', 'cat_q4_egc_mr']) {
+      const idx = quarterCategories.findIndex((c: any) => c.categoryId === id);
+      if (idx >= 0) challengeCategories.push(...quarterCategories.splice(idx, 1));
+    }
 
     const data = {
       month: monthCategories,

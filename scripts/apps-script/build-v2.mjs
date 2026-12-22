@@ -63,9 +63,11 @@ function buildLeaderboardJson() {
   var quarterCategories = parseQuarterData(quarterRows);
   var challengeCategories = [];
   if (m.challengeMonthCategory) challengeCategories.push(m.challengeMonthCategory);
-  // Đại sứ bứt tốc nằm ở sheet Quý nhưng hiển thị ở tab Challenge
-  var buttocIdx = quarterCategories.findIndex(function (c) { return c.categoryId === 'cat_q4_buttoc'; });
-  if (buttocIdx >= 0) challengeCategories.push(quarterCategories.splice(buttocIdx, 1)[0]);
+  // Đại sứ bứt tốc và EGC mở rộng nằm ở sheet Quý nhưng hiển thị ở tab Challenge
+  ['cat_q4_buttoc', 'cat_q4_egc_mr'].forEach(function (id) {
+    var idx = quarterCategories.findIndex(function (c) { return c.categoryId === id; });
+    if (idx >= 0) challengeCategories.push(quarterCategories.splice(idx, 1)[0]);
+  });
   return {
     month: m.categories,
     quarter: quarterCategories,

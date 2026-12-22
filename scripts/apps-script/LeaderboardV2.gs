@@ -33,9 +33,11 @@ function buildLeaderboardJson() {
   var quarterCategories = parseQuarterData(quarterRows);
   var challengeCategories = [];
   if (m.challengeMonthCategory) challengeCategories.push(m.challengeMonthCategory);
-  // Đại sứ bứt tốc nằm ở sheet Quý nhưng hiển thị ở tab Challenge
-  var buttocIdx = quarterCategories.findIndex(function (c) { return c.categoryId === 'cat_q4_buttoc'; });
-  if (buttocIdx >= 0) challengeCategories.push(quarterCategories.splice(buttocIdx, 1)[0]);
+  // Đại sứ bứt tốc và EGC mở rộng nằm ở sheet Quý nhưng hiển thị ở tab Challenge
+  ['cat_q4_buttoc', 'cat_q4_egc_mr'].forEach(function (id) {
+    var idx = quarterCategories.findIndex(function (c) { return c.categoryId === id; });
+    if (idx >= 0) challengeCategories.push(quarterCategories.splice(idx, 1)[0]);
+  });
   return {
     month: m.categories,
     quarter: quarterCategories,
@@ -399,30 +401,20 @@ function parseQuarterData(q3) {
       isUpdating: rankers.length === 0
     });
   }
-  if (sec.vang || sec.vangMR) {
-    const egc = sec.vang ? parseGoldRaw(sec.vang.start, sec.vang.end) : [];
-    const mr = sec.vangMR ? parseGoldRaw(sec.vangMR.start, sec.vangMR.end) : [];
-    const merged = /* @__PURE__ */ new Map();
-    for (const e of egc) merged.set(e.id, { ...e, tier: e.elig ? "egc" : "" });
-    for (const m of mr) {
-      const cur = merged.get(m.id);
-      if (!cur) merged.set(m.id, { ...m, tier: m.elig ? "egc_mr" : "" });
-      else if (!cur.elig && m.elig) merged.set(m.id, { ...cur, elig: true, tier: "egc_mr" });
-    }
-    const tierText = (t) => t === "egc" ? "\u0110\u1EA1t EGC" : t === "egc_mr" ? "\u0110\u1EA1t EGC m\u1EDF r\u1ED9ng" : "Ch\u01B0a \u0111\u1EE7 \u0111i\u1EC1u ki\u1EC7n";
-    const tierOrder = (t) => t === "egc" ? 0 : t === "egc_mr" ? 1 : 2;
-    const all = [...merged.values()].sort((x, y) => tierOrder(x.tier) - tierOrder(y.tier) || parseNum(y.ds) - parseNum(x.ds));
+  function buildGold(start, end, tier, id, name, subtitle) {
+    const tierText = (e) => e.elig ? tier === "egc" ? "\u0110\u1EA1t EGC" : "\u0110\u1EA1t EGC m\u1EDF r\u1ED9ng" : "Ch\u01B0a \u0111\u1EE7 \u0111i\u1EC1u ki\u1EC7n";
+    const all = parseGoldRaw(start, end).sort((x, y) => Number(y.elig) - Number(x.elig) || parseNum(y.ds) - parseNum(x.ds));
     const rankers = all.map((e) => ({
       id: e.id,
       name: e.name,
       highlight: e.elig,
-      tier: e.tier,
+      tier: e.elig ? tier : "",
       status: e.elig ? "\u0111\u1EE7 \u0111i\u1EC1u ki\u1EC7n x\xE9t gi\u1EA3i" : "ch\u01B0a \u0111\u1EE7 \u0111i\u1EC1u ki\u1EC7n",
       columns: [
         { label: "S\u1ED1 HV tuy\u1EC3n sinh", value: e.hv },
         { label: "Doanh s\u1ED1 qu\xFD", value: e.ds },
         { label: "Team", value: e.team },
-        { label: "Tr\u1EA1ng th\xE1i \u0111i\u1EC1u ki\u1EC7n", value: tierText(e.tier) }
+        { label: "Tr\u1EA1ng th\xE1i \u0111i\u1EC1u ki\u1EC7n", value: tierText(e) }
       ],
       score: parseNum(e.hv),
       scoreLabel: "S\u1ED1 HV tuy\u1EC3n sinh",
@@ -430,14 +422,34 @@ function parseQuarterData(q3) {
       score2Label: "Doanh s\u1ED1 qu\xFD"
     }));
     categories.push({
-      categoryId: "cat_q4_vang",
-      categoryName: "2. \u0110\u1EA0I S\u1EE8 V\xC0NG (EGC) QU\xDD IV",
-      categorySubtitle: "EGC: t\u1EEB 25 HV tuy\u1EC3n sinh & doanh s\u1ED1 t\u1EEB 200 tri\u1EC7u \xB7 EGC m\u1EDF r\u1ED9ng: doanh s\u1ED1 t\u1EEB 250 tri\u1EC7u, kh\xF4ng y\xEAu c\u1EA7u tuy\u1EC3n sinh",
+      categoryId: id,
+      categoryName: name,
+      categorySubtitle: subtitle,
       topRankers: [],
       otherRankers: rankers,
       hasMultipleScores: true,
       scoreLabels: ["S\u1ED1 HV tuy\u1EC3n sinh", "Doanh s\u1ED1 qu\xFD", "Team", "Tr\u1EA1ng th\xE1i \u0111i\u1EC1u ki\u1EC7n"]
     });
+  }
+  if (sec.vang) {
+    buildGold(
+      sec.vang.start,
+      sec.vang.end,
+      "egc",
+      "cat_q4_vang",
+      "2. \u0110\u1EA0I S\u1EE8 V\xC0NG (EGC) QU\xDD IV",
+      "EGC: t\u1EEB 25 HV tuy\u1EC3n sinh & doanh s\u1ED1 t\u1EEB 200 tri\u1EC7u"
+    );
+  }
+  if (sec.vangMR) {
+    buildGold(
+      sec.vangMR.start,
+      sec.vangMR.end,
+      "egc_mr",
+      "cat_q4_egc_mr",
+      "6. \u0110\u1EA0I S\u1EE8 V\xC0NG M\u1EDE R\u1ED8NG (EGC M\u1EDE R\u1ED8NG) QU\xDD IV",
+      "EGC m\u1EDF r\u1ED9ng: doanh s\u1ED1 t\u1EEB 250 tri\u1EC7u, kh\xF4ng y\xEAu c\u1EA7u tuy\u1EC3n sinh"
+    );
   }
   if (sec.qltd) {
     const { start, end } = sec.qltd;

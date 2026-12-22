@@ -81,7 +81,7 @@ export function LeaderboardCard({ data, index, theme = 'blue', lastUpdated }: { 
   const isNewAmbassador = data.categoryName.toLowerCase().includes('đại sứ mới');
   const isKyII = data.categoryName.includes('KỲ II');
   // Hạng mục Vàng (EGC + EGC mở rộng gộp): người đủ điều kiện được làm nổi bật mạnh hơn
-  const isGold = data.categoryId === 'cat_q4_vang';
+  const isGold = data.categoryId === 'cat_q4_vang' || data.categoryId === 'cat_q4_egc_mr';
   let badgeText = 'ĐẠT ĐIỀU KIỆN';
   let showBadge = true;
   if (isManager) badgeText = 'ĐẠT CHỈ TIÊU';
