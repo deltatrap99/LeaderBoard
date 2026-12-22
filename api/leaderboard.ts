@@ -623,6 +623,9 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     if (challengeMonthCategory) {
       challengeCategories.push(challengeMonthCategory);
     }
+    // Đại sứ bứt tốc nằm ở sheet Quý nhưng hiển thị ở tab Challenge
+    const buttocIdx = quarterCategories.findIndex((c: any) => c.categoryId === 'cat_q4_buttoc');
+    if (buttocIdx >= 0) challengeCategories.push(...quarterCategories.splice(buttocIdx, 1));
 
     const data = {
       month: monthCategories,
