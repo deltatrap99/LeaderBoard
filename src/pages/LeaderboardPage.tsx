@@ -3,11 +3,12 @@ import { Layout } from '../components/Layout';
 import { TabsNav } from '../components/TabsNav';
 import { LeaderboardCard } from '../components/LeaderboardCard';
 import { RaceTrackCard } from '../components/RaceTrackCard';
+import { ExportDialog } from '../components/ExportDialog';
 import { fetchLeaderboardData } from '../data/liveData';
 import type { LeaderboardData } from '../data/liveData';
 import { useSiteSettings } from '../hooks/useSiteSettings';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Star, Users, Trophy, TrendingUp, Info, CheckCircle, AlertTriangle } from 'lucide-react';
+import { Star, Users, Trophy, TrendingUp, Info, CheckCircle, AlertTriangle, ImageDown } from 'lucide-react';
 
 export type TabType = 'month' | 'quarter' | 'semester' | 'challenge';
 
@@ -18,6 +19,7 @@ export function LeaderboardPage() {
   const [loading, setLoading] = useState(true);
   const [theme, setTheme] = useState<'blue' | 'dark'>(settings.defaultTheme || 'blue');
   const [lastUpdated, setLastUpdated] = useState<Date | null>(null);
+  const [exportOpen, setExportOpen] = useState(false);
 
   // Sync default tab/theme khi settings thay đổi
   useEffect(() => {
@@ -177,6 +179,22 @@ export function LeaderboardPage() {
           <span>Dữ liệu được cập nhật tự động 30 phút/ lần. Vui lòng tải lại trang (F5) để xem kết quả mới nhất!</span>
         </div>
 
+        {data && (
+          <div className="flex justify-end -mt-2">
+            <button
+              onClick={() => setExportOpen(true)}
+              className={`inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-bold border transition-colors ${
+                isBlue
+                  ? 'bg-white border-slate-200 text-slate-700 hover:bg-slate-50 shadow-sm'
+                  : 'bg-white/5 border-white/15 text-white/85 hover:bg-white/10'
+              }`}
+            >
+              <ImageDown size={16} />
+              Xuất ảnh truyền thông
+            </button>
+          </div>
+        )}
+
         {currentData.map((category, index) => (
           category.categoryId === 'cat_q4_buttoc'
             ? <RaceTrackCard key={category.categoryId} data={category} index={index} lastUpdated={lastUpdated} />
@@ -215,16 +233,27 @@ export function LeaderboardPage() {
   );
 
   return (
-    <Layout
-      theme={theme}
-      onToggleTheme={() => setTheme(t => t === 'blue' ? 'dark' : 'blue')}
-      heroContent={heroContent}
-      bodyContent={bodyContent}
-      footerText={settings.footerText}
-      footerLinks={settings.footerLinks}
-      headerTagline={settings.headerTagline}
-      headerCtaText={settings.headerCtaText}
-      headerCtaUrl={settings.headerCtaUrl}
-    />
+    <>
+      <Layout
+        theme={theme}
+        onToggleTheme={() => setTheme(t => t === 'blue' ? 'dark' : 'blue')}
+        heroContent={heroContent}
+        bodyContent={bodyContent}
+        footerText={settings.footerText}
+        footerLinks={settings.footerLinks}
+        headerTagline={settings.headerTagline}
+        headerCtaText={settings.headerCtaText}
+        headerCtaUrl={settings.headerCtaUrl}
+      />
+      {exportOpen && data && (
+        <ExportDialog
+          data={data}
+          activeTab={activeTab}
+          tabLabels={settings.tabLabels}
+          lastUpdated={lastUpdated}
+          onClose={() => setExportOpen(false)}
+        />
+      )}
+    </>
   );
 }

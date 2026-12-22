@@ -1,6 +1,5 @@
 @import "tailwindcss";
 @plugin "@tailwindcss/typography";
-@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800;900&family=Nunito+Sans:opsz,wght@6..12,700;6..12,800;6..12,900&display=swap');
 
 @theme {
   --color-ge-navy: #1B3A7A;
@@ -112,4 +111,38 @@
 .race-streak { animation: speedStreak 0.8s linear infinite; }
 @media (prefers-reduced-motion: reduce) {
   .race-road, .race-car, .race-finish-glow, .race-streak { animation: none; }
+}
+
+/* ===== Đường đua (Đại sứ bứt tốc) ===== */
+.font-race { font-family: "Barlow Condensed", "Be Vietnam Pro", sans-serif; font-style: italic; font-weight: 800; letter-spacing: 0.01em; }
+/* sợi carbon làm nền */
+.race-carbon {
+  background-color: #0a0d14;
+  background-image:
+    linear-gradient(45deg, rgba(255,255,255,0.035) 25%, transparent 25%, transparent 75%, rgba(255,255,255,0.035) 75%),
+    linear-gradient(45deg, rgba(255,255,255,0.035) 25%, transparent 25%, transparent 75%, rgba(255,255,255,0.035) 75%);
+  background-size: 8px 8px;
+  background-position: 0 0, 4px 4px;
+}
+/* gờ giảm tốc đỏ-trắng ở mép đường */
+.race-curb {
+  height: 5px;
+  background-image: repeating-linear-gradient(90deg, #e10600 0 14px, #f5f5f5 14px 28px);
+}
+/* đèn xuất phát: tắt đèn là chạy */
+@keyframes lightsOut {
+  0%, 12% { background: #3a0a0a; box-shadow: none; }
+  16%, 70% { background: #ff2a1a; box-shadow: 0 0 10px 2px rgba(255, 42, 26, 0.85); }
+  78%, 100% { background: #3a0a0a; box-shadow: none; }
+}
+.race-light { animation: lightsOut 2.6s ease-in-out 1 both; }
+/* ánh sáng quét qua làn của Quán quân */
+@keyframes laneShine {
+  from { transform: translateX(-120%) skewX(-18deg); }
+  to { transform: translateX(320%) skewX(-18deg); }
+}
+.race-shine { animation: laneShine 3.2s ease-in-out 1.4s infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .race-light { animation: none; background: #ff2a1a; }
+  .race-shine { animation: none; opacity: 0; }
 }
