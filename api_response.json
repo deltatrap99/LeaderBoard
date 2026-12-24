@@ -835,6 +835,20 @@
           "scoreLabel": "Doanh số cá nhân"
         },
         {
+          "id": "13717",
+          "name": "Phạm Thị Minh",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "47.810.000"
+            }
+          ],
+          "score": 47810000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
           "id": "9960",
           "name": "Đường Thị Thương",
           "highlight": false,
@@ -986,20 +1000,6 @@
             }
           ],
           "score": 39200000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "13717",
-          "name": "Phạm Thị Minh",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "37.100.000"
-            }
-          ],
-          "score": 37100000,
           "scoreLabel": "Doanh số cá nhân"
         },
         {
@@ -2301,6 +2301,31 @@
           "score2Label": "Số đại sứ mới active trong đội ngũ"
         },
         {
+          "id": "11126",
+          "name": "Thái Vui",
+          "region": "Cấp Phòng",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Cấp bậc",
+              "value": "Trưởng phòng cấp cao"
+            },
+            {
+              "label": "Thực đạt mục tiêu cam kết",
+              "value": "28,68%"
+            },
+            {
+              "label": "Số đại sứ mới active trong đội ngũ",
+              "value": "4"
+            }
+          ],
+          "score": 28.68,
+          "scoreLabel": "Thực đạt mục tiêu cam kết",
+          "score2": 4,
+          "score2Label": "Số đại sứ mới active trong đội ngũ"
+        },
+        {
           "id": "3289",
           "name": "Nguyễn Thị Thu Hà",
           "region": "Cấp Phòng",
@@ -2323,31 +2348,6 @@
           "score": 28,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 0,
-          "score2Label": "Số đại sứ mới active trong đội ngũ"
-        },
-        {
-          "id": "11126",
-          "name": "Thái Vui",
-          "region": "Cấp Phòng",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Cấp bậc",
-              "value": "Trưởng phòng cấp cao"
-            },
-            {
-              "label": "Thực đạt mục tiêu cam kết",
-              "value": "27,82%"
-            },
-            {
-              "label": "Số đại sứ mới active trong đội ngũ",
-              "value": "4"
-            }
-          ],
-          "score": 27.82,
-          "scoreLabel": "Thực đạt mục tiêu cam kết",
-          "score2": 4,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
         },
         {
@@ -2513,14 +2513,14 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "21,72%"
+              "value": "21,83%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "8"
             }
           ],
-          "score": 21.72,
+          "score": 21.83,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 8,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -2538,14 +2538,14 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "18,43%"
+              "value": "18,65%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "7"
             }
           ],
-          "score": 18.43,
+          "score": 18.65,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 7,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -3580,6 +3580,35 @@
           "score2Label": "Doanh số quý"
         },
         {
+          "id": "13717",
+          "name": "Phạm Thị Minh",
+          "highlight": false,
+          "tier": "",
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số HV tuyển sinh",
+              "value": "13"
+            },
+            {
+              "label": "Doanh số quý",
+              "value": "168.266.000"
+            },
+            {
+              "label": "Team",
+              "value": "10899"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 13,
+          "scoreLabel": "Số HV tuyển sinh",
+          "score2": 168266000,
+          "score2Label": "Doanh số quý"
+        },
+        {
           "id": "14183",
           "name": "Nguyễn Minh",
           "highlight": false,
@@ -3635,35 +3664,6 @@
           "score": 21,
           "scoreLabel": "Số HV tuyển sinh",
           "score2": 165871040,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "13717",
-          "name": "Phạm Thị Minh",
-          "highlight": false,
-          "tier": "",
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "12"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "157.556.000"
-            },
-            {
-              "label": "Team",
-              "value": "10899"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 12,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 157556000,
           "score2Label": "Doanh số quý"
         },
         {
@@ -6392,7 +6392,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "59,15%"
+              "value": "59,34%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -6403,7 +6403,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 59.15,
+          "score": 59.34,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 12,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -6580,7 +6580,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "37,64%"
+              "value": "37,69%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -6591,7 +6591,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 37.64,
+          "score": 37.69,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 17,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -6681,7 +6681,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "37,73%"
+              "value": "37,76%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -6692,7 +6692,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 37.73,
+          "score": 37.76,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 24,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -7880,6 +7880,28 @@
           "scoreLabel": "Doanh thu tháng 12"
         },
         {
+          "id": "13717",
+          "name": "Phạm Thị Minh",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh thu tháng 12",
+              "value": "47.810.000"
+            },
+            {
+              "label": "Team",
+              "value": "10899"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 47810000,
+          "scoreLabel": "Doanh thu tháng 12"
+        },
+        {
           "id": "9960",
           "name": "Đường Thị Thương",
           "highlight": false,
@@ -8075,28 +8097,6 @@
             }
           ],
           "score": 39200000,
-          "scoreLabel": "Doanh thu tháng 12"
-        },
-        {
-          "id": "13717",
-          "name": "Phạm Thị Minh",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh thu tháng 12",
-              "value": "37.100.000"
-            },
-            {
-              "label": "Team",
-              "value": "10899"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 37100000,
           "scoreLabel": "Doanh thu tháng 12"
         },
         {
@@ -8876,6 +8876,35 @@
           "score2Label": "Doanh số quý"
         },
         {
+          "id": "13717",
+          "name": "Phạm Thị Minh",
+          "highlight": false,
+          "tier": "",
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số HV tuyển sinh",
+              "value": "13"
+            },
+            {
+              "label": "Doanh số quý",
+              "value": "168.266.000"
+            },
+            {
+              "label": "Team",
+              "value": "10899"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 13,
+          "scoreLabel": "Số HV tuyển sinh",
+          "score2": 168266000,
+          "score2Label": "Doanh số quý"
+        },
+        {
           "id": "14183",
           "name": "Nguyễn Minh",
           "highlight": false,
@@ -8931,35 +8960,6 @@
           "score": 21,
           "scoreLabel": "Số HV tuyển sinh",
           "score2": 165871040,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "13717",
-          "name": "Phạm Thị Minh",
-          "highlight": false,
-          "tier": "",
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "12"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "157.556.000"
-            },
-            {
-              "label": "Team",
-              "value": "10899"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 12,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 157556000,
           "score2Label": "Doanh số quý"
         },
         {
