@@ -5647,7 +5647,7 @@
             },
             {
               "label": "Tổng doanh số Đại sứ mới active",
-              "value": "20.170.200"
+              "value": "20.420.200"
             },
             {
               "label": "Team",
@@ -5660,7 +5660,7 @@
           ],
           "score": 2,
           "scoreLabel": "Số lượng Đại sứ mới active",
-          "score2": 20170200,
+          "score2": 20420200,
           "score2Label": "Tổng doanh số Đại sứ mới active"
         },
         {
