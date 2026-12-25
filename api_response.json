@@ -7190,20 +7190,20 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "571.736.700"
+              "value": "578.036.700"
             },
             {
               "label": "Số HV tuyển sinh",
-              "value": "45"
+              "value": "46"
             },
             {
               "label": "Team",
               "value": "2086"
             }
           ],
-          "score": 571736700,
+          "score": 578036700,
           "scoreLabel": "Doanh số Kỳ II",
-          "score2": 45,
+          "score2": 46,
           "score2Label": "Số HV tuyển sinh",
           "rank": 19,
           "hideBadge": false
@@ -7254,14 +7254,14 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "29.756.218.293"
+              "value": "29.762.518.293"
             },
             {
               "label": "Số ĐS Active",
               "value": "347"
             }
           ],
-          "score": 29756218293,
+          "score": 29762518293,
           "scoreLabel": "Doanh số Kỳ II",
           "score2": 347,
           "score2Label": "Số ĐS Active",
@@ -7388,14 +7388,14 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "9.006.991.040"
+              "value": "9.011.251.040"
             },
             {
               "label": "Số ĐS Active",
               "value": "153"
             }
           ],
-          "score": 9006991040,
+          "score": 9011251040,
           "scoreLabel": "Doanh số Kỳ II",
           "score2": 153,
           "score2Label": "Số ĐS Active",
@@ -7476,14 +7476,14 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "5.492.037.560"
+              "value": "5.496.297.560"
             },
             {
               "label": "Số ĐS Active",
               "value": "86"
             }
           ],
-          "score": 5492037560,
+          "score": 5496297560,
           "scoreLabel": "Doanh số Kỳ II",
           "score2": 86,
           "score2Label": "Số ĐS Active",
