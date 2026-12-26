@@ -646,10 +646,10 @@
           "columns": [
             {
               "label": "Doanh số cá nhân",
-              "value": "66.574.000"
+              "value": "67.579.000"
             }
           ],
-          "score": 66574000,
+          "score": 67579000,
           "scoreLabel": "Doanh số cá nhân"
         },
         {
@@ -2563,14 +2563,14 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "12,71%"
+              "value": "12,74%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "0"
             }
           ],
-          "score": 12.71,
+          "score": 12.74,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 0,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
