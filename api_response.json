@@ -6826,20 +6826,20 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "1.093.948.040"
+              "value": "1.117.848.040"
             },
             {
               "label": "Số HV tuyển sinh",
-              "value": "47"
+              "value": "48"
             },
             {
               "label": "Team",
               "value": "2086"
             }
           ],
-          "score": 1093948040,
+          "score": 1117848040,
           "scoreLabel": "Doanh số Kỳ II",
-          "score2": 47,
+          "score2": 48,
           "score2Label": "Số HV tuyển sinh",
           "rank": 5,
           "hideBadge": false
@@ -7254,14 +7254,14 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "29.895.165.293"
+              "value": "29.919.065.293"
             },
             {
               "label": "Số ĐS Active",
               "value": "347"
             }
           ],
-          "score": 29895165293,
+          "score": 29919065293,
           "scoreLabel": "Doanh số Kỳ II",
           "score2": 347,
           "score2Label": "Số ĐS Active",
@@ -7298,14 +7298,14 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "15.941.690.300"
+              "value": "15.965.590.300"
             },
             {
               "label": "Số ĐS Active",
               "value": "171"
             }
           ],
-          "score": 15941690300,
+          "score": 15965590300,
           "scoreLabel": "Doanh số Kỳ II",
           "score2": 171,
           "score2Label": "Số ĐS Active",
@@ -7432,14 +7432,14 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "6.103.890.530"
+              "value": "6.127.790.530"
             },
             {
               "label": "Số ĐS Active",
               "value": "68"
             }
           ],
-          "score": 6103890530,
+          "score": 6127790530,
           "scoreLabel": "Doanh số Kỳ II",
           "score2": 68,
           "score2Label": "Số ĐS Active",
