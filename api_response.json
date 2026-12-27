@@ -468,6 +468,23 @@
           "rank": 2
         },
         {
+          "id": "10449",
+          "name": "Nguyen Thi Hong",
+          "highlight": true,
+          "status": "đủ điều kiện xét giải",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "125.192.000"
+            }
+          ],
+          "score": 125192000,
+          "scoreLabel": "Doanh số cá nhân",
+          "rank": 3
+        }
+      ],
+      "otherRankers": [
+        {
           "id": "15471",
           "name": "Trần Trung Thu",
           "highlight": true,
@@ -479,11 +496,8 @@
             }
           ],
           "score": 112529360,
-          "scoreLabel": "Doanh số cá nhân",
-          "rank": 3
-        }
-      ],
-      "otherRankers": [
+          "scoreLabel": "Doanh số cá nhân"
+        },
         {
           "id": "9362",
           "name": "Nguyễn Thị Kim Phương",
@@ -496,20 +510,6 @@
             }
           ],
           "score": 104517000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "10449",
-          "name": "Nguyen Thi Hong",
-          "highlight": true,
-          "status": "đủ điều kiện xét giải",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "101.292.000"
-            }
-          ],
-          "score": 101292000,
           "scoreLabel": "Doanh số cá nhân"
         },
         {
@@ -2038,14 +2038,14 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "85,89%"
+              "value": "89,88%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "2"
             }
           ],
-          "score": 85.89,
+          "score": 89.88,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 2,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -2101,6 +2101,31 @@
           "score2Label": "Số đại sứ mới active trong đội ngũ"
         },
         {
+          "id": "10449",
+          "name": "Nguyen Thi Hong",
+          "region": "Cấp Nhóm",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Cấp bậc",
+              "value": "Trưởng nhóm cấp cao"
+            },
+            {
+              "label": "Thực đạt mục tiêu cam kết",
+              "value": "76,59%"
+            },
+            {
+              "label": "Số đại sứ mới active trong đội ngũ",
+              "value": "2"
+            }
+          ],
+          "score": 76.59,
+          "scoreLabel": "Thực đạt mục tiêu cam kết",
+          "score2": 2,
+          "score2Label": "Số đại sứ mới active trong đội ngũ"
+        },
+        {
           "id": "4448",
           "name": "Hoàng Anh Tú",
           "region": "Cấp Nhóm",
@@ -2151,31 +2176,6 @@
           "score2Label": "Số đại sứ mới active trong đội ngũ"
         },
         {
-          "id": "10449",
-          "name": "Nguyen Thi Hong",
-          "region": "Cấp Nhóm",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Cấp bậc",
-              "value": "Trưởng nhóm cấp cao"
-            },
-            {
-              "label": "Thực đạt mục tiêu cam kết",
-              "value": "68,62%"
-            },
-            {
-              "label": "Số đại sứ mới active trong đội ngũ",
-              "value": "2"
-            }
-          ],
-          "score": 68.62,
-          "scoreLabel": "Thực đạt mục tiêu cam kết",
-          "score2": 2,
-          "score2Label": "Số đại sứ mới active trong đội ngũ"
-        },
-        {
           "id": "5792",
           "name": "Bùi Thị Hằng",
           "region": "Cấp Phòng",
@@ -2188,14 +2188,14 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "122,04%"
+              "value": "123,88%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "3"
             }
           ],
-          "score": 122.04,
+          "score": 123.88,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 3,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -2438,14 +2438,14 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "50,27%"
+              "value": "50,51%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "4"
             }
           ],
-          "score": 50.27,
+          "score": 50.51,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 4,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -2463,14 +2463,14 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "39,17%"
+              "value": "39,23%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "6"
             }
           ],
-          "score": 39.17,
+          "score": 39.23,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 6,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -2884,6 +2884,35 @@
           "score2Label": "Doanh số quý"
         },
         {
+          "id": "10449",
+          "name": "Nguyen Thi Hong",
+          "highlight": false,
+          "tier": "",
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số HV tuyển sinh",
+              "value": "22"
+            },
+            {
+              "label": "Doanh số quý",
+              "value": "489.068.440"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 22,
+          "scoreLabel": "Số HV tuyển sinh",
+          "score2": 489068440,
+          "score2Label": "Doanh số quý"
+        },
+        {
           "id": "15471",
           "name": "Trần Trung Thu",
           "highlight": false,
@@ -2910,35 +2939,6 @@
           "score": 19,
           "scoreLabel": "Số HV tuyển sinh",
           "score2": 476338840,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "10449",
-          "name": "Nguyen Thi Hong",
-          "highlight": false,
-          "tier": "",
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "21"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "465.168.440"
-            },
-            {
-              "label": "Team",
-              "value": "2086"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 21,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 465168440,
           "score2Label": "Doanh số quý"
         },
         {
@@ -6062,6 +6062,35 @@
           "score2Label": "Số đại sứ mới active trong đội ngũ"
         },
         {
+          "id": "10449",
+          "name": "Nguyen Thi Hong",
+          "region": "Trưởng nhóm cấp cao",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Cấp bậc",
+              "value": "Trưởng nhóm cấp cao"
+            },
+            {
+              "label": "Thực đạt mục tiêu cam kết",
+              "value": "85,19%"
+            },
+            {
+              "label": "Số đại sứ mới active trong đội ngũ",
+              "value": "3"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 85.19,
+          "scoreLabel": "Thực đạt mục tiêu cam kết",
+          "score2": 3,
+          "score2Label": "Số đại sứ mới active trong đội ngũ"
+        },
+        {
           "id": "4448",
           "name": "Hoàng Anh Tú",
           "region": "Trưởng nhóm cấp cao",
@@ -6091,35 +6120,6 @@
           "score2Label": "Số đại sứ mới active trong đội ngũ"
         },
         {
-          "id": "10449",
-          "name": "Nguyen Thi Hong",
-          "region": "Trưởng nhóm cấp cao",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Cấp bậc",
-              "value": "Trưởng nhóm cấp cao"
-            },
-            {
-              "label": "Thực đạt mục tiêu cam kết",
-              "value": "82,53%"
-            },
-            {
-              "label": "Số đại sứ mới active trong đội ngũ",
-              "value": "3"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 82.53,
-          "scoreLabel": "Thực đạt mục tiêu cam kết",
-          "score2": 3,
-          "score2Label": "Số đại sứ mới active trong đội ngũ"
-        },
-        {
           "id": "8950",
           "name": "Phan Thi Lan Anh",
           "region": "Trưởng nhóm cấp cao",
@@ -6132,7 +6132,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "74,34%"
+              "value": "75,67%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -6143,7 +6143,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 74.34,
+          "score": 75.67,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 5,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -6204,7 +6204,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "145,51%"
+              "value": "146,12%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -6215,7 +6215,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 145.51,
+          "score": 146.12,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 13,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -6522,7 +6522,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "84,21%"
+              "value": "84,37%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -6533,7 +6533,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 84.21,
+          "score": 84.37,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 25,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -6652,7 +6652,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "68,83%"
+              "value": "68,87%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -6663,7 +6663,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 68.83,
+          "score": 68.87,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 53,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -8180,6 +8180,35 @@
       "topRankers": [],
       "otherRankers": [
         {
+          "id": "10449",
+          "name": "Nguyen Thi Hong",
+          "highlight": true,
+          "tier": "egc_mr",
+          "status": "đủ điều kiện xét giải",
+          "columns": [
+            {
+              "label": "Số HV tuyển sinh",
+              "value": "22"
+            },
+            {
+              "label": "Doanh số quý",
+              "value": "489.068.440"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Đạt EGC mở rộng"
+            }
+          ],
+          "score": 22,
+          "scoreLabel": "Số HV tuyển sinh",
+          "score2": 489068440,
+          "score2Label": "Doanh số quý"
+        },
+        {
           "id": "15471",
           "name": "Trần Trung Thu",
           "highlight": true,
@@ -8206,35 +8235,6 @@
           "score": 19,
           "scoreLabel": "Số HV tuyển sinh",
           "score2": 476338840,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "10449",
-          "name": "Nguyen Thi Hong",
-          "highlight": true,
-          "tier": "egc_mr",
-          "status": "đủ điều kiện xét giải",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "21"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "465.168.440"
-            },
-            {
-              "label": "Team",
-              "value": "2086"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Đạt EGC mở rộng"
-            }
-          ],
-          "score": 21,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 465168440,
           "score2Label": "Doanh số quý"
         },
         {
