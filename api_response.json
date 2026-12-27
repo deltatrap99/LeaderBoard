@@ -7294,16 +7294,16 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "29.944.265.293"
+              "value": "29.949.497.293"
             },
             {
               "label": "Số ĐS Active",
-              "value": "347"
+              "value": "348"
             }
           ],
-          "score": 29944265293,
+          "score": 29949497293,
           "scoreLabel": "Doanh số Kỳ II",
-          "score2": 347,
+          "score2": 348,
           "score2Label": "Số ĐS Active",
           "rank": 1,
           "hideBadge": false
