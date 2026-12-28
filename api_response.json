@@ -7436,14 +7436,14 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "25.169.304.860"
+              "value": "25.170.704.860"
             },
             {
               "label": "Số ĐS Active",
               "value": "324"
             }
           ],
-          "score": 25169304860,
+          "score": 25170704860,
           "scoreLabel": "Doanh số Kỳ II",
           "score2": 324,
           "score2Label": "Số ĐS Active",
@@ -7482,14 +7482,14 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "14.505.596.610"
+              "value": "14.506.996.610"
             },
             {
               "label": "Số ĐS Active",
               "value": "197"
             }
           ],
-          "score": 14505596610,
+          "score": 14506996610,
           "scoreLabel": "Doanh số Kỳ II",
           "score2": 197,
           "score2Label": "Số ĐS Active",
