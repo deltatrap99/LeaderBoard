@@ -613,6 +613,20 @@
           "scoreLabel": "Doanh số cá nhân"
         },
         {
+          "id": "1699",
+          "name": "Hoàng Thị Tuyết Mai",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "87.388.600"
+            }
+          ],
+          "score": 87388600,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
           "id": "10899",
           "name": "Nguyễn Thị Hường",
           "highlight": false,
@@ -722,20 +736,6 @@
             }
           ],
           "score": 70812000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "1699",
-          "name": "Hoàng Thị Tuyết Mai",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "67.747.000"
-            }
-          ],
-          "score": 67747000,
           "scoreLabel": "Doanh số cá nhân"
         },
         {
@@ -3537,6 +3537,35 @@
           "score2Label": "Doanh số quý"
         },
         {
+          "id": "1699",
+          "name": "Hoàng Thị Tuyết Mai",
+          "highlight": false,
+          "tier": "",
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số HV tuyển sinh",
+              "value": "32"
+            },
+            {
+              "label": "Doanh số quý",
+              "value": "196.732.600"
+            },
+            {
+              "label": "Team",
+              "value": "1699"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 32,
+          "scoreLabel": "Số HV tuyển sinh",
+          "score2": 196732600,
+          "score2Label": "Doanh số quý"
+        },
+        {
           "id": "6285",
           "name": "Nguyễn Thị Thanh",
           "highlight": false,
@@ -3679,35 +3708,6 @@
           "score": 25,
           "scoreLabel": "Số HV tuyển sinh",
           "score2": 177391200,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "1699",
-          "name": "Hoàng Thị Tuyết Mai",
-          "highlight": false,
-          "tier": "",
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "30"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "177.091.000"
-            },
-            {
-              "label": "Team",
-              "value": "1699"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 30,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 177091000,
           "score2Label": "Doanh số quý"
         },
         {
@@ -7666,6 +7666,28 @@
       "topRankers": [],
       "otherRankers": [
         {
+          "id": "1699",
+          "name": "Hoàng Thị Tuyết Mai",
+          "highlight": true,
+          "status": "đủ điều kiện xét giải",
+          "columns": [
+            {
+              "label": "Doanh thu tháng 12",
+              "value": "87.388.600"
+            },
+            {
+              "label": "Team",
+              "value": "1699"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Đủ điều kiện xét giải"
+            }
+          ],
+          "score": 87388600,
+          "scoreLabel": "Doanh thu tháng 12"
+        },
+        {
           "id": "9412",
           "name": "Nguyễn Thị Ngọc",
           "highlight": true,
@@ -7795,28 +7817,6 @@
             }
           ],
           "score": 70812000,
-          "scoreLabel": "Doanh thu tháng 12"
-        },
-        {
-          "id": "1699",
-          "name": "Hoàng Thị Tuyết Mai",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh thu tháng 12",
-              "value": "67.747.000"
-            },
-            {
-              "label": "Team",
-              "value": "1699"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 67747000,
           "scoreLabel": "Doanh thu tháng 12"
         },
         {
@@ -8833,6 +8833,35 @@
           "score2Label": "Doanh số quý"
         },
         {
+          "id": "1699",
+          "name": "Hoàng Thị Tuyết Mai",
+          "highlight": false,
+          "tier": "",
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số HV tuyển sinh",
+              "value": "32"
+            },
+            {
+              "label": "Doanh số quý",
+              "value": "196.732.600"
+            },
+            {
+              "label": "Team",
+              "value": "1699"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 32,
+          "scoreLabel": "Số HV tuyển sinh",
+          "score2": 196732600,
+          "score2Label": "Doanh số quý"
+        },
+        {
           "id": "6285",
           "name": "Nguyễn Thị Thanh",
           "highlight": false,
@@ -8975,35 +9004,6 @@
           "score": 25,
           "scoreLabel": "Số HV tuyển sinh",
           "score2": 177391200,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "1699",
-          "name": "Hoàng Thị Tuyết Mai",
-          "highlight": false,
-          "tier": "",
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "30"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "177.091.000"
-            },
-            {
-              "label": "Team",
-              "value": "1699"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 30,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 177091000,
           "score2Label": "Doanh số quý"
         },
         {
