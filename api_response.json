@@ -963,6 +963,20 @@
           "scoreLabel": "Doanh số cá nhân"
         },
         {
+          "id": "10425",
+          "name": "Trịnh Lan Phương",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "48.689.000"
+            }
+          ],
+          "score": 48689000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
           "id": "13717",
           "name": "Phạm Thị Minh",
           "highlight": false,
@@ -1072,20 +1086,6 @@
             }
           ],
           "score": 44081000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "10425",
-          "name": "Trịnh Lan Phương",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "43.789.000"
-            }
-          ],
-          "score": 43789000,
           "scoreLabel": "Doanh số cá nhân"
         },
         {
