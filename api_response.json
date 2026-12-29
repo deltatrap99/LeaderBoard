@@ -3266,7 +3266,7 @@
           "columns": [
             {
               "label": "Số HV tuyển sinh",
-              "value": "19"
+              "value": "20"
             },
             {
               "label": "Doanh số quý",
@@ -3281,7 +3281,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 19,
+          "score": 20,
           "scoreLabel": "Số HV tuyển sinh",
           "score2": 262631680,
           "score2Label": "Doanh số quý"
@@ -8562,7 +8562,7 @@
           "columns": [
             {
               "label": "Số HV tuyển sinh",
-              "value": "19"
+              "value": "20"
             },
             {
               "label": "Doanh số quý",
@@ -8577,7 +8577,7 @@
               "value": "Đạt EGC mở rộng"
             }
           ],
-          "score": 19,
+          "score": 20,
           "scoreLabel": "Số HV tuyển sinh",
           "score2": 262631680,
           "score2Label": "Doanh số quý"
