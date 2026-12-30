@@ -801,6 +801,20 @@
           "scoreLabel": "Doanh số cá nhân"
         },
         {
+          "id": "2772",
+          "name": "Nguyễn Thị Hảo",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "89.279.080"
+            }
+          ],
+          "score": 89279080,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
           "id": "9412",
           "name": "Nguyễn Thị Ngọc",
           "highlight": false,
@@ -854,20 +868,6 @@
             }
           ],
           "score": 82960000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "2772",
-          "name": "Nguyễn Thị Hảo",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "78.879.080"
-            }
-          ],
-          "score": 78879080,
           "scoreLabel": "Doanh số cá nhân"
         },
         {
@@ -2283,14 +2283,14 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "162,95%"
+              "value": "163,05%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "0"
             }
           ],
-          "score": 162.95,
+          "score": 163.05,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 0,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -2533,14 +2533,14 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "121,63%"
+              "value": "121,65%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "5"
             }
           ],
-          "score": 121.63,
+          "score": 121.65,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 5,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -2558,14 +2558,14 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "92,96%"
+              "value": "92,97%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "10"
             }
           ],
-          "score": 92.96,
+          "score": 92.97,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 10,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -2618,6 +2618,31 @@
           "score": 41.14,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 2,
+          "score2Label": "Số đại sứ mới active trong đội ngũ"
+        },
+        {
+          "id": "3289",
+          "name": "Nguyễn Thị Thu Hà",
+          "region": "Cấp Phòng",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Cấp bậc",
+              "value": "Trưởng phòng"
+            },
+            {
+              "label": "Thực đạt mục tiêu cam kết",
+              "value": "35,19%"
+            },
+            {
+              "label": "Số đại sứ mới active trong đội ngũ",
+              "value": "0"
+            }
+          ],
+          "score": 35.19,
+          "scoreLabel": "Thực đạt mục tiêu cam kết",
+          "score2": 0,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
         },
         {
@@ -2693,31 +2718,6 @@
           "score": 33.18,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 1,
-          "score2Label": "Số đại sứ mới active trong đội ngũ"
-        },
-        {
-          "id": "3289",
-          "name": "Nguyễn Thị Thu Hà",
-          "region": "Cấp Phòng",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Cấp bậc",
-              "value": "Trưởng phòng"
-            },
-            {
-              "label": "Thực đạt mục tiêu cam kết",
-              "value": "32,10%"
-            },
-            {
-              "label": "Số đại sứ mới active trong đội ngũ",
-              "value": "0"
-            }
-          ],
-          "score": 32.1,
-          "scoreLabel": "Thực đạt mục tiêu cam kết",
-          "score2": 0,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
         },
         {
@@ -2808,14 +2808,14 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "34,93%"
+              "value": "36,17%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "1"
             }
           ],
-          "score": 34.93,
+          "score": 36.17,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 1,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -3523,6 +3523,35 @@
           "score2Label": "Doanh số quý"
         },
         {
+          "id": "2772",
+          "name": "Nguyễn Thị Hảo",
+          "highlight": false,
+          "tier": "",
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số HV tuyển sinh",
+              "value": "21"
+            },
+            {
+              "label": "Doanh số quý",
+              "value": "273.031.680"
+            },
+            {
+              "label": "Team",
+              "value": "2772"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 21,
+          "scoreLabel": "Số HV tuyển sinh",
+          "score2": 273031680,
+          "score2Label": "Doanh số quý"
+        },
+        {
           "id": "5996",
           "name": "Nguyễn Thị Quế",
           "highlight": false,
@@ -3607,35 +3636,6 @@
           "score": 20,
           "scoreLabel": "Số HV tuyển sinh",
           "score2": 487138840,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "2772",
-          "name": "Nguyễn Thị Hảo",
-          "highlight": false,
-          "tier": "",
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "20"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "262.631.680"
-            },
-            {
-              "label": "Team",
-              "value": "2772"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 20,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 262631680,
           "score2Label": "Doanh số quý"
         },
         {
@@ -6365,7 +6365,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "143,70%"
+              "value": "143,73%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -6376,7 +6376,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 143.7,
+          "score": 143.73,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 0,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -6553,7 +6553,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "106,27%"
+              "value": "106,28%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -6564,7 +6564,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 106.27,
+          "score": 106.28,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 9,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -6611,7 +6611,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "54,69%"
+              "value": "55,72%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -6622,7 +6622,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 54.69,
+          "score": 55.72,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 2,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -6871,7 +6871,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "61,55%"
+              "value": "61,96%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -6882,7 +6882,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 61.55,
+          "score": 61.96,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 6,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -8645,6 +8645,35 @@
           "score2Label": "Doanh số quý"
         },
         {
+          "id": "2772",
+          "name": "Nguyễn Thị Hảo",
+          "highlight": true,
+          "tier": "egc_mr",
+          "status": "đủ điều kiện xét giải",
+          "columns": [
+            {
+              "label": "Số HV tuyển sinh",
+              "value": "21"
+            },
+            {
+              "label": "Doanh số quý",
+              "value": "273.031.680"
+            },
+            {
+              "label": "Team",
+              "value": "2772"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Đạt EGC mở rộng"
+            }
+          ],
+          "score": 21,
+          "scoreLabel": "Số HV tuyển sinh",
+          "score2": 273031680,
+          "score2Label": "Doanh số quý"
+        },
+        {
           "id": "16336",
           "name": "Đỗ Thị Thanh Tâm",
           "highlight": true,
@@ -8671,35 +8700,6 @@
           "score": 23,
           "scoreLabel": "Số HV tuyển sinh",
           "score2": 263681600,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "2772",
-          "name": "Nguyễn Thị Hảo",
-          "highlight": true,
-          "tier": "egc_mr",
-          "status": "đủ điều kiện xét giải",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "20"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "262.631.680"
-            },
-            {
-              "label": "Team",
-              "value": "2772"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Đạt EGC mở rộng"
-            }
-          ],
-          "score": 20,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 262631680,
           "score2Label": "Doanh số quý"
         },
         {
