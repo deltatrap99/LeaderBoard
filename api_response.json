@@ -625,6 +625,26 @@
           "score2Label": "Ngày tham gia",
           "score": 199000,
           "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "16863",
+          "name": "Hoàng Thị Hoài Thương",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Ngày tham gia",
+              "value": "22/12/2026"
+            },
+            {
+              "label": "Doanh số cá nhân",
+              "value": "199.000"
+            }
+          ],
+          "score2": "22/12/2026",
+          "score2Label": "Ngày tham gia",
+          "score": 199000,
+          "scoreLabel": "Doanh số cá nhân"
         }
       ],
       "hasMultipleScores": true,
@@ -2373,16 +2393,16 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "79,73%"
+              "value": "79,86%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
-              "value": "1"
+              "value": "2"
             }
           ],
-          "score": 79.73,
+          "score": 79.86,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
-          "score2": 1,
+          "score2": 2,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
         },
         {
@@ -2723,16 +2743,16 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "46,63%"
+              "value": "46,64%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
-              "value": "11"
+              "value": "12"
             }
           ],
-          "score": 46.63,
+          "score": 46.64,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
-          "score2": 11,
+          "score2": 12,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
         },
         {
@@ -5851,7 +5871,7 @@
             },
             {
               "label": "Tổng doanh số Đại sứ mới active",
-              "value": "27.910.680"
+              "value": "28.109.680"
             },
             {
               "label": "Team",
@@ -5864,7 +5884,7 @@
           ],
           "score": 2,
           "scoreLabel": "Số lượng Đại sứ mới active",
-          "score2": 27910680,
+          "score2": 28109680,
           "score2Label": "Tổng doanh số Đại sứ mới active"
         },
         {
@@ -6334,7 +6354,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "85,88%"
+              "value": "85,91%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -6345,7 +6365,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 85.88,
+          "score": 85.91,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 4,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -7514,16 +7534,16 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "30.324.665.293"
+              "value": "30.324.864.293"
             },
             {
               "label": "Số ĐS Active",
-              "value": "352"
+              "value": "353"
             }
           ],
-          "score": 30324665293,
+          "score": 30324864293,
           "scoreLabel": "Doanh số Kỳ II",
-          "score2": 352,
+          "score2": 353,
           "score2Label": "Số ĐS Active",
           "rank": 1,
           "hideBadge": false
