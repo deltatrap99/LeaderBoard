@@ -726,10 +726,10 @@
           "columns": [
             {
               "label": "Doanh số cá nhân",
-              "value": "114.690.000"
+              "value": "118.815.000"
             }
           ],
-          "score": 114690000,
+          "score": 118815000,
           "scoreLabel": "Doanh số cá nhân"
         },
         {
@@ -929,6 +929,20 @@
           "scoreLabel": "Doanh số cá nhân"
         },
         {
+          "id": "15541",
+          "name": "Nguyễn Thị Hương",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "69.012.040"
+            }
+          ],
+          "score": 69012040,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
           "id": "1586",
           "name": "Nguyễn Thị Hồng Hạnh",
           "highlight": false,
@@ -1038,20 +1052,6 @@
             }
           ],
           "score": 58800000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "15541",
-          "name": "Nguyễn Thị Hương",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "58.548.040"
-            }
-          ],
-          "score": 58548040,
           "scoreLabel": "Doanh số cá nhân"
         },
         {
@@ -2718,14 +2718,14 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "58,11%"
+              "value": "58,43%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "6"
             }
           ],
-          "score": 58.11,
+          "score": 58.43,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 6,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -2743,14 +2743,14 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "46,67%"
+              "value": "46,87%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "12"
             }
           ],
-          "score": 46.67,
+          "score": 46.87,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 12,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -2926,20 +2926,20 @@
           "columns": [
             {
               "label": "Số HV tuyển sinh",
-              "value": "34"
+              "value": "35"
             },
             {
               "label": "Doanh số quý",
-              "value": "618.646.240"
+              "value": "622.771.240"
             },
             {
               "label": "Team",
               "value": "2086"
             }
           ],
-          "score": 34,
+          "score": 35,
           "scoreLabel": "Số HV tuyển sinh",
-          "score2": 618646240,
+          "score2": 622771240,
           "score2Label": "Doanh số quý",
           "rank": 3,
           "hideBadge": true
@@ -4034,6 +4034,35 @@
           "score2Label": "Doanh số quý"
         },
         {
+          "id": "15541",
+          "name": "Nguyễn Thị Hương",
+          "highlight": false,
+          "tier": "",
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số HV tuyển sinh",
+              "value": "14"
+            },
+            {
+              "label": "Doanh số quý",
+              "value": "169.138.670"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 14,
+          "scoreLabel": "Số HV tuyển sinh",
+          "score2": 169138670,
+          "score2Label": "Doanh số quý"
+        },
+        {
           "id": "2059",
           "name": "Nguyễn Văn Hưng",
           "highlight": false,
@@ -4176,35 +4205,6 @@
           "score": 13,
           "scoreLabel": "Số HV tuyển sinh",
           "score2": 164891200,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "15541",
-          "name": "Nguyễn Thị Hương",
-          "highlight": false,
-          "tier": "",
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "13"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "158.674.670"
-            },
-            {
-              "label": "Team",
-              "value": "2086"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 13,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 158674670,
           "score2Label": "Doanh số quý"
         },
         {
@@ -6802,7 +6802,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "86,94%"
+              "value": "87,01%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -6813,7 +6813,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 86.94,
+          "score": 87.01,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 26,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -6932,7 +6932,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "71,36%"
+              "value": "71,42%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -6943,7 +6943,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 71.36,
+          "score": 71.42,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 57,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -7000,20 +7000,20 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "2.322.959.920"
+              "value": "2.327.084.920"
             },
             {
               "label": "Số HV tuyển sinh",
-              "value": "133"
+              "value": "134"
             },
             {
               "label": "Team",
               "value": "2086"
             }
           ],
-          "score": 2322959920,
+          "score": 2327084920,
           "scoreLabel": "Doanh số Kỳ II",
-          "score2": 133,
+          "score2": 134,
           "score2Label": "Số HV tuyển sinh",
           "rank": 1,
           "hideBadge": false
@@ -7534,14 +7534,14 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "30.326.463.293"
+              "value": "30.341.052.293"
             },
             {
               "label": "Số ĐS Active",
               "value": "353"
             }
           ],
-          "score": 30326463293,
+          "score": 30341052293,
           "scoreLabel": "Doanh số Kỳ II",
           "score2": 353,
           "score2Label": "Số ĐS Active",
@@ -7578,14 +7578,14 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "16.185.451.300"
+              "value": "16.195.915.300"
             },
             {
               "label": "Số ĐS Active",
               "value": "173"
             }
           ],
-          "score": 16185451300,
+          "score": 16195915300,
           "scoreLabel": "Doanh số Kỳ II",
           "score2": 173,
           "score2Label": "Số ĐS Active",
@@ -7962,6 +7962,28 @@
           "scoreLabel": "Doanh thu tháng 12"
         },
         {
+          "id": "15541",
+          "name": "Nguyễn Thị Hương",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh thu tháng 12",
+              "value": "69.012.040"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 69012040,
+          "scoreLabel": "Doanh thu tháng 12"
+        },
+        {
           "id": "1586",
           "name": "Nguyễn Thị Hồng Hạnh",
           "highlight": false,
@@ -8091,28 +8113,6 @@
             }
           ],
           "score": 58800000,
-          "scoreLabel": "Doanh thu tháng 12"
-        },
-        {
-          "id": "15541",
-          "name": "Nguyễn Thị Hương",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh thu tháng 12",
-              "value": "58.548.040"
-            },
-            {
-              "label": "Team",
-              "value": "2086"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 58548040,
           "scoreLabel": "Doanh thu tháng 12"
         },
         {
@@ -9185,6 +9185,35 @@
           "score2Label": "Doanh số quý"
         },
         {
+          "id": "15541",
+          "name": "Nguyễn Thị Hương",
+          "highlight": false,
+          "tier": "",
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số HV tuyển sinh",
+              "value": "14"
+            },
+            {
+              "label": "Doanh số quý",
+              "value": "169.138.670"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 14,
+          "scoreLabel": "Số HV tuyển sinh",
+          "score2": 169138670,
+          "score2Label": "Doanh số quý"
+        },
+        {
           "id": "14183",
           "name": "Nguyễn Minh",
           "highlight": false,
@@ -9269,35 +9298,6 @@
           "score": 13,
           "scoreLabel": "Số HV tuyển sinh",
           "score2": 164891200,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "15541",
-          "name": "Nguyễn Thị Hương",
-          "highlight": false,
-          "tier": "",
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "13"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "158.674.670"
-            },
-            {
-              "label": "Team",
-              "value": "2086"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 13,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 158674670,
           "score2Label": "Doanh số quý"
         },
         {
