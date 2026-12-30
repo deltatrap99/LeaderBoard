@@ -7172,20 +7172,20 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "954.796.720"
+              "value": "965.196.720"
             },
             {
               "label": "Số HV tuyển sinh",
-              "value": "56"
+              "value": "57"
             },
             {
               "label": "Team",
               "value": "2772"
             }
           ],
-          "score": 954796720,
+          "score": 965196720,
           "scoreLabel": "Doanh số Kỳ II",
-          "score2": 56,
+          "score2": 57,
           "score2Label": "Số HV tuyển sinh",
           "rank": 6,
           "hideBadge": false
@@ -7642,14 +7642,14 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "14.566.875.610"
+              "value": "14.592.125.610"
             },
             {
               "label": "Số ĐS Active",
               "value": "198"
             }
           ],
-          "score": 14566875610,
+          "score": 14592125610,
           "scoreLabel": "Doanh số Kỳ II",
           "score2": 198,
           "score2Label": "Số ĐS Active",
@@ -7686,14 +7686,14 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "9.626.419.520"
+              "value": "9.626.664.520"
             },
             {
               "label": "Số ĐS Active",
               "value": "134"
             }
           ],
-          "score": 9626419520,
+          "score": 9626664520,
           "scoreLabel": "Doanh số Kỳ II",
           "score2": 134,
           "score2Label": "Số ĐS Active",
