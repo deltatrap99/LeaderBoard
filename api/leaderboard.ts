@@ -356,8 +356,9 @@ function parseQuarterData(q3: string[][]) {
     start: number, end: number, tier: 'egc' | 'egc_mr', id: string, name: string, subtitle: string,
   ) {
     const tierText = (e: { elig: boolean }) => e.elig ? (tier === 'egc' ? 'Đạt EGC' : 'Đạt EGC mở rộng') : 'Chưa đủ điều kiện';
-    const all = parseGoldRaw(start, end).sort((x, y) =>
-      Number(y.elig) - Number(x.elig) || parseNum(y.ds) - parseNum(x.ds));
+    // Giữ đúng thứ tự dòng trong Sheet; chỉ đưa người đủ điều kiện lên trước.
+    const raw = parseGoldRaw(start, end);
+    const all = [...raw.filter(e => e.elig), ...raw.filter(e => !e.elig)];
     const rankers = all.map(e => ({
       id: e.id, name: e.name,
       highlight: e.elig, tier: e.elig ? tier : '',

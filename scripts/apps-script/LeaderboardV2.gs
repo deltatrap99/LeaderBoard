@@ -403,7 +403,8 @@ function parseQuarterData(q3) {
   }
   function buildGold(start, end, tier, id, name, subtitle) {
     const tierText = (e) => e.elig ? tier === "egc" ? "\u0110\u1EA1t EGC" : "\u0110\u1EA1t EGC m\u1EDF r\u1ED9ng" : "Ch\u01B0a \u0111\u1EE7 \u0111i\u1EC1u ki\u1EC7n";
-    const all = parseGoldRaw(start, end).sort((x, y) => Number(y.elig) - Number(x.elig) || parseNum(y.ds) - parseNum(x.ds));
+    const raw = parseGoldRaw(start, end);
+    const all = [...raw.filter((e) => e.elig), ...raw.filter((e) => !e.elig)];
     const rankers = all.map((e) => ({
       id: e.id,
       name: e.name,
