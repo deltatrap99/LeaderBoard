@@ -627,6 +627,26 @@
           "scoreLabel": "Doanh số cá nhân"
         },
         {
+          "id": "16417",
+          "name": "Trần Thị Lê Trang",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Ngày tham gia",
+              "value": "07/10/2026"
+            },
+            {
+              "label": "Doanh số cá nhân",
+              "value": "199.000"
+            }
+          ],
+          "score2": "07/10/2026",
+          "score2Label": "Ngày tham gia",
+          "score": 199000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
           "id": "16461",
           "name": "Phạm Quỳnh Nga",
           "highlight": false,
@@ -2628,16 +2648,16 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "143,94%"
+              "value": "143,98%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
-              "value": "4"
+              "value": "5"
             }
           ],
-          "score": 143.94,
+          "score": 143.98,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
-          "score2": 4,
+          "score2": 5,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
         },
         {
@@ -2882,12 +2902,12 @@
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
-              "value": "7"
+              "value": "8"
             }
           ],
           "score": 60.35,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
-          "score2": 7,
+          "score2": 8,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
         },
         {
@@ -2907,12 +2927,12 @@
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
-              "value": "14"
+              "value": "15"
             }
           ],
           "score": 48.31,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
-          "score2": 14,
+          "score2": 15,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
         },
         {
@@ -2928,14 +2948,14 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "37,72%"
+              "value": "37,73%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "3"
             }
           ],
-          "score": 37.72,
+          "score": 37.73,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 3,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -2953,14 +2973,14 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "29,25%"
+              "value": "29,28%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "9"
             }
           ],
-          "score": 29.25,
+          "score": 29.28,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 9,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -6644,7 +6664,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "153,64%"
+              "value": "153,66%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -6655,7 +6675,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 153.64,
+          "score": 153.66,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 14,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -7121,7 +7141,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "40,06%"
+              "value": "40,08%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -7132,7 +7152,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 40.06,
+          "score": 40.08,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 25,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
