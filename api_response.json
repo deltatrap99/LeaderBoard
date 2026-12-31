@@ -787,6 +787,26 @@
           "scoreLabel": "Doanh số cá nhân"
         },
         {
+          "id": "11349",
+          "name": "Hoàng Anh",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Ngày tham gia",
+              "value": "13/02/2025"
+            },
+            {
+              "label": "Doanh số cá nhân",
+              "value": "199.000"
+            }
+          ],
+          "score2": "13/02/2025",
+          "score2Label": "Ngày tham gia",
+          "score": 199000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
           "id": "14020",
           "name": "Đinh Chi Lan",
           "highlight": false,
@@ -1281,6 +1301,20 @@
           "scoreLabel": "Doanh số cá nhân"
         },
         {
+          "id": "6050",
+          "name": "Nguyễn Thị Thu Phương",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "77.686.000"
+            }
+          ],
+          "score": 77686000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
           "id": "4588",
           "name": "Vũ Thị Luyến",
           "highlight": false,
@@ -1334,20 +1368,6 @@
             }
           ],
           "score": 74719000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "6050",
-          "name": "Nguyễn Thị Thu Phương",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "71.386.000"
-            }
-          ],
-          "score": 71386000,
           "scoreLabel": "Doanh số cá nhân"
         },
         {
@@ -1869,6 +1889,20 @@
           "scoreLabel": "Doanh số cá nhân"
         },
         {
+          "id": "4118",
+          "name": "Nguyễn Thị Trang",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "34.565.000"
+            }
+          ],
+          "score": 34565000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
           "id": "16480",
           "name": "Vũ Thị Kim Thu",
           "highlight": false,
@@ -1992,6 +2026,20 @@
             }
           ],
           "score": 30100000,
+          "scoreLabel": "Doanh số cá nhân"
+        },
+        {
+          "id": "7510",
+          "name": "Bùi Thị Liên",
+          "highlight": false,
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Doanh số cá nhân",
+              "value": "29.850.000"
+            }
+          ],
+          "score": 29850000,
           "scoreLabel": "Doanh số cá nhân"
         },
         {
@@ -2132,34 +2180,6 @@
             }
           ],
           "score": 27000000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "4118",
-          "name": "Nguyễn Thị Trang",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "26.390.000"
-            }
-          ],
-          "score": 26390000,
-          "scoreLabel": "Doanh số cá nhân"
-        },
-        {
-          "id": "12529",
-          "name": "Tống Hoan",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh số cá nhân",
-              "value": "26.180.000"
-            }
-          ],
-          "score": 26180000,
           "scoreLabel": "Doanh số cá nhân"
         }
       ],
@@ -2974,16 +2994,16 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "42,40%"
+              "value": "42,44%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
-              "value": "0"
+              "value": "1"
             }
           ],
-          "score": 42.4,
+          "score": 42.44,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
-          "score2": 0,
+          "score2": 1,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
         },
         {
@@ -3024,14 +3044,14 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "35,38%"
+              "value": "36,39%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "1"
             }
           ],
-          "score": 35.38,
+          "score": 36.39,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 1,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -3124,14 +3144,14 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "50,71%"
+              "value": "50,96%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
               "value": "20"
             }
           ],
-          "score": 50.71,
+          "score": 50.96,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 20,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -3149,16 +3169,16 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "40,36%"
+              "value": "41,02%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
-              "value": "4"
+              "value": "5"
             }
           ],
-          "score": 40.36,
+          "score": 41.02,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
-          "score2": 4,
+          "score2": 5,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
         },
         {
@@ -4096,6 +4116,35 @@
           "score2Label": "Doanh số quý"
         },
         {
+          "id": "6050",
+          "name": "Nguyễn Thị Thu Phương",
+          "highlight": false,
+          "tier": "",
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số HV tuyển sinh",
+              "value": "19"
+            },
+            {
+              "label": "Doanh số quý",
+              "value": "230.191.500"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 19,
+          "scoreLabel": "Số HV tuyển sinh",
+          "score2": 230191500,
+          "score2Label": "Doanh số quý"
+        },
+        {
           "id": "11126",
           "name": "Thái Vui",
           "highlight": false,
@@ -4122,35 +4171,6 @@
           "score": 19,
           "scoreLabel": "Số HV tuyển sinh",
           "score2": 179766000,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "6050",
-          "name": "Nguyễn Thị Thu Phương",
-          "highlight": false,
-          "tier": "",
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "18"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "223.891.500"
-            },
-            {
-              "label": "Team",
-              "value": "2086"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 18,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 223891500,
           "score2Label": "Doanh số quý"
         },
         {
@@ -5169,6 +5189,35 @@
           "score2Label": "Doanh số quý"
         },
         {
+          "id": "4118",
+          "name": "Nguyễn Thị Trang",
+          "highlight": false,
+          "tier": "",
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số HV tuyển sinh",
+              "value": "10"
+            },
+            {
+              "label": "Doanh số quý",
+              "value": "105.420.500"
+            },
+            {
+              "label": "Team",
+              "value": "2772"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 10,
+          "scoreLabel": "Số HV tuyển sinh",
+          "score2": 105420500,
+          "score2Label": "Doanh số quý"
+        },
+        {
           "id": "15239",
           "name": "Nguyễn Bích",
           "highlight": false,
@@ -5398,35 +5447,6 @@
           "score": 9,
           "scoreLabel": "Số HV tuyển sinh",
           "score2": 104294660,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "4118",
-          "name": "Nguyễn Thị Trang",
-          "highlight": false,
-          "tier": "",
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "9"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "97.245.500"
-            },
-            {
-              "label": "Team",
-              "value": "2772"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 9,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 97245500,
           "score2Label": "Doanh số quý"
         },
         {
@@ -6952,7 +6972,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "58,13%"
+              "value": "58,14%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -6963,7 +6983,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 58.13,
+          "score": 58.14,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 2,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -6981,7 +7001,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "46,93%"
+              "value": "47,27%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -6992,7 +7012,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 46.93,
+          "score": 47.27,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 1,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -7212,7 +7232,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "63,24%"
+              "value": "63,43%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -7223,7 +7243,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 63.24,
+          "score": 63.43,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 6,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -7313,7 +7333,7 @@
             },
             {
               "label": "Thực đạt mục tiêu cam kết",
-              "value": "72,92%"
+              "value": "73,00%"
             },
             {
               "label": "Số đại sứ mới active trong đội ngũ",
@@ -7324,7 +7344,7 @@
               "value": "Chưa đủ điều kiện"
             }
           ],
-          "score": 72.92,
+          "score": 73,
           "scoreLabel": "Thực đạt mục tiêu cam kết",
           "score2": 60,
           "score2Label": "Số đại sứ mới active trong đội ngũ"
@@ -7461,20 +7481,20 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "1.309.920.000"
+              "value": "1.299.210.000"
             },
             {
               "label": "Số HV tuyển sinh",
-              "value": "64"
+              "value": "63"
             },
             {
               "label": "Team",
               "value": "10899"
             }
           ],
-          "score": 1309920000,
+          "score": 1299210000,
           "scoreLabel": "Doanh số Kỳ II",
-          "score2": 64,
+          "score2": 63,
           "score2Label": "Số HV tuyển sinh",
           "rank": 4,
           "hideBadge": false
@@ -7799,20 +7819,20 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "634.636.000"
+              "value": "624.172.000"
             },
             {
               "label": "Số HV tuyển sinh",
-              "value": "42"
+              "value": "41"
             },
             {
               "label": "Team",
               "value": "10899"
             }
           ],
-          "score": 634636000,
+          "score": 624172000,
           "scoreLabel": "Doanh số Kỳ II",
-          "score2": 42,
+          "score2": 41,
           "score2Label": "Số HV tuyển sinh",
           "rank": 17,
           "hideBadge": false
@@ -7915,14 +7935,14 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "30.544.502.293"
+              "value": "30.512.477.293"
             },
             {
               "label": "Số ĐS Active",
               "value": "363"
             }
           ],
-          "score": 30544502293,
+          "score": 30512477293,
           "scoreLabel": "Doanh số Kỳ II",
           "score2": 363,
           "score2Label": "Số ĐS Active",
@@ -7937,14 +7957,14 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "25.536.567.860"
+              "value": "25.472.193.860"
             },
             {
               "label": "Số ĐS Active",
               "value": "328"
             }
           ],
-          "score": 25536567860,
+          "score": 25472193860,
           "scoreLabel": "Doanh số Kỳ II",
           "score2": 328,
           "score2Label": "Số ĐS Active",
@@ -7959,14 +7979,14 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "16.302.422.300"
+              "value": "16.274.997.300"
             },
             {
               "label": "Số ĐS Active",
               "value": "178"
             }
           ],
-          "score": 16302422300,
+          "score": 16274997300,
           "scoreLabel": "Doanh số Kỳ II",
           "score2": 178,
           "score2Label": "Số ĐS Active",
@@ -7983,14 +8003,14 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "14.669.004.610"
+              "value": "14.668.160.610"
             },
             {
               "label": "Số ĐS Active",
               "value": "201"
             }
           ],
-          "score": 14669004610,
+          "score": 14668160610,
           "scoreLabel": "Doanh số Kỳ II",
           "score2": 201,
           "score2Label": "Số ĐS Active",
@@ -8005,14 +8025,14 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "14.258.812.880"
+              "value": "14.194.438.880"
             },
             {
               "label": "Số ĐS Active",
               "value": "203"
             }
           ],
-          "score": 14258812880,
+          "score": 14194438880,
           "scoreLabel": "Doanh số Kỳ II",
           "score2": 203,
           "score2Label": "Số ĐS Active",
@@ -8027,16 +8047,16 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "9.687.438.520"
+              "value": "9.660.378.520"
             },
             {
               "label": "Số ĐS Active",
-              "value": "137"
+              "value": "136"
             }
           ],
-          "score": 9687438520,
+          "score": 9660378520,
           "scoreLabel": "Doanh số Kỳ II",
-          "score2": 137,
+          "score2": 136,
           "score2Label": "Số ĐS Active",
           "rank": 6,
           "hideBadge": false
@@ -8049,14 +8069,14 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "9.110.541.040"
+              "value": "9.101.021.040"
             },
             {
               "label": "Số ĐS Active",
               "value": "153"
             }
           ],
-          "score": 9110541040,
+          "score": 9101021040,
           "scoreLabel": "Doanh số Kỳ II",
           "score2": 153,
           "score2Label": "Số ĐS Active",
@@ -8071,14 +8091,14 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "8.126.167.120"
+              "value": "8.086.993.120"
             },
             {
               "label": "Số ĐS Active",
               "value": "95"
             }
           ],
-          "score": 8126167120,
+          "score": 8086993120,
           "scoreLabel": "Doanh số Kỳ II",
           "score2": 95,
           "score2Label": "Số ĐS Active",
@@ -8093,14 +8113,14 @@
           "columns": [
             {
               "label": "Doanh số Kỳ II",
-              "value": "6.301.050.530"
+              "value": "6.273.625.530"
             },
             {
               "label": "Số ĐS Active",
               "value": "71"
             }
           ],
-          "score": 6301050530,
+          "score": 6273625530,
           "scoreLabel": "Doanh số Kỳ II",
           "score2": 71,
           "score2Label": "Số ĐS Active",
@@ -8277,6 +8297,28 @@
           "scoreLabel": "Doanh thu tháng 12"
         },
         {
+          "id": "6050",
+          "name": "Nguyễn Thị Thu Phương",
+          "highlight": true,
+          "status": "đủ điều kiện xét giải",
+          "columns": [
+            {
+              "label": "Doanh thu tháng 12",
+              "value": "77.686.000"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Đủ điều kiện xét giải"
+            }
+          ],
+          "score": 77686000,
+          "scoreLabel": "Doanh thu tháng 12"
+        },
+        {
           "id": "4588",
           "name": "Vũ Thị Luyến",
           "highlight": true,
@@ -8318,28 +8360,6 @@
             }
           ],
           "score": 75459840,
-          "scoreLabel": "Doanh thu tháng 12"
-        },
-        {
-          "id": "6050",
-          "name": "Nguyễn Thị Thu Phương",
-          "highlight": false,
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Doanh thu tháng 12",
-              "value": "71.386.000"
-            },
-            {
-              "label": "Team",
-              "value": "2086"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 71386000,
           "scoreLabel": "Doanh thu tháng 12"
         },
         {
@@ -9102,6 +9122,35 @@
           "score2Label": "Doanh số quý"
         },
         {
+          "id": "6050",
+          "name": "Nguyễn Thị Thu Phương",
+          "highlight": false,
+          "tier": "",
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số HV tuyển sinh",
+              "value": "19"
+            },
+            {
+              "label": "Doanh số quý",
+              "value": "230.191.500"
+            },
+            {
+              "label": "Team",
+              "value": "2086"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 19,
+          "scoreLabel": "Số HV tuyển sinh",
+          "score2": 230191500,
+          "score2Label": "Doanh số quý"
+        },
+        {
           "id": "12773",
           "name": "Vũ Hoàng Hà",
           "highlight": false,
@@ -9157,35 +9206,6 @@
           "score": 15,
           "scoreLabel": "Số HV tuyển sinh",
           "score2": 224967560,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "6050",
-          "name": "Nguyễn Thị Thu Phương",
-          "highlight": false,
-          "tier": "",
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "18"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "223.891.500"
-            },
-            {
-              "label": "Team",
-              "value": "2086"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 18,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 223891500,
           "score2Label": "Doanh số quý"
         },
         {
@@ -10233,6 +10253,35 @@
           "score2Label": "Doanh số quý"
         },
         {
+          "id": "4118",
+          "name": "Nguyễn Thị Trang",
+          "highlight": false,
+          "tier": "",
+          "status": "chưa đủ điều kiện",
+          "columns": [
+            {
+              "label": "Số HV tuyển sinh",
+              "value": "10"
+            },
+            {
+              "label": "Doanh số quý",
+              "value": "105.420.500"
+            },
+            {
+              "label": "Team",
+              "value": "2772"
+            },
+            {
+              "label": "Trạng thái điều kiện",
+              "value": "Chưa đủ điều kiện"
+            }
+          ],
+          "score": 10,
+          "scoreLabel": "Số HV tuyển sinh",
+          "score2": 105420500,
+          "score2Label": "Doanh số quý"
+        },
+        {
           "id": "4508",
           "name": "Chu Quỳnh Anh",
           "highlight": false,
@@ -10346,35 +10395,6 @@
           "score": 46,
           "scoreLabel": "Số HV tuyển sinh",
           "score2": 98915000,
-          "score2Label": "Doanh số quý"
-        },
-        {
-          "id": "4118",
-          "name": "Nguyễn Thị Trang",
-          "highlight": false,
-          "tier": "",
-          "status": "chưa đủ điều kiện",
-          "columns": [
-            {
-              "label": "Số HV tuyển sinh",
-              "value": "9"
-            },
-            {
-              "label": "Doanh số quý",
-              "value": "97.245.500"
-            },
-            {
-              "label": "Team",
-              "value": "2772"
-            },
-            {
-              "label": "Trạng thái điều kiện",
-              "value": "Chưa đủ điều kiện"
-            }
-          ],
-          "score": 9,
-          "scoreLabel": "Số HV tuyển sinh",
-          "score2": 97245500,
           "score2Label": "Doanh số quý"
         },
         {
